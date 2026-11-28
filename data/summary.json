@@ -2,7 +2,7 @@
   "prepared_at_utc": "2026-11-10T16:41:21.558809+00:00",
   "date_user_timezone": "2026-11-29 Asia/Calcutta",
   "categorized_records": 9053,
-  "master_distinct_type_value": 21746,
+  "master_distinct_type_value": 21792,
   "new_native_patterns": 10,
   "analyst_derived_records": 342,
   "main_artex_records": 18,
@@ -21,10 +21,10 @@
   "supplementary_india_analyst_derived_records": 5,
   "supplementary_india_report_artifact_records": 32,
   "supplementary_india_context_records": 6,
-  "all_categorized_records_including_supplement": 20326,
+  "all_categorized_records_including_supplement": 20372,
   "framework_report_folders": 20,
-  "supplementary_report_folders": 30,
-  "report_folders_total": 50,
+  "supplementary_report_folders": 31,
+  "report_folders_total": 51,
   "india_exact_public_IOCs_scope": "Original ARTEX/CyberStrikeAI framework-linked collection; additional India AI campaigns have campaign-scope associations in a separate supplement.",
   "independent_public_artifact_records": 16,
   "independent_public_artifact_derived_facts": 6,
@@ -34,14 +34,14 @@
   "latest_review_date": "2026-11-29",
   "first_party_seed_observations": 2,
   "first_party_http_requests": 2,
-  "compact_catalog_records": 20096,
-  "daily_global_records": 11043,
+  "compact_catalog_records": 20142,
+  "daily_global_records": 11089,
   "daily_global_own_source_fingerprints": 9,
   "daily_global_source_campaign_observables": 259,
   "daily_global_record_classes": {
     "sourced-iocs": 550,
     "software-fingerprints": 385,
-    "deployment-leads": 9073,
+    "deployment-leads": 9119,
     "supporting-context": 32,
     "report-host-network-artifacts": 26,
     "shared-services-and-generic-markers": 87,
@@ -114,19 +114,19 @@
     }
   },
   "source_review": {
-    "canonical_records": 20326,
-    "master_values": 21746,
+    "canonical_records": 20372,
+    "master_values": 21792,
     "new_values": 0,
     "new_ips": 0,
     "review_states": {
-      "source_supported": 5326,
+      "source_supported": 5372,
       "historical_provider": 14424,
       "artifact_supported": 541,
       "unverified": 35
     },
     "categories": {
       "campaign-context": 442,
-      "deployment-leads": 17488,
+      "deployment-leads": 17534,
       "main-iocs": 27,
       "shared-services-and-generic-markers": 141,
       "software-fingerprints": 771,
@@ -783,6 +783,35 @@
       "new_tool_identities": 0,
       "newly_selected_literal_IPs": 4,
       "scope": "Original Hunt.io public ARTEX and AI-assisted TencShell evidence. Seven account histories reviewed privately."
+    },
+    "latest_nov29_hunt_event_comparison": {
+      "report_date": "2026-11-29",
+      "reviewed_at_utc": "2026-11-28T19:36:27.994223+00:00",
+      "new_canonical_memberships": 46,
+      "new_master_values": 46,
+      "additional_memberships": 0,
+      "classes": {
+        "deployment-leads": 46
+      },
+      "canonical_records": 20372,
+      "compact_records": 20142,
+      "master_values": 21792,
+      "master_only_values": 3728,
+      "review_states": {
+        "source_supported": 5372,
+        "historical_provider": 14424,
+        "artifact_supported": 541,
+        "unverified": 35
+      },
+      "remaining_unverified": 35,
+      "new_independently_verified_malicious_C2_IPs": 0,
+      "own_memberships": 0,
+      "external_memberships": 46,
+      "unchanged_prior_unverified": 35,
+      "private_leads_unresolved": 25,
+      "new_tool_identities": 0,
+      "newly_selected_literal_IPs": 31,
+      "scope": "Independently published dated console title observations from ThreatDefence."
     }
   },
   "latest_resolution_review": {
@@ -895,7 +924,7 @@
     "new_independently_derived_malicious_iocs": 0,
     "scope": "Append-only source/software/artifact evidence; no current-operation or blanket maliciousness claim."
   },
-  "indexed_supplementary_report_folders": 29,
+  "indexed_supplementary_report_folders": 30,
   "report_folder_count_scope": "Physical dated report directories, including review snapshots; 20 original framework report folders remain a separate historical cohort.",
   "latest_deeper_additions": 19,
   "latest_deeper_new_master_values": 12,
@@ -1419,5 +1448,34 @@
     "new_tool_identities": 0,
     "newly_selected_literal_IPs": 4,
     "scope": "Original Hunt.io public ARTEX and AI-assisted TencShell evidence. Seven account histories reviewed privately."
+  },
+  "latest_nov29_hunt_event_comparison": {
+    "report_date": "2026-11-29",
+    "reviewed_at_utc": "2026-11-28T19:36:27.994223+00:00",
+    "new_canonical_memberships": 46,
+    "new_master_values": 46,
+    "additional_memberships": 0,
+    "classes": {
+      "deployment-leads": 46
+    },
+    "canonical_records": 20372,
+    "compact_records": 20142,
+    "master_values": 21792,
+    "master_only_values": 3728,
+    "review_states": {
+      "source_supported": 5372,
+      "historical_provider": 14424,
+      "artifact_supported": 541,
+      "unverified": 35
+    },
+    "remaining_unverified": 35,
+    "new_independently_verified_malicious_C2_IPs": 0,
+    "own_memberships": 0,
+    "external_memberships": 46,
+    "unchanged_prior_unverified": 35,
+    "private_leads_unresolved": 25,
+    "new_tool_identities": 0,
+    "newly_selected_literal_IPs": 31,
+    "scope": "Independently published dated console title observations from ThreatDefence."
   }
 }

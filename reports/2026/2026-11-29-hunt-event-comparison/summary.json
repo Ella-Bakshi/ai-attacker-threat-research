@@ -1,0 +1,29 @@
+{
+  "report_date": "2026-11-29",
+  "reviewed_at_utc": "2026-11-28T19:36:27.994223+00:00",
+  "new_canonical_memberships": 46,
+  "new_master_values": 46,
+  "additional_memberships": 0,
+  "classes": {
+    "deployment-leads": 46
+  },
+  "canonical_records": 20372,
+  "compact_records": 20142,
+  "master_values": 21792,
+  "master_only_values": 3728,
+  "review_states": {
+    "source_supported": 5372,
+    "historical_provider": 14424,
+    "artifact_supported": 541,
+    "unverified": 35
+  },
+  "remaining_unverified": 35,
+  "new_independently_verified_malicious_C2_IPs": 0,
+  "own_memberships": 0,
+  "external_memberships": 46,
+  "unchanged_prior_unverified": 35,
+  "private_leads_unresolved": 25,
+  "new_tool_identities": 0,
+  "newly_selected_literal_IPs": 31,
+  "scope": "Independently published dated console title observations from ThreatDefence."
+}
