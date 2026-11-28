@@ -95,6 +95,14 @@ CERT-In confirms CRAFTY FALCON targeting Indian BFSI organizations and names ART
 
 The separate [India AI campaign supplement](india/additional-ai-campaigns/README.md) adds **171 externally sourced IOC records** from APT36 vibeware, Sheet Attack and Gopher Strike, plus **5 independently verified/derived observations**. These campaigns have primary-source India targeting evidence and vendor-assessed AI involvement; no ARTEX/CyberStrikeAI link is established. [Sourced IOCs](india/additional-ai-campaigns/sourced-iocs.csv), [our observations](india/additional-ai-campaigns/analyst-derived.csv), [report artifacts](india/additional-ai-campaigns/report-artifacts.csv), and [supporting context](india/additional-ai-campaigns/supporting-context.csv) remain separate.
 
+## Sources & Credits
+
+- **Incident research** includes Hunt.io, Cisco Talos, Microsoft, Google Threat Intelligence, and other original publishers cited in the records. [Hunt.io review](reports/2026/2026-11-29-hunt-provider-review/README.md) · [Research source directory](docs/research-source-directory.md)
+- **Public deployment evidence** includes Offensive Agency and SGITF, both using ONYPHE data, ThreatDefence’s public Shodan-based inventory, ScanMalware’s historical scans, and Censys public research. [Provider review](reports/2026/2026-11-25-provider-review/README.md) · [Public verification](reports/2026/2026-11-29-hunt-public-verification/README.md) · [Censys cross-check](reports/2026/2026-11-19-censys-crosscheck/README.md)
+- **Map data** uses IPtoASN, IP Geolocation by DB-IP, and Natural Earth geometry via AshKyd. [Data and license credits](docs/enrichment-and-map.md#data-sources-and-location-checks) · [Map geometry credit](maps/assets/BOUNDARY-NOTE.md)
+
+The [catalog](data/catalog.csv) links each record to its evidence source. Account-only exports and review notes stay private. [Attribution and reuse notice](NOTICE.md)
+
 ## Browse dated reports
 
 ### 2026-11-29
