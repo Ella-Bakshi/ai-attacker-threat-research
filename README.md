@@ -12,7 +12,7 @@ The main CSV contains IP, source-observation timestamp, ASN, hosting/network org
 
 **This is a research inventory, not an automatic block list.** Review the [evidence classes and reliability limits](docs/indicator-reliability.md) before enforcement.
 
-The inventory total counts unique IP addresses across evidence classes. It does not count active AI agents, successful attacks or systems targeting a particular country. The current catalog has **20,309 canonical source records**; the master has **21,730 distinct type/value pairs**, including **3,728 master-only historical values**. These counts include hashes, domains, paths, patterns and multiple source memberships for one IP. They differ from the map's selected unique-IP count.
+The inventory total counts unique IP addresses across evidence classes. It does not count active AI agents, successful attacks or systems targeting a particular country. The current catalog has **20,312 canonical source records**; the master has **21,733 distinct type/value pairs**, including **3,728 master-only historical values**. These counts include hashes, domains, paths, patterns and multiple source memberships for one IP. They differ from the map's selected unique-IP count.
 
 ## Tool index
 
@@ -81,7 +81,7 @@ The original main-record cohorts contain **18 ARTEX-associated** and **9 CyberSt
 - [ARTEX incident indicators](frameworks/ARTEX/README.md)
 - [CyberStrikeAI incident indicators](frameworks/CyberStrikeAI/README.md)
 - [Research appendices](research/README.md)
-- [Compact research catalog](data/catalog.csv) and [master union](data/ALL-FOUND-master.csv): 21,730 distinct type/value records across evidence classes, not a count of malicious systems
+- [Compact research catalog](data/catalog.csv) and [master union](data/ALL-FOUND-master.csv): 21,733 distinct type/value records across evidence classes, not a count of malicious systems
 
 ## India-related evidence
 
@@ -99,6 +99,7 @@ The separate [India AI campaign supplement](india/additional-ai-campaigns/README
 
 ### 2026-11-28
 
+- [Submitted address source review](reports/2026/2026-11-28-source-followup/README.md) adds three ARTEX-related addresses with passive evidence and source attribution.
 - [Primary incident, provider and artifact review](reports/2026/2026-11-28-daily-hunt/README.md) adds Previdian and DIVD incident observations, GIL case artifacts, and two independent software fingerprints. The tool registry records the CyberStrikeAI open-source withdrawal.
 
 ### 2026-11-26

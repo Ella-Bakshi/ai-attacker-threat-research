@@ -1,0 +1,28 @@
+{
+  "reviewed_at_utc": "2026-11-28T17:56:57.430188+00:00",
+  "new_canonical_memberships": 3,
+  "new_master_values": 3,
+  "additional_memberships": 0,
+  "classes": {
+    "deployment-leads": 3
+  },
+  "canonical_records": 20312,
+  "compact_records": 20082,
+  "master_values": 21733,
+  "master_only_values": 3728,
+  "review_states": {
+    "source_supported": 5312,
+    "historical_provider": 14424,
+    "artifact_supported": 541,
+    "unverified": 35
+  },
+  "remaining_unverified": 35,
+  "new_independently_verified_malicious_C2_IPs": 0,
+  "own_memberships": 0,
+  "external_memberships": 3,
+  "unchanged_prior_unverified": 35,
+  "private_leads_unresolved": 25,
+  "new_tool_identities": 0,
+  "newly_selected_literal_IPs": 3,
+  "scope": "Exact review of ten submitted addresses. One public article membership and two historical provider matches admitted as passive deployment leads."
+}
