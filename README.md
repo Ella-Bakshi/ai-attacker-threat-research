@@ -1,6 +1,6 @@
 # AI Attacker Threat Research
 
-Research into the abuse of AI offensive frameworks and AI-assisted malware development, with sources, dates, scoped confidence and reproducible static evidence. Snapshot: **26 November 2026**.
+Research into the abuse of AI offensive frameworks and AI-assisted malware development, with sources, dates, scoped confidence and reproducible static evidence. Snapshot: **28 November 2026**.
 
 ## IP overview and map
 
@@ -12,13 +12,15 @@ The main CSV contains IP, source-observation timestamp, ASN, hosting/network org
 
 **This is a research inventory, not an automatic block list.** Review the [evidence classes and reliability limits](docs/indicator-reliability.md) before enforcement.
 
-The inventory total counts unique IP addresses across evidence classes. It does not count active AI agents, successful attacks or systems targeting a particular country. The current catalog has **19,644 canonical source records**; the master has **21,099 distinct type/value pairs**, including **3,733 master-only historical values**. These counts include hashes, domains, paths, patterns and multiple source memberships for one IP. They differ from the map's selected unique-IP count.
+The inventory total counts unique IP addresses across evidence classes. It does not count active AI agents, successful attacks or systems targeting a particular country. The current catalog has **20,309 canonical source records**; the master has **21,730 distinct type/value pairs**, including **3,728 master-only historical values**. These counts include hashes, domains, paths, patterns and multiple source memberships for one IP. They differ from the map's selected unique-IP count.
 
 ## Tool index
 
 [**58 verified project identities and resources**](tools/README.md), including fourteen added on 21 November, with earlier additions retained: capabilities, official sources/fork lineage, releases, license qualifications, AI features and scoped abuse evidence. Early releases and adjacent general agents remain labeled. [Our two source identification hypotheses](tools/source-identification-hypotheses.json) are runtime-untested software research, separate from admitted IOCs.
 
 ## Our findings
+
+On 28 November, we independently verified two new pinned ARTEX and HexStrike AI asset fingerprints. [28 November hunt](reports/2026/2026-11-28-daily-hunt/README.md).
 
 On 26 November, we independently verified seven pinned PentAGI and AutoCVE assets. [26 November hunt](reports/2026/2026-11-26-daily-hunt/README.md).
 
@@ -79,7 +81,7 @@ The original main-record cohorts contain **18 ARTEX-associated** and **9 CyberSt
 - [ARTEX incident indicators](frameworks/ARTEX/README.md)
 - [CyberStrikeAI incident indicators](frameworks/CyberStrikeAI/README.md)
 - [Research appendices](research/README.md)
-- [Compact research catalog](data/catalog.csv) and [master union](data/ALL-FOUND-master.csv): 21,099 distinct type/value records across evidence classes, not a count of malicious systems
+- [Compact research catalog](data/catalog.csv) and [master union](data/ALL-FOUND-master.csv): 21,730 distinct type/value records across evidence classes, not a count of malicious systems
 
 ## India-related evidence
 
@@ -94,6 +96,10 @@ CERT-In confirms CRAFTY FALCON targeting Indian BFSI organizations and names ART
 The separate [India AI campaign supplement](india/additional-ai-campaigns/README.md) adds **171 externally sourced IOC records** from APT36 vibeware, Sheet Attack and Gopher Strike, plus **5 independently verified/derived observations**. These campaigns have primary-source India targeting evidence and vendor-assessed AI involvement; no ARTEX/CyberStrikeAI link is established. [Sourced IOCs](india/additional-ai-campaigns/sourced-iocs.csv), [our observations](india/additional-ai-campaigns/analyst-derived.csv), [report artifacts](india/additional-ai-campaigns/report-artifacts.csv), and [supporting context](india/additional-ai-campaigns/supporting-context.csv) remain separate.
 
 ## Browse dated reports
+
+### 2026-11-28
+
+- [Primary incident, provider and artifact review](reports/2026/2026-11-28-daily-hunt/README.md) adds Previdian and DIVD incident observations, GIL case artifacts, and two independent software fingerprints. The tool registry records the CyberStrikeAI open-source withdrawal.
 
 ### 2026-11-26
 

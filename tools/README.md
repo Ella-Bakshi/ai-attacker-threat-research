@@ -1,6 +1,6 @@
 # AI security tooling index
 
-Updated **26 November 2026**. This registry covers **58 project identities**, including fourteen added on 21 November, one on 16 November, nine on 15 November and ten on 13 November. Earlier pinned source revisions remain historical inspected references. It includes dedicated security agents, AI-assisted auditing, conventional reconnaissance and adjacent general agents. A project's presence here does not establish maliciousness or a hostile deployment. Capabilities are upstream descriptions, not executed or independently benchmarked results.
+Updated **28 November 2026**. This registry covers **58 project identities**, including fourteen added on 21 November, one on 16 November, nine on 15 November and ten on 13 November. Earlier pinned source revisions remain historical inspected references. It includes dedicated security agents, AI-assisted auditing, conventional reconnaissance and adjacent general agents. A project's presence here does not establish maliciousness or a hostile deployment. Capabilities are upstream descriptions, not executed or independently benchmarked results.
 
 [Full JSON](tool-registry.json) · [Importable CSV](tool-registry.csv) · [Our source identification hypotheses](source-identification-hypotheses.json)
 
@@ -15,7 +15,7 @@ Each entry records its owner, aliases, pinned revision, documentation/resources,
 | Project and source | What it does, according to its maintainer | Latest visible release |
 |---|---|---|
 | [ARTEX](https://github.com/BaaRai/ARTEX) | Go/Next.js multi-agent penetration-testing platform with planning, tool execution and optional offensive workflows. | [v0.7.0](https://github.com/BaaRai/ARTEX/releases/tag/v0.7.0) (2026-11-21) |
-| [CyberStrikeAI](https://github.com/AIPentest/CyberStrikeAI) | Security automation workspace combining agent planning, MCP tools, human oversight, evidence, workflows and optional C2 capabilities. | v1.8.1 (2026-11-19) |
+| [CyberStrikeAI](https://github.com/AIPentest/CyberStrikeAI) | Security automation workspace combining agent planning, MCP tools, human oversight, evidence, workflows and optional C2 capabilities. | Last observed v1.8.1 (2026-11-19). [Open edition withdrawn 26 November](https://threatbook.io/press-releases/threatbook-discontinues-cyberstrikeai-open-source-version). |
 | [PentAGI](https://github.com/vxcontrol/pentagi) | Self-hosted multi-agent penetration-testing system using LLMs and conventional security tools. | v2.2.0 (2026-10-05) |
 | [AutoCVE](https://github.com/larlarua/AutoCVE) | Multi-agent source auditing and vulnerability verification/reporting platform with sandboxed tool workflows. | v1.0.5 (2026-07-12), with later source tags |
 | [HexStrike AI](https://github.com/0x4m4/hexstrike-ai) | MCP-oriented security automation framework exposing conventional assessment tools to AI clients. | No GitHub release found |

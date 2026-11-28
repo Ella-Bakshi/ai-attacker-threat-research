@@ -224,8 +224,8 @@
       "prerelease": false,
       "draft": false
     },
-    "lifecycle_stage": "released; runtime quality unassessed",
-    "lifecycle_basis": "Current repository archived flag, pinned default-branch commit and visible release metadata.",
+    "lifecycle_stage": "Open-source edition discontinued on 26 November 2026",
+    "lifecycle_basis": "ThreatBook announced immediate discontinuation and withdrawal of the open-source edition. GitHub returned HTTP 404 on 28 November. Last observed release and pinned source are historical.",
     "horizon_evidence": [],
     "resources": [
       {
@@ -306,7 +306,8 @@
       "https://github.com/AIPentest/CyberStrikeAI/tree/b43bdb991c3bee4f433cd1a0a370a90c4e24241e",
       "https://securelist.com/tr/cyberstrikeai-attacks/121715/",
       "https://www.team-cymru.com/post/tracking-cyberstrikeai-usage",
-      "https://threatbook.io/press-releases/threatbook-acquires-leading-ai-native-security-testing-platform-cyberstrikeai"
+      "https://threatbook.io/press-releases/threatbook-acquires-leading-ai-native-security-testing-platform-cyberstrikeai",
+      "https://threatbook.io/press-releases/threatbook-discontinues-cyberstrikeai-open-source-version"
     ],
     "reviewed_at_utc": "2026-11-12T02:57:16.217248+00:00",
     "global_novelty_claimed": false,
@@ -328,6 +329,27 @@
         "scope": "Latest public stable-release metadata. Historical pinned README/source fingerprint retained; no campaign/deployed version inference.",
         "maintainer_reported_changes": "Maintainer reports migration to the Pi engine and changes to session, retest and model-context handling.",
         "retrieved_at_utc": "2026-11-15T09:38:07.946Z"
+      }
+    ],
+    "lifecycle_update": {
+      "as_of_utc": "2026-11-28T17:19:57+00:00",
+      "announced_date": "2026-11-26",
+      "announcement_url": "https://threatbook.io/press-releases/threatbook-discontinues-cyberstrikeai-open-source-version",
+      "availability_check": {
+        "repository": "https://github.com/AIPentest/CyberStrikeAI",
+        "result": "HTTP 404 from GitHub repository metadata connector"
+      },
+      "scope": "Open-source edition. ThreatBook separately describes CyberStrikeAI Pro within RedAgents.",
+      "prior_stage": "released; runtime quality unassessed",
+      "historic_pin_retained": true
+    },
+    "source_references": [
+      {
+        "url": "https://threatbook.io/press-releases/threatbook-discontinues-cyberstrikeai-open-source-version",
+        "source_published_date": "2026-11-26",
+        "evidence_locator": {
+          "section": "Owner announcement on open source withdrawal and enterprise product scope"
+        }
       }
     ]
   },

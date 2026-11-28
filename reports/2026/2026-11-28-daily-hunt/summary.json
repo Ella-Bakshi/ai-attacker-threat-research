@@ -1,0 +1,32 @@
+{
+  "reviewed_at_utc": "2026-11-28T17:19:58.999947+00:00",
+  "new_canonical_memberships": 665,
+  "new_master_values": 631,
+  "additional_memberships": 34,
+  "classes": {
+    "campaign-context": 10,
+    "report-artifact-observables": 27,
+    "software-fingerprints": 5,
+    "sourced-iocs": 21,
+    "deployment-leads": 602
+  },
+  "canonical_records": 20309,
+  "compact_records": 20079,
+  "master_values": 21730,
+  "master_only_values": 3728,
+  "review_states": {
+    "source_supported": 5311,
+    "historical_provider": 14422,
+    "artifact_supported": 541,
+    "unverified": 35
+  },
+  "remaining_unverified": 35,
+  "new_independently_verified_malicious_C2_IPs": 0,
+  "own_memberships": 2,
+  "external_memberships": 663,
+  "unchanged_prior_unverified": 35,
+  "private_leads_unresolved": 25,
+  "new_tool_identities": 0,
+  "newly_selected_literal_IPs": 568,
+  "scope": "Original incident and honeypot evidence, independent static asset identities, and source-qualified software provenance."
+}
