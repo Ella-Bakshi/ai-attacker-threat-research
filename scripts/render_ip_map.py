@@ -223,7 +223,8 @@ def latest_changes(root, records):
     report = source.with_name('README.md')
     report_url = ('https://github.com/Ella-Bakshi/ai-attacker-threat-research/blob/main/'
                   + report.relative_to(root).as_posix()) if report.is_file() else None
-    return dict(date=reviewed_at.astimezone(dt.timezone.utc).date().isoformat(), report_url=report_url,
+    report_date = observation_date(summary.get('report_date')) or reviewed_at.astimezone(dt.timezone.utc).date().isoformat()
+    return dict(date=report_date, report_url=report_url,
                 new_evidence_records=count(summary.get('new_canonical_memberships')),
                 new_distinct_values=count(summary.get('new_master_values', summary.get('new_type_value_pairs'))),
                 new_map_ips=count(summary.get('newly_selected_literal_IPs')),

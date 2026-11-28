@@ -1,0 +1,33 @@
+{
+  "report_date": "2026-11-29",
+  "reviewed_at_utc": "2026-11-28T19:00:55.933732+00:00",
+  "new_canonical_memberships": 14,
+  "new_master_values": 13,
+  "additional_memberships": 1,
+  "classes": {
+    "deployment-leads": 2,
+    "campaign-context": 2,
+    "report-artifact-observables": 1,
+    "sourced-iocs": 7,
+    "report-host-network-artifacts": 2
+  },
+  "canonical_records": 20326,
+  "compact_records": 20096,
+  "master_values": 21746,
+  "master_only_values": 3728,
+  "review_states": {
+    "source_supported": 5326,
+    "historical_provider": 14424,
+    "artifact_supported": 541,
+    "unverified": 35
+  },
+  "remaining_unverified": 35,
+  "new_independently_verified_malicious_C2_IPs": 0,
+  "own_memberships": 0,
+  "external_memberships": 14,
+  "unchanged_prior_unverified": 35,
+  "private_leads_unresolved": 25,
+  "new_tool_identities": 0,
+  "newly_selected_literal_IPs": 4,
+  "scope": "Original Hunt.io public ARTEX and AI-assisted TencShell evidence. Seven account histories reviewed privately."
+}
