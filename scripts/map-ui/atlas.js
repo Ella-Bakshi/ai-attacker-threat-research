@@ -247,7 +247,53 @@ function densityColor(count,max){
 }
 var countryCounts;
 function drawDensity(){countryCounts=new Map();for(const row of selected)if(row.country_code)countryCounts.set(row.country_code,(countryCounts.get(row.country_code)||0)+1);const max=Math.max(1,...countryCounts.values());for(const path of $('land').children)path.style.fill=densityColor(countryCounts.get(path.dataset.country)||0,max);}
+function drawAsnRanking() {
+  const networks = new Map();
+  let unknown = 0;
+  for (const row of selected) {
+    if (!/^AS[1-9][0-9]*$/.test(row.asn)) {
+      unknown++;
+      continue;
+    }
+    let network = networks.get(row.asn);
+    if (!network) {
+      network = { asn: row.asn, count: 0, name: '' };
+      networks.set(row.asn, network);
+    }
+    network.count++;
+    const org = row.asn_org || row.hosting;
+    if (!network.name && org) {
+      const separator = org.indexOf(' - ');
+      network.name = separator < 0 ? org : org.slice(separator + 3);
+    }
+  }
+  const top = [...networks.values()]
+    .sort((a, b) => b.count - a.count || Number(a.asn.slice(2)) - Number(b.asn.slice(2)))
+    .slice(0, 6);
+  const summary = $('asn-summary');
+  if (top.length) {
+    summary.textContent = 'Unique IPs in this view, grouped by ASN.';
+    if (unknown) summary.textContent += ' ' + number(unknown) + ' without an ASN.';
+  } else {
+    summary.textContent = selected.length ? 'No ASN data for the selected IPs.' : 'No matching IPs.';
+  }
+  const items = top.map(network => {
+    const row = document.createElement('li');
+    const label = document.createElement('div');
+    label.append(text('div', network.asn, 'asn-code'));
+    if (network.name) label.append(text('div', network.name, 'asn-name'));
+    const track = text('span', '', 'bar-track');
+    track.setAttribute('aria-hidden', 'true');
+    const fill = text('span', '', 'bar-fill');
+    fill.style.width = (network.count / top[0].count * 100) + '%';
+    track.append(fill);
+    row.append(label, text('span', number(network.count), 'bar-count'), track);
+    return row;
+  });
+  $('asn-ranking').replaceChildren(...items);
+}
 function drawSidebar(){
+  drawAsnRanking();
   function bars(id,key,fill,choose){const totals=new Map();for(const row of selected){const values=key==='country'?[countryKey(row)]:arr(row,key);for(const value of values)totals.set(value,(totals.get(value)||0)+1);}const entries=[...totals].sort((a,b)=>b[1]-a[1]).slice(0,key==='country'?12:8),max=entries[0]?.[1]||1,fragment=document.createDocumentFragment();for(const [value,count]of entries){const button=text('button','','bar-row'),name=key==='country'?countryNames.get(value):value;button.setAttribute('aria-label','Filter '+name+', '+count+' addresses');button.append(text('span',name,'bar-label'));const track=text('span','','bar-track'),bar=text('span','','bar-fill');bar.style.width=Math.max(count/max*100,3)+'%';bar.style.background=fill;bar.style.display='block';track.append(bar);button.append(track,text('span',number(count),'bar-count'));button.addEventListener('click',()=>choose(value));fragment.append(button);}$(id).replaceChildren(fragment);if(!entries.length)$(id).append(text('p','No matching addresses.','basis'));}
   bars('country-bars','country','#2b6cb0',value=>{$('country').value=value;update({fit:true});});bars('framework-bars','frameworks','#d97706',value=>{$('framework').value=value;update({fit:true});});
 }

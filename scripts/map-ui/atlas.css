@@ -217,6 +217,28 @@ body{font-variant-numeric:tabular-nums}button,input,select{font:inherit;color:va
 .latest-address:hover { background: var(--bg); }
 .latest-changes .text-link { display: inline-block; font-size: .75rem; margin-top: 7px; }
 
+.asn-panel { min-width: 0; }
+.asn-panel .panel-note { margin: 0; color: var(--muted); }
+.asn-ranking { list-style: none; margin: 0; padding: 0; }
+.asn-ranking li {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: baseline;
+  gap: 3px 8px;
+  margin-top: 9px;
+  padding-top: 8px;
+  border-top: 1px solid var(--border);
+}
+.asn-code { color: var(--navy); font: 600 .76rem var(--mono); }
+.asn-name { color: var(--muted); font-size: .72rem; line-height: 1.4; overflow-wrap: anywhere; }
+.asn-ranking .bar-count { width: auto; }
+.asn-ranking .bar-track { grid-column: 1 / -1; height: 4px; margin-top: 3px; background: var(--border); }
+.asn-ranking .bar-fill { display: block; background: var(--blue); }
+
+@media (min-width: 769px) and (max-width: 849px) {
+  .latest-changes, .asn-panel { grid-column: 1 / -1; }
+}
+
 /* Tools are inside the viewport; status, legend, and island picker wrap in flow. */
 .map-topline {
   display: flex;
