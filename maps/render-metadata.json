@@ -1,9 +1,9 @@
 {
   "schema_version": "1.0",
   "renderer": "scripts/render_ip_map.py",
-  "rendered_at_utc": "2026-11-28T20:00:51.134393+00:00",
+  "rendered_at_utc": "2026-11-29T08:12:12.811551+00:00",
   "input": "data/ip-overview.json",
-  "input_sha256": "78804e0c34a163395224a7d1b2223032f7d664d7f71c6bb859cd9b88b4a692fe",
+  "input_sha256": "ab7fe011dd1c95cb721fdf202a87aa2ce1ecb520c22f5791ff1bffedfd0f833d",
   "geometry_source": "Natural Earth public-domain data via AshKyd/geojson-regions India POV; see maps/assets geometry provenance",
   "geometry_asset": "maps/assets/world-india-view.geojson",
   "geometry_sha256": "f16fb034333f7c07f0821cc63eeb7dd3f0818f656f0ba31ed0adcfae2c6240c8",
@@ -14,8 +14,8 @@
     "displayed_vertices": 51270,
     "simplification_degrees": 0
   },
-  "input_unique_ips": 10474,
-  "mapped_unique_ips": 10474,
+  "input_unique_ips": 10598,
+  "mapped_unique_ips": 10598,
   "unmapped_unique_ips": 0,
   "all_categories_default": true,
   "external_runtime_requests_required": false,
@@ -25,32 +25,32 @@
   "ui_reference": "https://github.com/Ella-Bakshi/cctv-scanner-result/tree/b234b7533d7d10933c43727e4f858500c88d587b",
   "embedded_font_sha256": "3100e775e8616cd2611beecfa23a4263d7037586789b43f035236a2e6fbd4c62",
   "overview": {
-    "evidence_records": 20535,
-    "distinct_master_values": 21955
+    "evidence_records": 20671,
+    "distinct_master_values": 22089
   },
   "latest_changes": {
     "date": "2026-11-29",
-    "report_url": "https://github.com/Ella-Bakshi/ai-attacker-threat-research/blob/main/reports/2026/2026-11-29-hunt-public-verification/README.md",
-    "new_evidence_records": 163,
-    "new_distinct_values": 163,
-    "new_map_ips": 94,
-    "dated_ips": 43,
+    "report_url": "https://github.com/Ella-Bakshi/ai-attacker-threat-research/blob/main/reports/2026/2026-11-29-daily-hunt/README.md",
+    "new_evidence_records": 136,
+    "new_distinct_values": 134,
+    "new_map_ips": 124,
+    "dated_ips": 5,
     "observations": [
       {
-        "ip": "23.224.79.106",
-        "display_ip": "23[.]224[.]79[.]106",
-        "first_seen": null,
-        "last_seen": "2026-11-19",
-        "description": "ThreatDefence reported an ARTEX console title and a favicon match on this endpoint.",
-        "source_url": "https://github.com/ThreatDefence/agentic-attack-detections/blob/12e37af3bcce482d0053e7241a31ba43a7ce0e64/exposure/consoles.csv#L337"
+        "ip": "185.136.15.2",
+        "display_ip": "185[.]136[.]15[.]2",
+        "first_seen": "2026-11-21",
+        "last_seen": null,
+        "description": "Historical NetScaler lab load balancer serving the operator's workspace directory.",
+        "source_url": "https://huntback.io/blog/pentagi-netscaler-lab-cve-2026-88771"
       },
       {
-        "ip": "23.224.79.107",
-        "display_ip": "23[.]224[.]79[.]107",
+        "ip": "38.76.202.246",
+        "display_ip": "38[.]76[.]202[.]246",
         "first_seen": null,
-        "last_seen": "2026-11-21",
-        "description": "ThreatDefence reported an ARTEX console title and a favicon match on this endpoint.",
-        "source_url": "https://github.com/ThreatDefence/agentic-attack-detections/blob/12e37af3bcce482d0053e7241a31ba43a7ce0e64/exposure/consoles.csv#L340"
+        "last_seen": "2026-11-25",
+        "description": "ThreatDefence published a historical HexStrike AI software observation on this service.",
+        "source_url": "https://github.com/ThreatDefence/agentic-attack-detections/blob/e737b21045e9f6b4dcaac4c3a881c11646c568e8/exposure/consoles.csv#L7901"
       }
     ]
   }

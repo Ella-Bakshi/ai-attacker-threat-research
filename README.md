@@ -12,7 +12,7 @@ The main CSV contains IP, source-observation timestamp, ASN, hosting/network org
 
 **This is a research inventory, not an automatic block list.** Review the [evidence classes and reliability limits](docs/indicator-reliability.md) before enforcement.
 
-The inventory total counts unique IP addresses across evidence classes. It does not count active AI agents, successful attacks or systems targeting a particular country. The current catalog has **20,535 canonical source records**; the master has **21,955 distinct type/value pairs**, including **3,728 master-only historical values**. These counts include hashes, domains, paths, patterns and multiple source memberships for one IP. They differ from the map's selected unique-IP count.
+The inventory total counts unique IP addresses across evidence classes. It does not count active AI agents, successful attacks or systems targeting a particular country. The current catalog has **20,671 canonical source records**; the master has **22,089 distinct type/value pairs**, including **3,728 master-only historical values**. These counts include hashes, domains, paths, patterns and multiple source memberships for one IP. They differ from the map's selected unique-IP count.
 
 ## Tool index
 
@@ -81,7 +81,7 @@ The original main-record cohorts contain **18 ARTEX-associated** and **9 CyberSt
 - [ARTEX incident indicators](frameworks/ARTEX/README.md)
 - [CyberStrikeAI incident indicators](frameworks/CyberStrikeAI/README.md)
 - [Research appendices](research/README.md)
-- [Compact research catalog](data/catalog.csv) and [master union](data/ALL-FOUND-master.csv): 21,955 distinct type/value records across evidence classes, not a count of malicious systems
+- [Compact research catalog](data/catalog.csv) and [master union](data/ALL-FOUND-master.csv): 22,089 distinct type/value records across evidence classes, not a count of malicious systems
 
 ## India-related evidence
 
@@ -107,6 +107,7 @@ The [catalog](data/catalog.csv) links each record to its evidence source. Accoun
 
 ### 2026-11-29
 
+- [Global public-source review](reports/2026/2026-11-29-daily-hunt/README.md) adds 136 source-linked records across campaign context and passive deployment.
 - [Public verification of remaining services](reports/2026/2026-11-29-hunt-public-verification/README.md) adds 163 historical passive software observations.
 - [Public verification of service observations](reports/2026/2026-11-29-hunt-event-comparison/README.md) adds 46 dated console observations from the public ThreatDefence inventory.
 - [Hunt.io service history and public research review](reports/2026/2026-11-29-hunt-provider-review/README.md) adds ARTEX evidence alongside separate TencShell, Hermes/Hades and PaperCut observations.

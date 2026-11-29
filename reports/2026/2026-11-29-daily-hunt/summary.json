@@ -1,0 +1,30 @@
+{
+  "report_date": "2026-11-29",
+  "reviewed_at_utc": "2026-11-29T08:12:03.075289+00:00",
+  "new_canonical_memberships": 136,
+  "new_master_values": 134,
+  "additional_memberships": 2,
+  "classes": {
+    "deployment-leads": 132,
+    "campaign-context": 3,
+    "report-artifact-observables": 1
+  },
+  "canonical_records": 20671,
+  "compact_records": 20441,
+  "master_values": 22089,
+  "master_only_values": 3728,
+  "review_states": {
+    "source_supported": 5562,
+    "historical_provider": 14533,
+    "artifact_supported": 541,
+    "unverified": 35
+  },
+  "remaining_unverified": 35,
+  "new_independently_verified_malicious_C2_IPs": 0,
+  "own_memberships": 0,
+  "external_memberships": 136,
+  "unchanged_prior_unverified": 35,
+  "new_tool_identities": 0,
+  "newly_selected_literal_IPs": 124,
+  "scope": "Global public primary reporting and qualified historical deployment evidence."
+}
