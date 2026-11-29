@@ -21,11 +21,13 @@ YOUR_PUBLIC_IP,YOUR_OBSERVATION_TIMESTAMP,,,
 
 Replace both placeholders with real evidence. The literal placeholders are not accepted as addresses. Use an ISO timestamp with an explicit offset when you know one; otherwise preserve the source precision and explain it. Blank observation time means unknown. `enriched_at_utc` is a separate lookup time and never substitutes for an attack observation.
 
+Each refresh recomputes source-derived timestamps from the catalog. A timestamp supplied or edited in the CSV retains its contributor-supplied basis. The CSV escapes formula-leading text for spreadsheets and keeps numeric coordinates numeric. The JSON preserves the source values and types.
+
 New CSV-only addresses enter as **unreviewed, confidence 0** with no inferred campaign or India association. An analyst may supply optional `manual_score` and `manual_confidence_basis` columns after review; the score is labeled contributor review and requires a written evidence basis. Update the underlying source-attributed catalog to establish a verified campaign relationship.
 
 The CSV is authoritative for the routine refresh: removing a row removes it from the next map. To add newly researched catalog addresses in bulk while preserving existing CSV rows, run the seed command below. The seed also includes historical IP literals found only in the full master, separately labeled `master-only-passive-lead`, with score 10; it does not promote shared CDN addresses or old software sightings to C2.
 
-Repository updates use the commit job's scoped GitHub token; no personal access token is embedded. The refresh runs on trusted `main` pushes and manual dispatch. Source processing has read-only repository access, and Pages permissions belong to the deployment job. A failed refresh leaves the prior published map available. Concurrent work uses ordinary fast-forward pushes; no force push is used.
+Repository updates use the commit job's scoped GitHub token. The build checks out the triggering commit with read-only repository access. The deployment job publishes a fixed list of map files and has separate Pages permissions. If `main` moves before the generated-file commit, that run stops and the previous deployment stays available. A later matching push or manual refresh can publish the newer revision.
 
 ## When an update becomes visible
 

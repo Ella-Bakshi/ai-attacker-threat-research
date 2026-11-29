@@ -25,12 +25,14 @@ def main():
         opener=urllib.request.build_opener(DatasetRedirectHandler())
         with opener.open(urllib.request.Request(url,headers={'User-Agent':'AI-Attacker-Threat-Research-enrichment/1.0'}),timeout=120) as response,temp.open('wb') as stream:
             if not allowed_download(response.geturl()):raise ValueError('Unexpected download redirect')
+            status=response.status
+            if status!=200:raise ValueError('Expected a complete dataset response')
             headers=response.headers
             while chunk:=response.read(1024*1024):
                 n+=len(chunk)
                 if n>200_000_000:raise ValueError('Dataset exceeded download size bound')
                 stream.write(chunk);digest.update(chunk)
-        temp.replace(target);r={'file':name,'source_url':url,'retrieved_at_utc':dt.datetime.now(dt.timezone.utc).isoformat(),'http_status':200,'bytes':n,'sha256':digest.hexdigest(),'last_modified_header':headers.get('Last-Modified'),'etag':headers.get('ETag')}
+        temp.replace(target);r={'file':name,'source_url':url,'retrieved_at_utc':dt.datetime.now(dt.timezone.utc).isoformat(),'http_status':status,'bytes':n,'sha256':digest.hexdigest(),'last_modified_header':headers.get('Last-Modified'),'etag':headers.get('ETag')}
         if name.endswith('.mmdb.gz'):
             unpacked=target.with_suffix('');temp=unpacked.with_suffix('.mmdb.partial');n=0
             with gzip.open(target,'rb') as source,temp.open('wb') as destination:

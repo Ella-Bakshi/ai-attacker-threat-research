@@ -218,7 +218,11 @@ function setTableOpen(open){$('inventory').classList.toggle('collapsed',!open);$
 $('toggle-table').addEventListener('click',()=>setTableOpen($('inventory').classList.contains('collapsed')));
 function toast(message){$('toast').textContent=message;$('toast').classList.add('show');clearTimeout(toastTimer);toastTimer=setTimeout(()=>$('toast').classList.remove('show'),2200);}
 async function copyText(value,message){try{if(navigator.clipboard&&isSecureContext)await navigator.clipboard.writeText(value);else{const area=text('textarea',value);area.style.position='fixed';area.style.opacity='0';document.body.append(area);area.select();if(!document.execCommand('copy'))throw new Error('Clipboard unavailable');area.remove();}toast(message);}catch{toast('Clipboard unavailable. Select the address text to copy.');}}
-function csvCell(value){let s=flat(value);if(/^[=+\-@\t\r]/.test(s))s="'"+s;return '"'+s.replaceAll('"','""')+'"';}
+function csvCell(value){
+  let cell=flat(value);
+  if(!Number.isFinite(value)&&/^(?:[\t\r\n]|\s*[=+@-])/.test(cell.replace(/^'+/,'')))cell="'"+cell;
+  return '"'+cell.replaceAll('"','""')+'"';
+}
 function selectedCSV(){const preferred=['ip','timestamp','asn','hosting','location','country_code','country_name','city','latitude','longitude','publication_categories','frameworks','campaigns','network_roles','india_targeting_scopes','india_campaign_c2_supported','self_derived','confidence_score','confidence_basis','record_ids','geo_status','source_urls'],fields=[...new Set([...preferred,...selected.flatMap(r=>Object.keys(r).filter(k=>!k.startsWith('_')))])];return '\ufeff'+[fields.map(csvCell).join(','),...selected.map(row=>fields.map(key=>csvCell(row[key])).join(','))].join('\r\n')+'\r\n';}
 $('download').addEventListener('click',()=>{const blob=new Blob([selectedCSV()],{type:'text/csv;charset=utf-8'}),url=URL.createObjectURL(blob),a=text('a','');a.href=url;a.download='ai-attacker-threat-research-filtered-ips.csv';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1000);toast(number(selected.length)+' addresses exported');});
 for(const id of ['about','methodology'])$(id).addEventListener('click',()=>$('source-dialog').showModal());$('close-dialog').addEventListener('click',()=>$('source-dialog').close());$('source-dialog').addEventListener('click',event=>{if(event.target===$('source-dialog')){const r=$('source-dialog').getBoundingClientRect();if(event.clientX<r.left||event.clientX>r.right||event.clientY<r.top||event.clientY>r.bottom)$('source-dialog').close();}});

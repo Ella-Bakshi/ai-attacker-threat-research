@@ -2,7 +2,7 @@
 
 Only reads local datasets. No IP targets, DNS resolvers or paid APIs are contacted.
 """
-import argparse,collections,csv,datetime as dt,hashlib,ipaddress,json,math,pathlib,sys,urllib.parse
+import argparse,collections,csv,datetime as dt,hashlib,ipaddress,json,math,pathlib,re,sys,urllib.parse
 from ip_enrichment import IP_TYPES,extract_ip,is_public,lookup_asn_sorted,confidence_for_records,latest_reported_timestamp,primary_reported_c2,review_state
 
 def load(p):return json.loads(p.read_text(encoding='utf-8-sig'))
@@ -54,20 +54,50 @@ def read_csv(path):
     if not path.exists():return []
     with path.open(encoding='utf-8-sig',newline='') as f:
         return [{k.strip().lower():v for k,v in r.items() if k is not None} for r in csv.DictReader(f)]
+
+FORMULA_PREFIX = re.compile(r"^(?:[\t\r\n]|\s*[=+@-])")
+OVERVIEW_INPUT_FIELDS = ('timestamp', 'timestamp_basis', 'manual_score', 'manual_confidence_basis')
+
+def csv_cell(value):
+    if isinstance(value,(list,dict)):
+        return json.dumps(value,ensure_ascii=False,separators=(',',':'))
+    if isinstance(value,str) and FORMULA_PREFIX.match(value.lstrip("'")):
+        return "'" + value
+    return value
+
+def input_csv_row(row):
+    # The overview CSV is both a spreadsheet export and a refresh input.
+    for field in OVERVIEW_INPUT_FIELDS:
+        value = row.get(field)
+        if value and value.startswith("'") and csv_cell(value[1:]) == value:
+            row[field] = value[1:]
+    return row
+
+def overview_timestamp(records, submitted, previous):
+    value = submitted.get('timestamp','').strip()
+    basis = submitted.get('timestamp_basis','').strip()
+    manually_edited = previous is not None and value != previous.get('timestamp','')
+    if value and (not basis or basis == 'contributor_supplied_unverified' or manually_edited):
+        return value, 'contributor_supplied_unverified'
+    return latest_reported_timestamp(records)
+
 def write_csv(path,rows):
     primary=['ip','timestamp','asn','hosting','location','latitude','longitude','confidence_score','confidence_basis']
     fields=primary+[k for k in dict.fromkeys(k for r in rows for k in r) if k not in primary]
     temp=path.with_suffix('.csv.tmp')
     with temp.open('w',encoding='utf-8',newline='') as f:
         w=csv.DictWriter(f,fieldnames=fields,lineterminator='\n');w.writeheader()
-        for r in rows:w.writerow({k:json.dumps(v,ensure_ascii=False,separators=(',',':')) if isinstance(v,(list,dict)) else v for k,v in r.items()})
+        for r in rows:w.writerow({key: csv_cell(value) for key,value in r.items()})
     temp.replace(path)
 
 def main():
     a=argparse.ArgumentParser();a.add_argument('--root',type=pathlib.Path,default=pathlib.Path(__file__).resolve().parents[1]);a.add_argument('--db-dir',type=pathlib.Path,default=pathlib.Path('work/enrichment-data'));a.add_argument('--seed-from-catalog',action='store_true');a.add_argument('--input-csv',type=pathlib.Path);args=a.parse_args()
     root=args.root.resolve();dbdir=args.db_dir.resolve();index=load(root/'data/index.json');records=[];inputs=[]
     for rel in index['record_files']+index.get('supplementary_record_files',[]):
-        b=(root/rel).read_bytes();rr=json.loads(b);records+=rr;inputs.append({'path':rel,'sha256':hashlib.sha256(b).hexdigest(),'records':len(rr)})
+        record_path=(root/rel).resolve()
+        if not record_path.is_relative_to(root):
+            raise ValueError('Indexed record path must be inside the repository: '+rel)
+        b=record_path.read_bytes();rr=json.loads(b);records+=rr;inputs.append({'path':rel,'sha256':hashlib.sha256(b).hexdigest(),'records':len(rr)})
     canonical_ips={p[0] for r in records if r['indicator_type'] in IP_TYPES and (p:=extract_ip(r['indicator'],r['indicator_type']))}
     master_path=root/'data/ALL-FOUND-master.csv';master_bytes=master_path.read_bytes();master_rows=read_csv(master_path)
     inputs.append({'path':'data/ALL-FOUND-master.csv','sha256':hashlib.sha256(master_bytes).hexdigest(),'records':len(master_rows),'purpose':'Only scalar IPs absent from the curated catalog; historical master-only leads, never promoted to C2.'})
@@ -95,7 +125,7 @@ def main():
     for r in existing:
         ip=str(ipaddress.ip_address(r['ip'].strip()))
         if ip in submitted:raise ValueError('Duplicate input CSV IP: '+ip)
-        submitted[ip]=r
+        submitted[ip]=input_csv_row(r)
     addresses=set(lookup)|set(submitted) if args.seed_from_catalog else set(submitted)
     if not addresses:raise ValueError('No IPs. Seed with --seed-from-catalog or supply --input-csv.')
     snapshots=[x for x in load(dbdir/'snapshots.json') if x['file'].startswith(('ip2asn-','dbip-'))];snapby={s['file']:s for s in snapshots}
@@ -125,10 +155,7 @@ def main():
                     method='manual_score_capped_by_reviewed_evidence'
                 else:
                     score=requested_score;basis=manual_basis;method='contributor_manual_review';score_ids=[]
-            timestamp,basis_time=latest_reported_timestamp(rr)
-            if inp.get('timestamp','').strip():
-                timestamp=inp['timestamp'].strip();basis_time=inp.get('timestamp_basis','').strip() or 'contributor_supplied_unverified'
-                if ip in prior_output and timestamp!=prior_output[ip].get('timestamp',''):basis_time='contributor_supplied_unverified'
+            timestamp,basis_time=overview_timestamp(rr,inp,prior_output.get(ip))
             cats=sorted({r['publication_category'] for r in rr}) or ['unverified-manual-submission'];role_values=sorted({r['role'] for r in rr});nroles=set()
             for r in rr:
                 rid=r['record_id'];cat=r['publication_category']
