@@ -108,7 +108,7 @@ These entries verify software identity. Reported abuse, where available, has its
 | [HalberdStrike](https://github.com/kuaiyelink/HalberdStrike) | LLM assessment harness; PenTestGPT-inspired design is a maintainer claim, not independently verified code lineage. | No GitHub release found |
 | [Bulwark](https://github.com/bulwark-sec/bulwark) | Pinned LICENSE/top badges say AGPL-3.0; README footer claims Apache-2.0. Conflict unresolved. | v5.26.0 (2026-06-10) |
 | [0security](https://github.com/0sec-labs/0security) | Canonical repository now `0sec-labs/0security`; the old `0` alias verified. Both license files checked; disclosure totals unverified. | [v0.41.0](https://github.com/0sec-labs/0security/releases/tag/v0.41.0) (2026-11-20) |
-| [DarkMoon](https://github.com/ASCIT31/Dark-Moon) | Upstream-described autonomous local-LLM assessment framework and privacy gateway; source/runtime/benchmark claims remain distinct. No malicious use established. | [v1.6.0](https://github.com/ASCIT31/Dark-Moon/releases/tag/v1.6.0) (2026-10-25) |
+| [DarkMoon](https://github.com/ASCIT31/Dark-Moon) | Upstream-described autonomous local-LLM assessment framework and privacy gateway; source/runtime/benchmark claims remain distinct. No malicious use established. | [v1.7.0](https://github.com/ASCIT31/Dark-Moon/releases/tag/v1.7.0) (2026-11-20) |
 
 Acronis [reports HalberdStrike use in BOSSAI operations](https://www.acronis.com/en/tru/posts/bossai-inside-the-ai-attack-mesh-that-targeted-taiwans-emergency-services/). The reported owner/name match the indexed upstream; the exact deployed revision, modifications and bytes remain unknown. The report describes operator-mediated transfers of reconnaissance reports, not direct autonomous communication between those agents.
 
@@ -175,3 +175,7 @@ GitHub release records update nine entries: BaaRai ARTEX, Shannon, RedAmon, Xalg
 - **AntiFox.** The pinned November 17 source contains distinct enrichment and self-update User-Agent strings. The matches identify source-level software behavior and can help correlate logs. Both headers can be copied or changed. [Enrichment source](https://github.com/AntiFox-AI/antifox/blob/b8d75102b0af0be6a9627d1d857fbd01b55be2cc/enrich/enrich.go#L233) · [Updater source](https://github.com/AntiFox-AI/antifox/blob/b8d75102b0af0be6a9627d1d857fbd01b55be2cc/selfupdate/github.go#L17).
 
 The existing [sapper-v2](https://github.com/N1nEmAn/sapper-v2) entry now links three exact software identifiers from the pinned source, covering the CLI file, local graph HTML title, and installer/graph artifact pattern. The MIT license, separate `v18-champion` release, and unknown abuse status retain their earlier scope. [Source records](../reports/2026/2026-11-21-peer-review/README.md).
+
+## 30 November source and release review
+
+The registry records current default-branch observations for BaaRai ARTEX, Strix, and DarkMoon alongside the historical inspected pins. DarkMoon v1.7.0 is published under AGPL-3.0. The earlier inspected GPL-3.0 source pin remains dated in the registry. [DarkMoon release](https://github.com/ASCIT31/Dark-Moon/releases/tag/v1.7.0) · [30 November review](../reports/2026/2026-11-30-daily-hunt/README.md)

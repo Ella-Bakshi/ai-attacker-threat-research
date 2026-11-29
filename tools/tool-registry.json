@@ -193,6 +193,14 @@
         "html_url": "https://github.com/BaaRai/ARTEX/releases/tag/v0.6.0"
       },
       "tag_commit": "22ae88afabf66e47e73644a0528d8b427c4c80b8"
+    },
+    "latest_default_branch_observation": {
+      "branch": "main",
+      "commit": "becc47a58fa8859274a9fcd5cd9e599173f5445b",
+      "tree": "64ded7a251142b5148d996f1cb2015f9665065ca",
+      "commit_timestamp_utc": "2026-11-28T23:19:15Z",
+      "reviewed_at_utc": "2026-11-29T20:21:17.037394+00:00",
+      "source_url": "https://github.com/BaaRai/ARTEX/commit/becc47a58fa8859274a9fcd5cd9e599173f5445b"
     }
   },
   {
@@ -742,7 +750,15 @@
     "global_novelty_claimed": false,
     "baseline_entry": true,
     "tool_id": "usestrix--strix",
-    "source_identification_hypotheses": []
+    "source_identification_hypotheses": [],
+    "latest_default_branch_observation": {
+      "branch": "main",
+      "commit": "aa66dc203809235d11a3d117a9f8d524a1d741ee",
+      "tree": "94854bc3c87ca61f1412fe06e4b04cccac9a9abd",
+      "commit_timestamp_utc": "2026-11-27T19:37:22Z",
+      "reviewed_at_utc": "2026-11-29T20:21:17.037394+00:00",
+      "source_url": "https://github.com/usestrix/strix/commit/aa66dc203809235d11a3d117a9f8d524a1d741ee"
+    }
   },
   {
     "name": "PentestGPT",
@@ -4210,12 +4226,15 @@
     "license_qualification": "Official README describes GPLv3 and full pinned LICENSE is GNU GPL version3. This does not verify dependency or separately marketed Pro-edition licensing.",
     "license_source_url": "https://github.com/ASCIT31/Dark-Moon/blob/edfe9cb12a263036a0c3dc1af604713e8197cce9/LICENSE",
     "latest_release": {
-      "name": "DarkMoon v1.6.0 — Signal-driven vulnerability scanning",
-      "tag_name": "v1.6.0",
-      "published_at": "2026-10-25T12:10:25Z",
+      "name": "DarkMoon v1.7.0 — AGPL-3.0, executive security views, Terminal Explorer, attack paths",
+      "tag_name": "v1.7.0",
+      "published_at": "2026-11-20T21:38:41Z",
       "prerelease": false,
       "draft": false,
-      "html_url": "https://github.com/ASCIT31/Dark-Moon/releases/tag/v1.6.0"
+      "html_url": "https://github.com/ASCIT31/Dark-Moon/releases/tag/v1.7.0",
+      "tag_commit": "a26a905cf0e5b988131e4fd8024cd88bb65fea77",
+      "license_at_tag": "AGPL-3.0",
+      "license_source_url": "https://github.com/ASCIT31/Dark-Moon/blob/a26a905cf0e5b988131e4fd8024cd88bb65fea77/LICENSE"
     },
     "reviewed_at_utc": "2026-11-15T17:52:20.285883+00:00",
     "retrieved_at_utc": "",
@@ -4287,7 +4306,23 @@
         "evidence": "https://raw.githubusercontent.com/ASCIT31/Dark-Moon/edfe9cb12a263036a0c3dc1af604713e8197cce9/README.md",
         "statement": "New registry identity, not a first public discovery or deployment finding."
       }
-    ]
+    ],
+    "latest_default_branch_observation": {
+      "branch": "master",
+      "commit": "bb1b70cef54c01344e90b373d48bd9a7f91e5dfe",
+      "tree": "78ad3d973fab90ea3a09ab2514683ce1aabef103",
+      "commit_timestamp_utc": "2026-11-22T19:32:12Z",
+      "reviewed_at_utc": "2026-11-29T20:21:17.037394+00:00",
+      "source_url": "https://github.com/ASCIT31/Dark-Moon/commit/bb1b70cef54c01344e90b373d48bd9a7f91e5dfe"
+    },
+    "previous_release_observation": {
+      "name": "DarkMoon v1.6.0 — Signal-driven vulnerability scanning",
+      "tag_name": "v1.6.0",
+      "published_at": "2026-10-25T12:10:25Z",
+      "prerelease": false,
+      "draft": false,
+      "html_url": "https://github.com/ASCIT31/Dark-Moon/releases/tag/v1.6.0"
+    }
   },
   {
     "name": "LuaN1aoAgent",
