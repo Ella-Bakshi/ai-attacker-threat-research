@@ -1,9 +1,9 @@
 {
   "schema_version": "1.0",
   "renderer": "scripts/render_ip_map.py",
-  "rendered_at_utc": "2026-11-29T20:44:04.905570+00:00",
+  "rendered_at_utc": "2026-12-02T13:27:01.382040+00:00",
   "input": "data/ip-overview.json",
-  "input_sha256": "ec27b4ce50e08521697fcb05053079732981c74a938e2c1c4fd17d6dabe1efe5",
+  "input_sha256": "f7d46f0ef544d3a7abc199f8d8de9b679d5c6a1037a9b1fbe2f609c0092d068e",
   "geometry_source": "Natural Earth public-domain data via AshKyd/geojson-regions India POV; see maps/assets geometry provenance",
   "geometry_asset": "maps/assets/world-india-view.geojson",
   "geometry_sha256": "f16fb034333f7c07f0821cc63eeb7dd3f0818f656f0ba31ed0adcfae2c6240c8",
@@ -14,8 +14,8 @@
     "displayed_vertices": 51270,
     "simplification_degrees": 0
   },
-  "input_unique_ips": 10689,
-  "mapped_unique_ips": 10689,
+  "input_unique_ips": 10795,
+  "mapped_unique_ips": 10795,
   "unmapped_unique_ips": 0,
   "all_categories_default": true,
   "external_runtime_requests_required": false,
@@ -25,16 +25,33 @@
   "ui_reference": "https://github.com/Ella-Bakshi/cctv-scanner-result/tree/b234b7533d7d10933c43727e4f858500c88d587b",
   "embedded_font_sha256": "3100e775e8616cd2611beecfa23a4263d7037586789b43f035236a2e6fbd4c62",
   "overview": {
-    "evidence_records": 20821,
-    "distinct_master_values": 22239
+    "evidence_records": 21008,
+    "distinct_master_values": 22403
   },
   "latest_changes": {
-    "date": "2026-11-30",
-    "report_url": "https://github.com/Ella-Bakshi/ai-attacker-threat-research/blob/main/reports/2026/2026-11-30-dated-hostname-observations/README.md",
-    "new_evidence_records": 2,
-    "new_distinct_values": 2,
-    "new_map_ips": 0,
-    "dated_ips": 0,
-    "observations": []
+    "date": "2026-12-02",
+    "report_url": "https://github.com/Ella-Bakshi/ai-attacker-threat-research/blob/main/reports/2026/2026-12-02-daily-hunt/README.md",
+    "new_evidence_records": 187,
+    "new_distinct_values": 164,
+    "new_map_ips": 106,
+    "dated_ips": 4,
+    "observations": [
+      {
+        "ip": "106.13.223.100",
+        "display_ip": "106[.]13[.]223[.]100",
+        "first_seen": null,
+        "last_seen": "2026-11-30",
+        "description": "ScanMalware archived a branded ARTEX service on this exact IP and port.",
+        "source_url": "https://scanmalware.com/result/1f5b994d-8bf4-4e48-b8ff-b4141840192b"
+      },
+      {
+        "ip": "103.115.57.99",
+        "display_ip": "103[.]115[.]57[.]99",
+        "first_seen": null,
+        "last_seen": "2026-12-01",
+        "description": "ScanMalware archived a branded CyberStrikeAI service on this exact IP and port.",
+        "source_url": "https://scanmalware.com/result/5b74075f-df99-490c-a11f-66357d1307b6"
+      }
+    ]
   }
 }

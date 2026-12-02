@@ -14,12 +14,12 @@ Each entry records its owner, aliases, pinned revision, documentation/resources,
 
 | Project and source | What it does, according to its maintainer | Latest visible release |
 |---|---|---|
-| [ARTEX](https://github.com/BaaRai/ARTEX) | Go/Next.js multi-agent penetration-testing platform with planning, tool execution and optional offensive workflows. | [v0.7.0](https://github.com/BaaRai/ARTEX/releases/tag/v0.7.0) (2026-11-21) |
+| [ARTEX](https://github.com/BaaRai/ARTEX) | Go/Next.js multi-agent penetration-testing platform with planning, tool execution and optional offensive workflows. | [v0.7.1](https://github.com/BaaRai/ARTEX/releases/tag/v0.7.1) (2026-12-01) |
 | [CyberStrikeAI](https://github.com/AIPentest/CyberStrikeAI) | Security automation workspace combining agent planning, MCP tools, human oversight, evidence, workflows and optional C2 capabilities. | Last observed v1.8.1 (2026-11-19). [Open edition withdrawn 26 November](https://threatbook.io/press-releases/threatbook-discontinues-cyberstrikeai-open-source-version). |
 | [PentAGI](https://github.com/vxcontrol/pentagi) | Self-hosted multi-agent penetration-testing system using LLMs and conventional security tools. | v2.2.0 (2026-10-05) |
 | [AutoCVE](https://github.com/larlarua/AutoCVE) | Multi-agent source auditing and vulnerability verification/reporting platform with sandboxed tool workflows. | v1.0.5 (2026-07-12), with later source tags |
 | [HexStrike AI](https://github.com/0x4m4/hexstrike-ai) | MCP-oriented security automation framework exposing conventional assessment tools to AI clients. | No GitHub release found |
-| [Strix](https://github.com/usestrix/strix) | Autonomous application-testing agents described as combining runtime assessment and vulnerability verification. | v1.7.1 (2026-11-10) |
+| [Strix](https://github.com/usestrix/strix) | Autonomous application-testing agents described as combining runtime assessment and vulnerability verification. | [v1.8.0](https://github.com/usestrix/strix/releases/tag/v1.8.0) (2026-11-30) |
 | [PentestGPT](https://github.com/GreyDGL/PentestGPT) | LLM-driven penetration-testing research/tooling with separate legacy and autonomous agent interfaces. | v1.0.0 (2025-12-24) |
 | [CAI](https://github.com/aliasrobotics/cai) | Archived framework for building specialized AI security-testing agents. | No GitHub release found |
 

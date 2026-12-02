@@ -1,0 +1,31 @@
+{
+  "report_date": "2026-12-02",
+  "reviewed_at_utc": "2026-12-02T13:25:24.056030+00:00",
+  "new_canonical_memberships": 187,
+  "new_master_values": 164,
+  "additional_memberships": 23,
+  "classes": {
+    "sourced-iocs": 5,
+    "report-artifact-observables": 29,
+    "software-fingerprints": 20,
+    "deployment-leads": 133
+  },
+  "canonical_records": 21008,
+  "compact_records": 20778,
+  "master_values": 22403,
+  "master_only_values": 3728,
+  "review_states": {
+    "source_supported": 5651,
+    "historical_provider": 14751,
+    "artifact_supported": 571,
+    "unverified": 35
+  },
+  "remaining_unverified": 35,
+  "new_independently_verified_malicious_C2_IPs": 0,
+  "own_memberships": 10,
+  "external_memberships": 177,
+  "unchanged_prior_unverified": 35,
+  "new_tool_identities": 0,
+  "newly_selected_literal_IPs": 106,
+  "scope": "Original incident evidence, dated public service observations and version-specific software fingerprints."
+}

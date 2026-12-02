@@ -60,7 +60,8 @@
     "reports/2026/2026-11-29-daily-hunt/records.json",
     "reports/2026/2026-11-29-dated-service-archives/records.json",
     "reports/2026/2026-11-30-daily-hunt/records.json",
-    "reports/2026/2026-11-30-dated-hostname-observations/records.json"
+    "reports/2026/2026-11-30-dated-hostname-observations/records.json",
+    "reports/2026/2026-12-02-daily-hunt/records.json"
   ],
   "supplementary_scope": "Separate India AI-campaign, independent public-artifact, and dated global AI-tool/campaign research; evidence classes and attribution remain distinct."
 }
