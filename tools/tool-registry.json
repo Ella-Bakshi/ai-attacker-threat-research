@@ -747,9 +747,11 @@
     "existing_fingerprint_resources": [
       "https://github.com/Ella-Bakshi/ai-attacker-threat-research/blob/main/reports/2026/2026-11-11-global-ai-tooling/our-source-fingerprints.csv"
     ],
-    "observed_abuse": "unknown",
-    "observed_abuse_basis": "No tool-specific malicious-use conclusion added by this bounded metadata refresh.",
-    "observed_abuse_primary_sources": [],
+    "observed_abuse": "yes-reported-at-framework-level",
+    "observed_abuse_basis": "GTIG reported on May 11 that a suspected PRC-nexus actor deployed Strix alongside HexStrike in activity against two East Asian organizations. The report establishes actor use at the framework level and leaves the exact deployed revision unspecified.",
+    "observed_abuse_primary_sources": [
+      "https://cloud.google.com/blog/topics/threat-intelligence/ai-vulnerability-exploitation-initial-access"
+    ],
     "ioc_status": "tool-registry-only; generic software identity is not a malicious IOC or a claim of live C2",
     "new_network_iocs": 0,
     "sources": [
@@ -776,7 +778,9 @@
       "prerelease": false,
       "draft": false,
       "html_url": "https://github.com/usestrix/strix/releases/tag/v1.7.1"
-    }
+    },
+    "observed_abuse_reviewed_at_utc": "2026-12-03T13:32:19.783473+00:00",
+    "observed_abuse_identity_scope": "framework-level historical observation"
   },
   {
     "name": "PentestGPT",
@@ -2414,15 +2418,16 @@
     "license_qualification": "GitHub license metadata and upstream README; no legal interpretation or third-party-component coverage implied.",
     "license_source_url": "https://github.com/samugit83/redamon/blob/442debbf95ff6f4cace7f9f8e134780aa3eb7d60/LICENSE",
     "latest_release": {
-      "name": "v7.9.0 - AI Navigator, Tradecraft 2.0, tenant-filter fixes",
-      "tag_name": "v7.9.0",
-      "published_at": "2026-11-19T19:03:22Z",
-      "prerelease": false,
+      "name": "v8.0.0 - White-box mode, agent findings on the Priority Board, wordlists, project logs",
+      "tag_name": "v8.0.0",
+      "published_at": "2026-11-28T20:32:44Z",
       "draft": false,
-      "html_url": "https://github.com/samugit83/redamon/releases/tag/v7.9.0"
+      "prerelease": false,
+      "html_url": "https://github.com/samugit83/redamon/releases/tag/v8.0.0",
+      "tag_commit": "e384d6a9425bb55890639b45f7d95e5a3ac69f80"
     },
     "lifecycle_stage": "released; not executed or benchmarked",
-    "lifecycle_basis": "Pinned README badge says v7.7.2; latest visible GitHub release object is v7.5.1. Keep source/badge/release versions distinct.",
+    "lifecycle_basis": "The pinned README and source revision remain historical. v8.0.0 is the current stable GitHub Release, and v8.0.3 is a later source tag.",
     "horizon_evidence": [],
     "resources": [
       {
@@ -2465,10 +2470,12 @@
       }
     ],
     "runtime_fingerprint_status": "Not derived or runtime-tested in this bounded metadata lane.",
-    "observed_abuse": "unknown",
-    "observed_abuse_basis": "Inclusion in a public tooling catalog and exposed-console counts do not establish malicious use of this project/revision.",
-    "observed_abuse_primary_sources": [],
-    "ioc_status": "tool-registry-only; no new IP/domain/C2 or malicious-operator claim",
+    "observed_abuse": "yes-reported-at-framework-level",
+    "observed_abuse_basis": "Arctic Wolf Labs explicitly includes RedAmon among frameworks it observed in connection with malicious activity in its December 2 report. The report supports framework-level association and leaves the exact deployed revision and RedAmon-specific incident outcomes unspecified.",
+    "observed_abuse_primary_sources": [
+      "https://arcticwolf.com/resources/blog/agentic-intrusions-in-the-wild/"
+    ],
+    "ioc_status": "Version-pinned software fingerprints and framework-level historical abuse context are cataloged separately.",
     "new_network_iocs": 0,
     "sources": [
       "https://github.com/samugit83/redamon/blob/442debbf95ff6f4cace7f9f8e134780aa3eb7d60/README.md",
@@ -2479,27 +2486,52 @@
     "tool_id": "samugit83--redamon",
     "source_identification_hypotheses": [],
     "release_review": {
-      "reviewed_at_utc": "2026-11-21T17:09:11.439785+00:00",
-      "source_url": "https://github.com/samugit83/redamon/releases/tag/v7.9.0",
-      "scope": "GitHub latest stable release metadata. The inspected source revisions are historical references. Campaign version and deployment claims require separate evidence.",
-      "retrieved_at_utc": "",
-      "retrieval_time_scope": "Release and latest metadata retrieved through the GitHub connector during this review. The connector supplies no transport timestamp.",
+      "reviewed_at_utc": "2026-12-03T13:26:04Z",
+      "source_url": "https://api.github.com/repos/samugit83/redamon/releases/latest",
+      "scope": "Latest stable GitHub Release. Its uploaded-asset list is empty. The later v8.0.3 annotated source tag has no matching public GitHub Release object. The original inspected source pin provides historical provenance.",
       "previous_latest_release": {
-        "name": "v7.8.0 - Project sharing, the IAM console, RBAC on by default",
-        "tag_name": "v7.8.0",
-        "published_at": "2026-11-14T15:34:24Z",
-        "html_url": "https://github.com/samugit83/redamon/releases/tag/v7.8.0",
+        "name": "v7.9.0 - AI Navigator, Tradecraft 2.0, tenant-filter fixes",
+        "tag_name": "v7.9.0",
+        "published_at": "2026-11-19T19:03:22Z",
         "prerelease": false,
-        "draft": false
+        "draft": false,
+        "html_url": "https://github.com/samugit83/redamon/releases/tag/v7.9.0"
       },
+      "verified_source_tags": [
+        {
+          "tag": "v8.0.3",
+          "tagged_at_utc": "2026-12-02T15:37:18Z",
+          "commit": "03c570a3907f4dae37e2e679bdd3c6504da4c1e9",
+          "git_tag_object": "4ef807bac796d6116444b7ae05d64ebbe2a282e1",
+          "source_url": "https://api.github.com/repos/samugit83/redamon/git/tags/4ef807bac796d6116444b7ae05d64ebbe2a282e1",
+          "release_object_http_status": 404
+        }
+      ],
       "previous_release_review": {
-        "reviewed_at_utc": "2026-11-15T09:37:30.945347+00:00",
-        "source_url": "https://github.com/samugit83/redamon/releases/tag/v7.8.0",
-        "scope": "Latest public stable-release metadata. Historical pinned README/source fingerprint retained; no campaign/deployed version inference.",
-        "maintainer_reported_changes": "Maintainer reports multi-user identity/access management and scoped project sharing.",
-        "retrieved_at_utc": "2026-11-15T09:35:27.491Z"
+        "reviewed_at_utc": "2026-11-21T17:09:11.439785+00:00",
+        "source_url": "https://github.com/samugit83/redamon/releases/tag/v7.9.0",
+        "scope": "GitHub latest stable release metadata. The inspected source revisions are historical references. Campaign version and deployment claims require separate evidence.",
+        "retrieved_at_utc": "",
+        "retrieval_time_scope": "Release and latest metadata retrieved through the GitHub connector during this review. The connector supplies no transport timestamp.",
+        "previous_latest_release": {
+          "name": "v7.8.0 - Project sharing, the IAM console, RBAC on by default",
+          "tag_name": "v7.8.0",
+          "published_at": "2026-11-14T15:34:24Z",
+          "html_url": "https://github.com/samugit83/redamon/releases/tag/v7.8.0",
+          "prerelease": false,
+          "draft": false
+        },
+        "previous_release_review": {
+          "reviewed_at_utc": "2026-11-15T09:37:30.945347+00:00",
+          "source_url": "https://github.com/samugit83/redamon/releases/tag/v7.8.0",
+          "scope": "Latest public stable-release metadata. Historical pinned README/source fingerprint retained; no campaign/deployed version inference.",
+          "maintainer_reported_changes": "Maintainer reports multi-user identity/access management and scoped project sharing.",
+          "retrieved_at_utc": "2026-11-15T09:35:27.491Z"
+        }
       }
-    }
+    },
+    "observed_abuse_reviewed_at_utc": "2026-12-03T13:32:19.783473+00:00",
+    "observed_abuse_identity_scope": "framework-level historical observation"
   },
   {
     "name": "Decepticon",

@@ -49,7 +49,7 @@ Each entry records its owner, aliases, pinned revision, documentation/resources,
 
 | Project and source | Maintainer-described purpose | Latest visible release |
 |---|---|---|
-| [RedAmon](https://github.com/samugit83/redamon) | Self-hosted assessment agents organize findings in a graph and propose remediations, with documented approval gates. | [v7.9.0](https://github.com/samugit83/redamon/releases/tag/v7.9.0) (2026-11-19) |
+| [RedAmon](https://github.com/samugit83/redamon) | Self-hosted assessment agents organize findings in a graph and propose remediations, with documented approval gates. | [v8.0.0](https://github.com/samugit83/redamon/releases/tag/v8.0.0) (2026-11-28) |
 | [Decepticon](https://github.com/BitterSecurity/Decepticon) | Agent framework for orchestrating red-team assessment workflows and security-tool interactions. | v2.2.2 (2026-10-28) |
 | [PentestAgent](https://github.com/GH05TCREW/pentestagent) | Agent-based black-box security testing with workflows for authorized assessments and bug-bounty research. | No GitHub release found |
 | [Cybermes](https://github.com/Zyrexnn/Cybermes) | Security-focused harness combining a Hermes engine, specialized skills and model/tool orchestration. | v3.5.1 (2026-11-13) |
