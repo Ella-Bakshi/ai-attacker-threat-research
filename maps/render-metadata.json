@@ -1,9 +1,9 @@
 {
   "schema_version": "1.0",
   "renderer": "scripts/render_ip_map.py",
-  "rendered_at_utc": "2026-12-04T16:43:25.642414+00:00",
+  "rendered_at_utc": "2026-12-04T16:58:15.696782+00:00",
   "input": "data/ip-overview.json",
-  "input_sha256": "4d9d3fb9d0b9559f15acbce178631c9c8379663f89737890f1bdda2dfbb48e07",
+  "input_sha256": "5ac0e2713b56ca35cfb93fee269e048c5f838b19accf72216f1b34524e02e7c2",
   "geometry_source": "Natural Earth public-domain data via AshKyd/geojson-regions India POV; see maps/assets geometry provenance",
   "geometry_asset": "maps/assets/world-india-view.geojson",
   "geometry_sha256": "f16fb034333f7c07f0821cc63eeb7dd3f0818f656f0ba31ed0adcfae2c6240c8",
@@ -25,16 +25,33 @@
   "ui_reference": "https://github.com/Ella-Bakshi/cctv-scanner-result/tree/b234b7533d7d10933c43727e4f858500c88d587b",
   "embedded_font_sha256": "3100e775e8616cd2611beecfa23a4263d7037586789b43f035236a2e6fbd4c62",
   "overview": {
-    "evidence_records": 21084,
+    "evidence_records": 21087,
     "distinct_master_values": 22476
   },
   "latest_changes": {
     "date": "2026-12-04",
-    "report_url": "https://github.com/Ella-Bakshi/ai-attacker-threat-research/blob/main/reports/2026/2026-12-04-daily-hunt/README.md",
-    "new_evidence_records": 25,
-    "new_distinct_values": 24,
-    "new_map_ips": 3,
-    "dated_ips": 0,
-    "observations": []
+    "report_url": "https://github.com/Ella-Bakshi/ai-attacker-threat-research/blob/main/reports/2026/2026-12-04-dated-endpoint-followup/README.md",
+    "new_evidence_records": 3,
+    "new_distinct_values": 0,
+    "new_map_ips": 0,
+    "dated_ips": 3,
+    "observations": [
+      {
+        "ip": "38.244.50.120",
+        "display_ip": "38[.]244[.]50[.]120",
+        "first_seen": null,
+        "last_seen": "2026-08-22",
+        "description": "Hunt.io recorded an exposed campaign-associated directory at this IP and port.",
+        "source_url": "https://hunt.io/blog/artex-south-korea-bank-infrastructure#Infrastructure_Discovery_and_Initial_Pivoting"
+      },
+      {
+        "ip": "23.248.226.250",
+        "display_ip": "23[.]248[.]226[.]250",
+        "first_seen": null,
+        "last_seen": "2026-09-26",
+        "description": "Hunt.io last recorded this exposed directory on the campaign-linked jump host on 26 September 2026.",
+        "source_url": "https://hunt.io/blog/artex-south-korea-bank-infrastructure#Infrastructure_Discovery_and_Initial_Pivoting"
+      }
+    ]
   }
 }

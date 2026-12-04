@@ -12,7 +12,7 @@ The main CSV contains IP, source-observation timestamp, ASN, hosting/network org
 
 **This is a research inventory, not an automatic block list.** Review the [evidence classes and reliability limits](docs/indicator-reliability.md) before enforcement.
 
-The inventory total counts unique IP addresses across evidence classes. It does not count active AI agents, successful attacks or systems targeting a particular country. The current catalog has **21,084 canonical source records**; the master has **22,476 distinct type/value pairs**, including **3,728 master-only historical values**. These counts include hashes, domains, paths, patterns and multiple source memberships for one IP. They differ from the map's selected unique-IP count.
+The inventory total counts unique IP addresses across evidence classes. It does not count active AI agents, successful attacks or systems targeting a particular country. The current catalog has **21,087 canonical source records**; the master has **22,476 distinct type/value pairs**, including **3,728 master-only historical values**. These counts include hashes, domains, paths, patterns and multiple source memberships for one IP. They differ from the map's selected unique-IP count.
 
 ## Tool index
 
@@ -97,7 +97,7 @@ The separate [India AI campaign supplement](india/additional-ai-campaigns/README
 
 ## Sources & Credits
 
-- **Incident research** includes Hunt.io, Cisco Talos, Microsoft, Google Threat Intelligence, and other original publishers cited in the records. [Hunt.io review](reports/2026/2026-11-29-hunt-provider-review/README.md) · [Research source directory](docs/research-source-directory.md)
+- **Incident research** includes Hunt.io, Cisco Talos, Microsoft, Google Threat Intelligence, and other original publishers cited in the records. [Hunt.io public investigation](https://hunt.io/blog/artex-south-korea-bank-infrastructure) · [Hunt.io review](reports/2026/2026-11-29-hunt-provider-review/README.md) · [Research source directory](docs/research-source-directory.md)
 - **Public deployment evidence** includes Offensive Agency and SGITF, both using ONYPHE data, ThreatDefence’s public Shodan-based inventory, ScanMalware’s historical scans, and Censys public research. [Provider review](reports/2026/2026-11-25-provider-review/README.md) · [Public verification](reports/2026/2026-11-29-hunt-public-verification/README.md) · [Censys cross-check](reports/2026/2026-11-19-censys-crosscheck/README.md)
 - **Map data** uses IPtoASN, IP Geolocation by DB-IP, and Natural Earth geometry via AshKyd. [Data and license credits](docs/enrichment-and-map.md#data-sources-and-location-checks) · [Map geometry credit](maps/assets/BOUNDARY-NOTE.md)
 
@@ -108,6 +108,7 @@ The [catalog](data/catalog.csv) links each record to its evidence source. Accoun
 ### 2026-12-04
 
 - [Global threat research](reports/2026/2026-12-04-daily-hunt/README.md) adds 25 source-linked records.
+- [Dated endpoint follow-up](reports/2026/2026-12-04-dated-endpoint-followup/README.md) adds 3 source-linked observations.
 
 ### 2026-12-03
 

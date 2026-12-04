@@ -1,0 +1,28 @@
+{
+  "report_date": "2026-12-04",
+  "reviewed_at_utc": "2026-12-04T16:57:06.379002+00:00",
+  "new_canonical_memberships": 3,
+  "new_master_values": 0,
+  "additional_memberships": 3,
+  "classes": {
+    "campaign-context": 3
+  },
+  "canonical_records": 21087,
+  "compact_records": 20857,
+  "master_values": 22476,
+  "master_only_values": 3728,
+  "review_states": {
+    "source_supported": 5725,
+    "historical_provider": 14751,
+    "artifact_supported": 576,
+    "unverified": 35
+  },
+  "remaining_unverified": 35,
+  "new_independently_verified_malicious_C2_IPs": 0,
+  "own_memberships": 0,
+  "external_memberships": 3,
+  "unchanged_prior_unverified": 35,
+  "new_tool_identities": 0,
+  "newly_selected_literal_IPs": 0,
+  "scope": "Three original-publisher dates for already cataloged historical services."
+}
