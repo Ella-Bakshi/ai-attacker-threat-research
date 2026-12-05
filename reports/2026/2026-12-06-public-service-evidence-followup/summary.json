@@ -1,0 +1,28 @@
+{
+  "report_date": "2026-12-06",
+  "reviewed_at_utc": "2026-12-05T19:14:45.763195+00:00",
+  "new_canonical_memberships": 72,
+  "new_master_values": 72,
+  "additional_memberships": 0,
+  "classes": {
+    "deployment-leads": 72
+  },
+  "canonical_records": 21297,
+  "compact_records": 21067,
+  "master_values": 22686,
+  "master_only_values": 3728,
+  "review_states": {
+    "source_supported": 5852,
+    "historical_provider": 14834,
+    "artifact_supported": 576,
+    "unverified": 35
+  },
+  "remaining_unverified": 35,
+  "new_independently_verified_malicious_C2_IPs": 0,
+  "own_memberships": 0,
+  "external_memberships": 72,
+  "unchanged_prior_unverified": 35,
+  "new_tool_identities": 0,
+  "newly_selected_literal_IPs": 50,
+  "scope": "Exact dated Offensive Agency service evidence, with historical software identity scoped to the reported product or branded derivative."
+}
