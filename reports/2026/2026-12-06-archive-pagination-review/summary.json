@@ -1,0 +1,29 @@
+{
+  "report_date": "2026-12-06",
+  "reviewed_at_utc": "2026-12-05T20:39:51.603510+00:00",
+  "new_canonical_memberships": 19,
+  "new_master_values": 19,
+  "additional_memberships": 0,
+  "classes": {
+    "deployment-leads": 18,
+    "campaign-context": 1
+  },
+  "canonical_records": 21677,
+  "compact_records": 21447,
+  "master_values": 23065,
+  "master_only_values": 3728,
+  "review_states": {
+    "source_supported": 5853,
+    "historical_provider": 15213,
+    "artifact_supported": 576,
+    "unverified": 35
+  },
+  "remaining_unverified": 35,
+  "new_independently_verified_malicious_C2_IPs": 0,
+  "own_memberships": 0,
+  "external_memberships": 19,
+  "unchanged_prior_unverified": 35,
+  "new_tool_identities": 0,
+  "newly_selected_literal_IPs": 12,
+  "scope": "Original public archives and reporting used to verify exact services and historical observation dates."
+}
