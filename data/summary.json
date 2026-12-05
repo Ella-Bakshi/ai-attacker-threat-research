@@ -2,7 +2,7 @@
   "prepared_at_utc": "2026-11-10T16:41:21.558809+00:00",
   "date_user_timezone": "2026-12-06 Asia/Calcutta",
   "categorized_records": 9053,
-  "master_distinct_type_value": 22686,
+  "master_distinct_type_value": 22741,
   "new_native_patterns": 10,
   "analyst_derived_records": 342,
   "main_artex_records": 18,
@@ -21,10 +21,10 @@
   "supplementary_india_analyst_derived_records": 5,
   "supplementary_india_report_artifact_records": 32,
   "supplementary_india_context_records": 6,
-  "all_categorized_records_including_supplement": 21297,
+  "all_categorized_records_including_supplement": 21352,
   "framework_report_folders": 20,
-  "supplementary_report_folders": 43,
-  "report_folders_total": 63,
+  "supplementary_report_folders": 44,
+  "report_folders_total": 64,
   "india_exact_public_IOCs_scope": "Original ARTEX/CyberStrikeAI framework-linked collection; additional India AI campaigns have campaign-scope associations in a separate supplement.",
   "independent_public_artifact_records": 16,
   "independent_public_artifact_derived_facts": 6,
@@ -34,14 +34,14 @@
   "latest_review_date": "2026-12-06",
   "first_party_seed_observations": 2,
   "first_party_http_requests": 2,
-  "compact_catalog_records": 21067,
-  "daily_global_records": 12014,
+  "compact_catalog_records": 21122,
+  "daily_global_records": 12069,
   "daily_global_own_source_fingerprints": 9,
   "daily_global_source_campaign_observables": 259,
   "daily_global_record_classes": {
     "sourced-iocs": 716,
     "software-fingerprints": 424,
-    "deployment-leads": 9715,
+    "deployment-leads": 9770,
     "supporting-context": 45,
     "report-host-network-artifacts": 26,
     "shared-services-and-generic-markers": 97,
@@ -114,19 +114,19 @@
     }
   },
   "source_review": {
-    "canonical_records": 21297,
-    "master_values": 22686,
+    "canonical_records": 21352,
+    "master_values": 22741,
     "new_values": 0,
     "new_ips": 0,
     "review_states": {
       "source_supported": 5852,
-      "historical_provider": 14834,
+      "historical_provider": 14889,
       "artifact_supported": 576,
       "unverified": 35
     },
     "categories": {
       "campaign-context": 481,
-      "deployment-leads": 18130,
+      "deployment-leads": 18185,
       "main-iocs": 27,
       "shared-services-and-generic-markers": 151,
       "software-fingerprints": 810,
@@ -1168,6 +1168,34 @@
       "new_tool_identities": 0,
       "newly_selected_literal_IPs": 50,
       "scope": "Exact dated Offensive Agency service evidence, with historical software identity scoped to the reported product or branded derivative."
+    },
+    "latest_dec06_historical_service_recheck": {
+      "report_date": "2026-12-06",
+      "reviewed_at_utc": "2026-12-05T19:27:31.060475+00:00",
+      "new_canonical_memberships": 55,
+      "new_master_values": 55,
+      "additional_memberships": 0,
+      "classes": {
+        "deployment-leads": 55
+      },
+      "canonical_records": 21352,
+      "compact_records": 21122,
+      "master_values": 22741,
+      "master_only_values": 3728,
+      "review_states": {
+        "source_supported": 5852,
+        "historical_provider": 14889,
+        "artifact_supported": 576,
+        "unverified": 35
+      },
+      "remaining_unverified": 35,
+      "new_independently_verified_malicious_C2_IPs": 0,
+      "own_memberships": 0,
+      "external_memberships": 55,
+      "unchanged_prior_unverified": 35,
+      "new_tool_identities": 0,
+      "newly_selected_literal_IPs": 43,
+      "scope": "Historical passive exact service evidence from Singapore Internet Task Force and Offensive Agency, both drawing on ONYPHE data."
     }
   },
   "latest_resolution_review": {
@@ -1280,7 +1308,7 @@
     "new_independently_derived_malicious_iocs": 0,
     "scope": "Append-only source/software/artifact evidence; no current-operation or blanket maliciousness claim."
   },
-  "indexed_supplementary_report_folders": 42,
+  "indexed_supplementary_report_folders": 43,
   "report_folder_count_scope": "Physical dated report directories, including review snapshots; 20 original framework report folders remain a separate historical cohort.",
   "latest_deeper_additions": 19,
   "latest_deeper_new_master_values": 12,
@@ -2189,5 +2217,33 @@
     "new_tool_identities": 0,
     "newly_selected_literal_IPs": 50,
     "scope": "Exact dated Offensive Agency service evidence, with historical software identity scoped to the reported product or branded derivative."
+  },
+  "latest_dec06_historical_service_recheck": {
+    "report_date": "2026-12-06",
+    "reviewed_at_utc": "2026-12-05T19:27:31.060475+00:00",
+    "new_canonical_memberships": 55,
+    "new_master_values": 55,
+    "additional_memberships": 0,
+    "classes": {
+      "deployment-leads": 55
+    },
+    "canonical_records": 21352,
+    "compact_records": 21122,
+    "master_values": 22741,
+    "master_only_values": 3728,
+    "review_states": {
+      "source_supported": 5852,
+      "historical_provider": 14889,
+      "artifact_supported": 576,
+      "unverified": 35
+    },
+    "remaining_unverified": 35,
+    "new_independently_verified_malicious_C2_IPs": 0,
+    "own_memberships": 0,
+    "external_memberships": 55,
+    "unchanged_prior_unverified": 35,
+    "new_tool_identities": 0,
+    "newly_selected_literal_IPs": 43,
+    "scope": "Historical passive exact service evidence from Singapore Internet Task Force and Offensive Agency, both drawing on ONYPHE data."
   }
 }
