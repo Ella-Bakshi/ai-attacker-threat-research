@@ -1,0 +1,28 @@
+{
+  "report_date": "2026-12-06",
+  "reviewed_at_utc": "2026-12-05T19:03:41.694230+00:00",
+  "new_canonical_memberships": 11,
+  "new_master_values": 11,
+  "additional_memberships": 0,
+  "classes": {
+    "deployment-leads": 11
+  },
+  "canonical_records": 21225,
+  "compact_records": 20995,
+  "master_values": 22614,
+  "master_only_values": 3728,
+  "review_states": {
+    "source_supported": 5852,
+    "historical_provider": 14762,
+    "artifact_supported": 576,
+    "unverified": 35
+  },
+  "remaining_unverified": 35,
+  "new_independently_verified_malicious_C2_IPs": 0,
+  "own_memberships": 0,
+  "external_memberships": 11,
+  "unchanged_prior_unverified": 35,
+  "new_tool_identities": 0,
+  "newly_selected_literal_IPs": 6,
+  "scope": "Dated public software deployment observations with exact service-level evidence from ThreatDefence and Offensive Agency."
+}
