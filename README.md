@@ -12,7 +12,7 @@ The main CSV contains IP, source-observation timestamp, ASN, hosting/network org
 
 **This is a research inventory, not an automatic block list.** Review the [evidence classes and reliability limits](docs/indicator-reliability.md) before enforcement.
 
-The inventory total counts unique IP addresses across evidence classes. It does not count active AI agents, successful attacks or systems targeting a particular country. The current catalog has **21,528 canonical source records**; the master has **22,916 distinct type/value pairs**, including **3,728 master-only historical values**. These counts include hashes, domains, paths, patterns and multiple source memberships for one IP. They differ from the map's selected unique-IP count.
+The inventory total counts unique IP addresses across evidence classes. It does not count active AI agents, successful attacks or systems targeting a particular country. The current catalog has **21,571 canonical source records**; the master has **22,959 distinct type/value pairs**, including **3,728 master-only historical values**. These counts include hashes, domains, paths, patterns and multiple source memberships for one IP. They differ from the map's selected unique-IP count.
 
 ## Tool index
 
@@ -81,7 +81,7 @@ The original main-record cohorts contain **18 ARTEX-associated** and **9 CyberSt
 - [ARTEX incident indicators](frameworks/ARTEX/README.md)
 - [CyberStrikeAI incident indicators](frameworks/CyberStrikeAI/README.md)
 - [Research appendices](research/README.md)
-- [Compact research catalog](data/catalog.csv) and [master union](data/ALL-FOUND-master.csv): 22,916 distinct type/value records across evidence classes, not a count of malicious systems
+- [Compact research catalog](data/catalog.csv) and [master union](data/ALL-FOUND-master.csv): 22,959 distinct type/value records across evidence classes, not a count of malicious systems
 
 ## India-related evidence
 
@@ -114,6 +114,7 @@ The [catalog](data/catalog.csv) links each record to its evidence source. Accoun
 - [Dated public-profile follow-up](reports/2026/2026-12-06-dated-public-profile-followup/README.md) adds 63 passive observations.
 - [Original service verification](reports/2026/2026-12-06-original-service-verification/README.md) adds 70 dated passive observations.
 - [Public archive review](reports/2026/2026-12-06-public-archive-review/README.md) adds 43 dated passive observations.
+- [Historical service records](reports/2026/2026-12-06-service-record-backfill/README.md) adds 43 dated passive observations.
 
 ### 2026-12-04
 
