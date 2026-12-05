@@ -1,8 +1,8 @@
 {
   "prepared_at_utc": "2026-11-10T16:41:21.558809+00:00",
-  "date_user_timezone": "2026-12-04 Asia/Calcutta",
+  "date_user_timezone": "2026-12-06 Asia/Calcutta",
   "categorized_records": 9053,
-  "master_distinct_type_value": 22476,
+  "master_distinct_type_value": 22603,
   "new_native_patterns": 10,
   "analyst_derived_records": 342,
   "main_artex_records": 18,
@@ -21,36 +21,36 @@
   "supplementary_india_analyst_derived_records": 5,
   "supplementary_india_report_artifact_records": 32,
   "supplementary_india_context_records": 6,
-  "all_categorized_records_including_supplement": 21087,
+  "all_categorized_records_including_supplement": 21214,
   "framework_report_folders": 20,
-  "supplementary_report_folders": 40,
-  "report_folders_total": 60,
+  "supplementary_report_folders": 41,
+  "report_folders_total": 61,
   "india_exact_public_IOCs_scope": "Original ARTEX/CyberStrikeAI framework-linked collection; additional India AI campaigns have campaign-scope associations in a separate supplement.",
   "independent_public_artifact_records": 16,
   "independent_public_artifact_derived_facts": 6,
   "independent_public_artifact_software_fingerprints": 2,
   "independent_public_artifact_unverified_siblings": 2,
   "independent_public_artifact_shared_contexts": 6,
-  "latest_review_date": "2026-12-04",
+  "latest_review_date": "2026-12-06",
   "first_party_seed_observations": 2,
   "first_party_http_requests": 2,
-  "compact_catalog_records": 20857,
-  "daily_global_records": 11804,
+  "compact_catalog_records": 20984,
+  "daily_global_records": 11931,
   "daily_global_own_source_fingerprints": 9,
   "daily_global_source_campaign_observables": 259,
   "daily_global_record_classes": {
-    "sourced-iocs": 600,
+    "sourced-iocs": 716,
     "software-fingerprints": 424,
     "deployment-leads": 9632,
     "supporting-context": 45,
     "report-host-network-artifacts": 26,
     "shared-services-and-generic-markers": 97,
     "supporting-tools": 31,
-    "report-artifact-observables": 377,
+    "report-artifact-observables": 383,
     "artifact-derived-observables": 15,
     "sample-derived-observables": 128,
     "unverified-findings": 1,
-    "campaign-context": 418,
+    "campaign-context": 423,
     "analyst-derived": 4,
     "legitimate-service-context": 6
   },
@@ -114,18 +114,18 @@
     }
   },
   "source_review": {
-    "canonical_records": 21087,
-    "master_values": 22476,
+    "canonical_records": 21214,
+    "master_values": 22603,
     "new_values": 0,
     "new_ips": 0,
     "review_states": {
-      "source_supported": 5725,
+      "source_supported": 5852,
       "historical_provider": 14751,
       "artifact_supported": 576,
       "unverified": 35
     },
     "categories": {
-      "campaign-context": 476,
+      "campaign-context": 481,
       "deployment-leads": 18047,
       "main-iocs": 27,
       "shared-services-and-generic-markers": 151,
@@ -133,9 +133,9 @@
       "supporting-tools": 92,
       "supporting-context": 58,
       "unverified-findings": 35,
-      "report-artifact-observables": 379,
+      "report-artifact-observables": 385,
       "sample-derived-observables": 140,
-      "sourced-iocs": 773,
+      "sourced-iocs": 889,
       "analyst-derived": 15,
       "report-host-network-artifacts": 58,
       "legitimate-service-context": 7,
@@ -1082,6 +1082,36 @@
       "new_tool_identities": 0,
       "newly_selected_literal_IPs": 0,
       "scope": "Three original-publisher dates for already cataloged historical services."
+    },
+    "latest_dec06_daily_hunt": {
+      "report_date": "2026-12-06",
+      "reviewed_at_utc": "2026-12-05T18:47:58.762000+00:00",
+      "new_canonical_memberships": 127,
+      "new_master_values": 127,
+      "additional_memberships": 0,
+      "classes": {
+        "sourced-iocs": 116,
+        "campaign-context": 5,
+        "report-artifact-observables": 6
+      },
+      "canonical_records": 21214,
+      "compact_records": 20984,
+      "master_values": 22603,
+      "master_only_values": 3728,
+      "review_states": {
+        "source_supported": 5852,
+        "historical_provider": 14751,
+        "artifact_supported": 576,
+        "unverified": 35
+      },
+      "remaining_unverified": 35,
+      "new_independently_verified_malicious_C2_IPs": 0,
+      "own_memberships": 0,
+      "external_memberships": 127,
+      "unchanged_prior_unverified": 35,
+      "new_tool_identities": 0,
+      "newly_selected_literal_IPs": 103,
+      "scope": "Publisher-reported historical incident infrastructure and other source-scoped evidence."
     }
   },
   "latest_resolution_review": {
@@ -1194,7 +1224,7 @@
     "new_independently_derived_malicious_iocs": 0,
     "scope": "Append-only source/software/artifact evidence; no current-operation or blanket maliciousness claim."
   },
-  "indexed_supplementary_report_folders": 39,
+  "indexed_supplementary_report_folders": 40,
   "report_folder_count_scope": "Physical dated report directories, including review snapshots; 20 original framework report folders remain a separate historical cohort.",
   "latest_deeper_additions": 19,
   "latest_deeper_new_master_values": 12,
@@ -2017,5 +2047,35 @@
     "new_tool_identities": 0,
     "newly_selected_literal_IPs": 0,
     "scope": "Three original-publisher dates for already cataloged historical services."
+  },
+  "latest_dec06_daily_hunt": {
+    "report_date": "2026-12-06",
+    "reviewed_at_utc": "2026-12-05T18:47:58.762000+00:00",
+    "new_canonical_memberships": 127,
+    "new_master_values": 127,
+    "additional_memberships": 0,
+    "classes": {
+      "sourced-iocs": 116,
+      "campaign-context": 5,
+      "report-artifact-observables": 6
+    },
+    "canonical_records": 21214,
+    "compact_records": 20984,
+    "master_values": 22603,
+    "master_only_values": 3728,
+    "review_states": {
+      "source_supported": 5852,
+      "historical_provider": 14751,
+      "artifact_supported": 576,
+      "unverified": 35
+    },
+    "remaining_unverified": 35,
+    "new_independently_verified_malicious_C2_IPs": 0,
+    "own_memberships": 0,
+    "external_memberships": 127,
+    "unchanged_prior_unverified": 35,
+    "new_tool_identities": 0,
+    "newly_selected_literal_IPs": 103,
+    "scope": "Publisher-reported historical incident infrastructure and other source-scoped evidence."
   }
 }

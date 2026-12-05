@@ -1,9 +1,9 @@
 {
   "schema_version": "1.0",
   "renderer": "scripts/render_ip_map.py",
-  "rendered_at_utc": "2026-12-04T16:59:44.953015+00:00",
+  "rendered_at_utc": "2026-12-05T18:48:14.816396+00:00",
   "input": "data/ip-overview.json",
-  "input_sha256": "13cc0ef120c735e19f09c62fa60216d4b9e905ec0b5928042d408f7888591f04",
+  "input_sha256": "e926ee0d22fa9f4d5bc855f0c50b6cce77a351da3e71fcbf3cda511cc7b86eb2",
   "geometry_source": "Natural Earth public-domain data via AshKyd/geojson-regions India POV; see maps/assets geometry provenance",
   "geometry_asset": "maps/assets/world-india-view.geojson",
   "geometry_sha256": "f16fb034333f7c07f0821cc63eeb7dd3f0818f656f0ba31ed0adcfae2c6240c8",
@@ -14,8 +14,8 @@
     "displayed_vertices": 51270,
     "simplification_degrees": 0
   },
-  "input_unique_ips": 10805,
-  "mapped_unique_ips": 10805,
+  "input_unique_ips": 10908,
+  "mapped_unique_ips": 10908,
   "unmapped_unique_ips": 0,
   "all_categories_default": true,
   "external_runtime_requests_required": false,
@@ -25,33 +25,16 @@
   "ui_reference": "https://github.com/Ella-Bakshi/cctv-scanner-result/tree/b234b7533d7d10933c43727e4f858500c88d587b",
   "embedded_font_sha256": "3100e775e8616cd2611beecfa23a4263d7037586789b43f035236a2e6fbd4c62",
   "overview": {
-    "evidence_records": 21087,
-    "distinct_master_values": 22476
+    "evidence_records": 21214,
+    "distinct_master_values": 22603
   },
   "latest_changes": {
-    "date": "2026-12-04",
-    "report_url": "https://github.com/Ella-Bakshi/ai-attacker-threat-research/blob/main/reports/2026/2026-12-04-dated-endpoint-followup/README.md",
-    "new_evidence_records": 3,
-    "new_distinct_values": 0,
-    "new_map_ips": 0,
-    "dated_ips": 3,
-    "observations": [
-      {
-        "ip": "38.244.50.120",
-        "display_ip": "38[.]244[.]50[.]120",
-        "first_seen": null,
-        "last_seen": "2026-08-22",
-        "description": "Hunt.io recorded an exposed campaign-associated directory at this IP and port.",
-        "source_url": "https://hunt.io/blog/artex-south-korea-bank-infrastructure#Infrastructure_Discovery_and_Initial_Pivoting"
-      },
-      {
-        "ip": "23.248.226.250",
-        "display_ip": "23[.]248[.]226[.]250",
-        "first_seen": null,
-        "last_seen": "2026-09-26",
-        "description": "Hunt.io last recorded this exposed directory on the campaign-linked jump host on 26 September 2026.",
-        "source_url": "https://hunt.io/blog/artex-south-korea-bank-infrastructure#Infrastructure_Discovery_and_Initial_Pivoting"
-      }
-    ]
+    "date": "2026-12-06",
+    "report_url": "https://github.com/Ella-Bakshi/ai-attacker-threat-research/blob/main/reports/2026/2026-12-06-daily-hunt/README.md",
+    "new_evidence_records": 127,
+    "new_distinct_values": 127,
+    "new_map_ips": 103,
+    "dated_ips": 0,
+    "observations": []
   }
 }
