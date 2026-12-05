@@ -1,9 +1,9 @@
 {
   "schema_version": "1.0",
   "renderer": "scripts/render_ip_map.py",
-  "rendered_at_utc": "2026-12-05T20:44:49.478303+00:00",
+  "rendered_at_utc": "2026-12-05T21:00:53.482031+00:00",
   "input": "data/ip-overview.json",
-  "input_sha256": "d0735c9aec5bfa756e75f6a25bdb43346b884d8ec3c028fabaf560bd85936226",
+  "input_sha256": "1e276548c4199686db92071db394eb788f21df700cbcd14c74a843af311e9df4",
   "geometry_source": "Natural Earth public-domain data via AshKyd/geojson-regions India POV; see maps/assets geometry provenance",
   "geometry_asset": "maps/assets/world-india-view.geojson",
   "geometry_sha256": "f16fb034333f7c07f0821cc63eeb7dd3f0818f656f0ba31ed0adcfae2c6240c8",
@@ -14,8 +14,8 @@
     "displayed_vertices": 51270,
     "simplification_degrees": 0
   },
-  "input_unique_ips": 11277,
-  "mapped_unique_ips": 11277,
+  "input_unique_ips": 11284,
+  "mapped_unique_ips": 11284,
   "unmapped_unique_ips": 0,
   "all_categories_default": true,
   "external_runtime_requests_required": false,
@@ -25,33 +25,16 @@
   "ui_reference": "https://github.com/Ella-Bakshi/cctv-scanner-result/tree/b234b7533d7d10933c43727e4f858500c88d587b",
   "embedded_font_sha256": "3100e775e8616cd2611beecfa23a4263d7037586789b43f035236a2e6fbd4c62",
   "overview": {
-    "evidence_records": 21677,
-    "distinct_master_values": 23065
+    "evidence_records": 21686,
+    "distinct_master_values": 23074
   },
   "latest_changes": {
     "date": "2026-12-06",
-    "report_url": "https://github.com/Ella-Bakshi/ai-attacker-threat-research/blob/main/reports/2026/2026-12-06-archive-pagination-review/README.md",
-    "new_evidence_records": 19,
-    "new_distinct_values": 19,
-    "new_map_ips": 12,
-    "dated_ips": 5,
-    "observations": [
-      {
-        "ip": "93.123.109.163",
-        "display_ip": "93[.]123[.]109[.]163",
-        "first_seen": null,
-        "last_seen": "2026-11-24",
-        "description": "ScanMalware captured a historical AntiFox-branded web console at this exact service.",
-        "source_url": "https://scanmalware.com/result/c0823970-a08d-46f7-84c4-a6358a3a4aaa"
-      },
-      {
-        "ip": "137.184.85.26",
-        "display_ip": "137[.]184[.]85[.]26",
-        "first_seen": null,
-        "last_seen": "2026-11-23",
-        "description": "ScanMalware captured a historical ARTEX-branded web console at this exact service.",
-        "source_url": "https://scanmalware.com/result/3ccd7aad-536c-432f-ab88-0b3ec94a2f51"
-      }
-    ]
+    "report_url": "https://github.com/Ella-Bakshi/ai-attacker-threat-research/blob/main/reports/2026/2026-12-06-console-archive-evidence-review/README.md",
+    "new_evidence_records": 9,
+    "new_distinct_values": 9,
+    "new_map_ips": 7,
+    "dated_ips": 0,
+    "observations": []
   }
 }
