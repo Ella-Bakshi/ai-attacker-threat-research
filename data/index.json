@@ -70,7 +70,8 @@
     "reports/2026/2026-12-06-public-service-evidence-followup/records.json",
     "reports/2026/2026-12-06-historical-service-recheck/records.json",
     "reports/2026/2026-12-06-dated-public-profile-followup/records.json",
-    "reports/2026/2026-12-06-original-service-verification/records.json"
+    "reports/2026/2026-12-06-original-service-verification/records.json",
+    "reports/2026/2026-12-06-public-archive-review/records.json"
   ],
   "supplementary_scope": "Separate India AI-campaign, independent public-artifact, and dated global AI-tool/campaign research; evidence classes and attribution remain distinct."
 }

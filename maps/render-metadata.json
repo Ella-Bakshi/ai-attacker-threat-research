@@ -1,9 +1,9 @@
 {
   "schema_version": "1.0",
   "renderer": "scripts/render_ip_map.py",
-  "rendered_at_utc": "2026-12-05T19:53:39.127903+00:00",
+  "rendered_at_utc": "2026-12-05T20:03:15.600533+00:00",
   "input": "data/ip-overview.json",
-  "input_sha256": "0467db53d3903c247031ef1ef572f7ae7bb91d14fef9d914bc8d318fe5c2602d",
+  "input_sha256": "0a4e7e750ac9d55b4f24743863a3727c7aee59d4c6bde1da3bd25d8b3f10e60e",
   "geometry_source": "Natural Earth public-domain data via AshKyd/geojson-regions India POV; see maps/assets geometry provenance",
   "geometry_asset": "maps/assets/world-india-view.geojson",
   "geometry_sha256": "f16fb034333f7c07f0821cc63eeb7dd3f0818f656f0ba31ed0adcfae2c6240c8",
@@ -14,8 +14,8 @@
     "displayed_vertices": 51270,
     "simplification_degrees": 0
   },
-  "input_unique_ips": 11111,
-  "mapped_unique_ips": 11111,
+  "input_unique_ips": 11144,
+  "mapped_unique_ips": 11144,
   "unmapped_unique_ips": 0,
   "all_categories_default": true,
   "external_runtime_requests_required": false,
@@ -25,24 +25,32 @@
   "ui_reference": "https://github.com/Ella-Bakshi/cctv-scanner-result/tree/b234b7533d7d10933c43727e4f858500c88d587b",
   "embedded_font_sha256": "3100e775e8616cd2611beecfa23a4263d7037586789b43f035236a2e6fbd4c62",
   "overview": {
-    "evidence_records": 21485,
-    "distinct_master_values": 22873
+    "evidence_records": 21528,
+    "distinct_master_values": 22916
   },
   "latest_changes": {
     "date": "2026-12-06",
-    "report_url": "https://github.com/Ella-Bakshi/ai-attacker-threat-research/blob/main/reports/2026/2026-12-06-original-service-verification/README.md",
-    "new_evidence_records": 70,
-    "new_distinct_values": 70,
-    "new_map_ips": 68,
-    "dated_ips": 1,
+    "report_url": "https://github.com/Ella-Bakshi/ai-attacker-threat-research/blob/main/reports/2026/2026-12-06-public-archive-review/README.md",
+    "new_evidence_records": 43,
+    "new_distinct_values": 43,
+    "new_map_ips": 33,
+    "dated_ips": 5,
     "observations": [
       {
-        "ip": "1.15.82.253",
-        "display_ip": "1[.]15[.]82[.]253",
+        "ip": "103.112.172.66",
+        "display_ip": "103[.]112[.]172[.]66",
+        "first_seen": null,
+        "last_seen": "2026-11-27",
+        "description": "ScanMalware captured a historical CyberStrikeAI-branded web console at the exact service.",
+        "source_url": "https://scanmalware.com/result/a60b4c35-238b-4516-9833-0fe4117ef91d"
+      },
+      {
+        "ip": "103.112.175.72",
+        "display_ip": "103[.]112[.]175[.]72",
         "first_seen": null,
         "last_seen": "2026-12-05",
-        "description": "Offensive Agency reported a historical CyberStrikeAI-branded HTTPS console at this exact service.",
-        "source_url": "https://www.offensive.agency/api/v1/hosts/1.15.82.253"
+        "description": "ScanMalware captured a historical CyberStrikeAI-branded web console at the exact service.",
+        "source_url": "https://scanmalware.com/result/80674c3c-5d9d-41e5-a46d-a93e50a7c06f"
       }
     ]
   }
