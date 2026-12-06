@@ -1,9 +1,9 @@
 {
   "schema_version": "1.0",
   "renderer": "scripts/render_ip_map.py",
-  "rendered_at_utc": "2026-12-06T16:00:45.873258+00:00",
+  "rendered_at_utc": "2026-12-06T16:26:36.225547+00:00",
   "input": "data/ip-overview.json",
-  "input_sha256": "3a6a392686a62a84416c3be9f0e96808c53625bc8e8cee4f234ffcb6e501e2d4",
+  "input_sha256": "cfd861f99c56f1c84ca8aad3513f84b5c67fe0f9d54be97cb6e2f0f7d549198c",
   "geometry_source": "Natural Earth public-domain data via AshKyd/geojson-regions India POV; see maps/assets geometry provenance",
   "geometry_asset": "maps/assets/world-india-view.geojson",
   "geometry_sha256": "f16fb034333f7c07f0821cc63eeb7dd3f0818f656f0ba31ed0adcfae2c6240c8",
@@ -14,8 +14,8 @@
     "displayed_vertices": 51270,
     "simplification_degrees": 0
   },
-  "input_unique_ips": 11310,
-  "mapped_unique_ips": 11310,
+  "input_unique_ips": 11320,
+  "mapped_unique_ips": 11320,
   "unmapped_unique_ips": 0,
   "all_categories_default": true,
   "external_runtime_requests_required": false,
@@ -25,16 +25,25 @@
   "ui_reference": "https://github.com/Ella-Bakshi/cctv-scanner-result/tree/b234b7533d7d10933c43727e4f858500c88d587b",
   "embedded_font_sha256": "3100e775e8616cd2611beecfa23a4263d7037586789b43f035236a2e6fbd4c62",
   "overview": {
-    "evidence_records": 21722,
-    "distinct_master_values": 23110
+    "evidence_records": 21734,
+    "distinct_master_values": 23122
   },
   "latest_changes": {
     "date": "2026-12-06",
-    "report_url": "https://github.com/Ella-Bakshi/ai-attacker-threat-research/blob/main/reports/2026/2026-12-06-archive-and-tag-table-review/README.md",
-    "new_evidence_records": 3,
-    "new_distinct_values": 3,
-    "new_map_ips": 3,
-    "dated_ips": 0,
-    "observations": []
+    "report_url": "https://github.com/Ella-Bakshi/ai-attacker-threat-research/blob/main/reports/2026/2026-12-06-original-service-history-review/README.md",
+    "new_evidence_records": 12,
+    "new_distinct_values": 12,
+    "new_map_ips": 10,
+    "dated_ips": 1,
+    "observations": [
+      {
+        "ip": "203.205.6.175",
+        "display_ip": "203[.]205[.]6[.]175",
+        "first_seen": null,
+        "last_seen": "2026-11-26",
+        "description": "ScanMalware recorded a historical ARTEX-family console at this exact service.",
+        "source_url": "https://scanmalware.com/result/9c8659cb-654e-40c8-ac78-ba63079a4d5b"
+      }
+    ]
   }
 }
