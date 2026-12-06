@@ -1,9 +1,9 @@
 {
   "schema_version": "1.0",
   "renderer": "scripts/render_ip_map.py",
-  "rendered_at_utc": "2026-12-06T16:59:31.651957+00:00",
+  "rendered_at_utc": "2026-12-06T17:47:50.862649+00:00",
   "input": "data/ip-overview.json",
-  "input_sha256": "ecca0c09726de96c1cdd378eab591e1a6d1f589fbe97028b84e3caa341596c6d",
+  "input_sha256": "ab4cb170d40c28e362a606870598788c04fa991dc53dd1b8b55c1c0ae657aeb3",
   "geometry_source": "Natural Earth public-domain data via AshKyd/geojson-regions India POV; see maps/assets geometry provenance",
   "geometry_asset": "maps/assets/world-india-view.geojson",
   "geometry_sha256": "f16fb034333f7c07f0821cc63eeb7dd3f0818f656f0ba31ed0adcfae2c6240c8",
@@ -14,8 +14,8 @@
     "displayed_vertices": 51270,
     "simplification_degrees": 0
   },
-  "input_unique_ips": 11325,
-  "mapped_unique_ips": 11325,
+  "input_unique_ips": 11328,
+  "mapped_unique_ips": 11328,
   "unmapped_unique_ips": 0,
   "all_categories_default": true,
   "external_runtime_requests_required": false,
@@ -25,16 +25,25 @@
   "ui_reference": "https://github.com/Ella-Bakshi/cctv-scanner-result/tree/b234b7533d7d10933c43727e4f858500c88d587b",
   "embedded_font_sha256": "3100e775e8616cd2611beecfa23a4263d7037586789b43f035236a2e6fbd4c62",
   "overview": {
-    "evidence_records": 21739,
-    "distinct_master_values": 23127
+    "evidence_records": 21744,
+    "distinct_master_values": 23132
   },
   "latest_changes": {
     "date": "2026-12-06",
-    "report_url": "https://github.com/Ella-Bakshi/ai-attacker-threat-research/blob/main/reports/2026/2026-12-06-archived-frontend-evidence-review/README.md",
+    "report_url": "https://github.com/Ella-Bakshi/ai-attacker-threat-research/blob/main/reports/2026/2026-12-06-archive-variant-followup/README.md",
     "new_evidence_records": 5,
     "new_distinct_values": 5,
-    "new_map_ips": 5,
-    "dated_ips": 0,
-    "observations": []
+    "new_map_ips": 3,
+    "dated_ips": 1,
+    "observations": [
+      {
+        "ip": "198.46.216.125",
+        "display_ip": "198[.]46[.]216[.]125",
+        "first_seen": null,
+        "last_seen": "2026-12-02",
+        "description": "ScanMalware archived an ARTEX-family login presentation at this exact historical service.",
+        "source_url": "https://scanmalware.com/result/c365ab51-5562-4ff6-a2a2-af27d8ee1d8a"
+      }
+    ]
   }
 }
