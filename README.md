@@ -12,7 +12,7 @@ The main CSV contains IP, source-observation timestamp, ASN, hosting/network org
 
 **This is a research inventory, not an automatic block list.** Review the [evidence classes and reliability limits](docs/indicator-reliability.md) before enforcement.
 
-The inventory total counts unique IP addresses across evidence classes. It does not count active AI agents, successful attacks or systems targeting a particular country. The current catalog has **21,719 canonical source records**; the master has **23,107 distinct type/value pairs**, including **3,728 master-only historical values**. These counts include hashes, domains, paths, patterns and multiple source memberships for one IP. They differ from the map's selected unique-IP count.
+The inventory total counts unique IP addresses across evidence classes. It does not count active AI agents, successful attacks or systems targeting a particular country. The current catalog has **21,722 canonical source records**; the master has **23,110 distinct type/value pairs**, including **3,728 master-only historical values**. These counts include hashes, domains, paths, patterns and multiple source memberships for one IP. They differ from the map's selected unique-IP count.
 
 ## Tool index
 
@@ -81,7 +81,7 @@ The original main-record cohorts contain **18 ARTEX-associated** and **9 CyberSt
 - [ARTEX incident indicators](frameworks/ARTEX/README.md)
 - [CyberStrikeAI incident indicators](frameworks/CyberStrikeAI/README.md)
 - [Research appendices](research/README.md)
-- [Compact research catalog](data/catalog.csv) and [master union](data/ALL-FOUND-master.csv): 23,107 distinct type/value records across evidence classes, not a count of malicious systems
+- [Compact research catalog](data/catalog.csv) and [master union](data/ALL-FOUND-master.csv): 23,110 distinct type/value records across evidence classes, not a count of malicious systems
 
 ## India-related evidence
 
@@ -121,6 +121,7 @@ The [catalog](data/catalog.csv) links each record to its evidence source. Accoun
 - [Later source and archive review](reports/2026/2026-12-06-phase-2-evidence-review/README.md) adds 23 records across passive deployment evidence and reported campaign observations.
 - [Named console history review](reports/2026/2026-12-06-named-console-history-review/README.md) adds one dated ARTEX deployment observation.
 - [Independent service source review](reports/2026/2026-12-06-independent-service-source-review/README.md) adds eight dated ARTEX deployment observations and one dated CyberStrikeAI deployment observation.
+- [Archive and tag table review](reports/2026/2026-12-06-archive-and-tag-table-review/README.md) adds 3 dated ARTEX deployment observations.
 
 ### 2026-12-04
 
