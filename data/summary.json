@@ -2,7 +2,7 @@
   "prepared_at_utc": "2026-11-10T16:41:21.558809+00:00",
   "date_user_timezone": "2026-12-08 Asia/Calcutta",
   "categorized_records": 9053,
-  "master_distinct_type_value": 23158,
+  "master_distinct_type_value": 23177,
   "new_native_patterns": 10,
   "analyst_derived_records": 342,
   "main_artex_records": 18,
@@ -21,10 +21,10 @@
   "supplementary_india_analyst_derived_records": 5,
   "supplementary_india_report_artifact_records": 32,
   "supplementary_india_context_records": 6,
-  "all_categorized_records_including_supplement": 21770,
+  "all_categorized_records_including_supplement": 21789,
   "framework_report_folders": 20,
-  "supplementary_report_folders": 60,
-  "report_folders_total": 80,
+  "supplementary_report_folders": 61,
+  "report_folders_total": 81,
   "india_exact_public_IOCs_scope": "Original ARTEX/CyberStrikeAI framework-linked collection; additional India AI campaigns have campaign-scope associations in a separate supplement.",
   "independent_public_artifact_records": 16,
   "independent_public_artifact_derived_facts": 6,
@@ -34,14 +34,14 @@
   "latest_review_date": "2026-12-08",
   "first_party_seed_observations": 2,
   "first_party_http_requests": 2,
-  "compact_catalog_records": 21540,
-  "daily_global_records": 12487,
+  "compact_catalog_records": 21559,
+  "daily_global_records": 12506,
   "daily_global_own_source_fingerprints": 9,
   "daily_global_source_campaign_observables": 259,
   "daily_global_record_classes": {
     "sourced-iocs": 725,
     "software-fingerprints": 424,
-    "deployment-leads": 10170,
+    "deployment-leads": 10189,
     "supporting-context": 45,
     "report-host-network-artifacts": 26,
     "shared-services-and-generic-markers": 97,
@@ -114,19 +114,19 @@
     }
   },
   "source_review": {
-    "canonical_records": 21770,
-    "master_values": 23158,
+    "canonical_records": 21789,
+    "master_values": 23177,
     "new_values": 0,
     "new_ips": 0,
     "review_states": {
       "source_supported": 5870,
-      "historical_provider": 15289,
+      "historical_provider": 15308,
       "artifact_supported": 576,
       "unverified": 35
     },
     "categories": {
       "campaign-context": 490,
-      "deployment-leads": 18585,
+      "deployment-leads": 18604,
       "main-iocs": 27,
       "shared-services-and-generic-markers": 151,
       "software-fingerprints": 810,
@@ -1649,6 +1649,34 @@
       "new_tool_identities": 0,
       "newly_selected_literal_IPs": 19,
       "scope": "First-party public incident reporting and exact historical provider evidence, with software metadata reviewed separately."
+    },
+    "latest_dec08_exact_service_followup": {
+      "report_date": "2026-12-08",
+      "reviewed_at_utc": "2026-12-07T21:33:24.869629+00:00",
+      "new_canonical_memberships": 19,
+      "new_master_values": 19,
+      "additional_memberships": 0,
+      "classes": {
+        "deployment-leads": 19
+      },
+      "canonical_records": 21789,
+      "compact_records": 21559,
+      "master_values": 23177,
+      "master_only_values": 3728,
+      "review_states": {
+        "source_supported": 5870,
+        "historical_provider": 15308,
+        "artifact_supported": 576,
+        "unverified": 35
+      },
+      "remaining_unverified": 35,
+      "new_independently_verified_malicious_C2_IPs": 0,
+      "own_memberships": 0,
+      "external_memberships": 19,
+      "unchanged_prior_unverified": 35,
+      "new_tool_identities": 0,
+      "newly_selected_literal_IPs": 15,
+      "scope": "Exact historical public service observations with the original date and software role retained."
     }
   },
   "latest_resolution_review": {
@@ -1761,7 +1789,7 @@
     "new_independently_derived_malicious_iocs": 0,
     "scope": "Append-only source/software/artifact evidence; no current-operation or blanket maliciousness claim."
   },
-  "indexed_supplementary_report_folders": 59,
+  "indexed_supplementary_report_folders": 60,
   "report_folder_count_scope": "Physical dated report directories, including review snapshots; 20 original framework report folders remain a separate historical cohort.",
   "latest_deeper_additions": 19,
   "latest_deeper_new_master_values": 12,
@@ -3151,5 +3179,33 @@
     "new_tool_identities": 0,
     "newly_selected_literal_IPs": 19,
     "scope": "First-party public incident reporting and exact historical provider evidence, with software metadata reviewed separately."
+  },
+  "latest_dec08_exact_service_followup": {
+    "report_date": "2026-12-08",
+    "reviewed_at_utc": "2026-12-07T21:33:24.869629+00:00",
+    "new_canonical_memberships": 19,
+    "new_master_values": 19,
+    "additional_memberships": 0,
+    "classes": {
+      "deployment-leads": 19
+    },
+    "canonical_records": 21789,
+    "compact_records": 21559,
+    "master_values": 23177,
+    "master_only_values": 3728,
+    "review_states": {
+      "source_supported": 5870,
+      "historical_provider": 15308,
+      "artifact_supported": 576,
+      "unverified": 35
+    },
+    "remaining_unverified": 35,
+    "new_independently_verified_malicious_C2_IPs": 0,
+    "own_memberships": 0,
+    "external_memberships": 19,
+    "unchanged_prior_unverified": 35,
+    "new_tool_identities": 0,
+    "newly_selected_literal_IPs": 15,
+    "scope": "Exact historical public service observations with the original date and software role retained."
   }
 }

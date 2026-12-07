@@ -1,9 +1,9 @@
 {
   "schema_version": "1.0",
   "renderer": "scripts/render_ip_map.py",
-  "rendered_at_utc": "2026-12-07T21:17:22.336255+00:00",
+  "rendered_at_utc": "2026-12-07T21:33:34.451970+00:00",
   "input": "data/ip-overview.json",
-  "input_sha256": "1200fdf021432b01e27ec8407ac85d8476d7b9d5c58d3302bf111cc84bb310e3",
+  "input_sha256": "79e45452dfd7d6001b445563b36b5ba83f525666ba2697e3588d6f9be8163181",
   "geometry_source": "Natural Earth public-domain data via AshKyd/geojson-regions India POV; see maps/assets geometry provenance",
   "geometry_asset": "maps/assets/world-india-view.geojson",
   "geometry_sha256": "f16fb034333f7c07f0821cc63eeb7dd3f0818f656f0ba31ed0adcfae2c6240c8",
@@ -14,8 +14,8 @@
     "displayed_vertices": 51270,
     "simplification_degrees": 0
   },
-  "input_unique_ips": 11349,
-  "mapped_unique_ips": 11349,
+  "input_unique_ips": 11364,
+  "mapped_unique_ips": 11364,
   "unmapped_unique_ips": 0,
   "all_categories_default": true,
   "external_runtime_requests_required": false,
@@ -25,32 +25,32 @@
   "ui_reference": "https://github.com/Ella-Bakshi/cctv-scanner-result/tree/b234b7533d7d10933c43727e4f858500c88d587b",
   "embedded_font_sha256": "3100e775e8616cd2611beecfa23a4263d7037586789b43f035236a2e6fbd4c62",
   "overview": {
-    "evidence_records": 21770,
-    "distinct_master_values": 23158
+    "evidence_records": 21789,
+    "distinct_master_values": 23177
   },
   "latest_changes": {
     "date": "2026-12-08",
-    "report_url": "https://github.com/Ella-Bakshi/ai-attacker-threat-research/blob/main/reports/2026/2026-12-08-daily-hunt/README.md",
-    "new_evidence_records": 24,
-    "new_distinct_values": 24,
-    "new_map_ips": 19,
-    "dated_ips": 2,
+    "report_url": "https://github.com/Ella-Bakshi/ai-attacker-threat-research/blob/main/reports/2026/2026-12-08-exact-service-followup/README.md",
+    "new_evidence_records": 19,
+    "new_distinct_values": 19,
+    "new_map_ips": 15,
+    "dated_ips": 4,
     "observations": [
       {
-        "ip": "206.238.123.100",
-        "display_ip": "206[.]238[.]123[.]100",
-        "first_seen": null,
-        "last_seen": "2026-12-07",
-        "description": "Offensive Agency reported a historical ARTEX console on this exact service.",
-        "source_url": "https://www.offensive.agency/api/v1/hosts/206.238.123.100"
-      },
-      {
-        "ip": "103.115.57.196",
-        "display_ip": "103[.]115[.]57[.]196",
+        "ip": "103.112.175.37",
+        "display_ip": "103[.]112[.]175[.]37",
         "first_seen": null,
         "last_seen": "2026-12-07",
         "description": "Offensive Agency reported a historical CyberStrikeAI console on this exact service.",
-        "source_url": "https://www.offensive.agency/api/v1/hosts/103.115.57.196"
+        "source_url": "https://www.offensive.agency/api/v1/hosts/103.112.175.37"
+      },
+      {
+        "ip": "112.213.124.163",
+        "display_ip": "112[.]213[.]124[.]163",
+        "first_seen": null,
+        "last_seen": "2026-12-07",
+        "description": "Offensive Agency reported a historical CyberStrikeAI console on this exact service.",
+        "source_url": "https://www.offensive.agency/api/v1/hosts/112.213.124.163"
       }
     ]
   }
