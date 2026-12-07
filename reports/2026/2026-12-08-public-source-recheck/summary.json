@@ -1,0 +1,28 @@
+{
+  "report_date": "2026-12-08",
+  "reviewed_at_utc": "2026-12-07T21:49:22.118429+00:00",
+  "new_canonical_memberships": 95,
+  "new_master_values": 93,
+  "additional_memberships": 2,
+  "classes": {
+    "deployment-leads": 95
+  },
+  "canonical_records": 21884,
+  "compact_records": 21654,
+  "master_values": 23270,
+  "master_only_values": 3728,
+  "review_states": {
+    "source_supported": 5870,
+    "historical_provider": 15403,
+    "artifact_supported": 576,
+    "unverified": 35
+  },
+  "remaining_unverified": 35,
+  "new_independently_verified_malicious_C2_IPs": 0,
+  "own_memberships": 0,
+  "external_memberships": 95,
+  "unchanged_prior_unverified": 35,
+  "new_tool_identities": 0,
+  "newly_selected_literal_IPs": 69,
+  "scope": "Exact historical public service observations with the original date and software role retained."
+}

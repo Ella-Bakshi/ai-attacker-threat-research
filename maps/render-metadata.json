@@ -1,9 +1,9 @@
 {
   "schema_version": "1.0",
   "renderer": "scripts/render_ip_map.py",
-  "rendered_at_utc": "2026-12-07T21:34:39.164547+00:00",
+  "rendered_at_utc": "2026-12-07T21:49:32.011167+00:00",
   "input": "data/ip-overview.json",
-  "input_sha256": "e5c9fd145196580839869570bd7bf26b33091faf6dd39c59e558ec2ee9ced535",
+  "input_sha256": "786353cb4921e9210ff8166ff1c42c6bffa7a2173cade83c161cc25fcd8dc61c",
   "geometry_source": "Natural Earth public-domain data via AshKyd/geojson-regions India POV; see maps/assets geometry provenance",
   "geometry_asset": "maps/assets/world-india-view.geojson",
   "geometry_sha256": "f16fb034333f7c07f0821cc63eeb7dd3f0818f656f0ba31ed0adcfae2c6240c8",
@@ -14,8 +14,8 @@
     "displayed_vertices": 51270,
     "simplification_degrees": 0
   },
-  "input_unique_ips": 11364,
-  "mapped_unique_ips": 11364,
+  "input_unique_ips": 11433,
+  "mapped_unique_ips": 11433,
   "unmapped_unique_ips": 0,
   "all_categories_default": true,
   "external_runtime_requests_required": false,
@@ -25,32 +25,32 @@
   "ui_reference": "https://github.com/Ella-Bakshi/cctv-scanner-result/tree/b234b7533d7d10933c43727e4f858500c88d587b",
   "embedded_font_sha256": "3100e775e8616cd2611beecfa23a4263d7037586789b43f035236a2e6fbd4c62",
   "overview": {
-    "evidence_records": 21789,
-    "distinct_master_values": 23177
+    "evidence_records": 21884,
+    "distinct_master_values": 23270
   },
   "latest_changes": {
     "date": "2026-12-08",
-    "report_url": "https://github.com/Ella-Bakshi/ai-attacker-threat-research/blob/main/reports/2026/2026-12-08-exact-service-followup/README.md",
-    "new_evidence_records": 19,
-    "new_distinct_values": 19,
-    "new_map_ips": 15,
-    "dated_ips": 4,
+    "report_url": "https://github.com/Ella-Bakshi/ai-attacker-threat-research/blob/main/reports/2026/2026-12-08-public-source-recheck/README.md",
+    "new_evidence_records": 95,
+    "new_distinct_values": 93,
+    "new_map_ips": 69,
+    "dated_ips": 20,
     "observations": [
       {
-        "ip": "103.112.175.37",
-        "display_ip": "103[.]112[.]175[.]37",
+        "ip": "150.109.118.199",
+        "display_ip": "150[.]109[.]118[.]199",
         "first_seen": null,
         "last_seen": "2026-12-07",
-        "description": "Offensive Agency reported a historical CyberStrikeAI console on this exact service.",
-        "source_url": "https://www.offensive.agency/api/v1/hosts/103.112.175.37"
+        "description": "ScanMalware captured an ARTEX-family console at this exact historical service.",
+        "source_url": "https://scanmalware.com/result/2a18dc25-75d0-4ea3-b491-573baa3f7e0a"
       },
       {
-        "ip": "112.213.124.163",
-        "display_ip": "112[.]213[.]124[.]163",
+        "ip": "103.112.172.100",
+        "display_ip": "103[.]112[.]172[.]100",
         "first_seen": null,
         "last_seen": "2026-12-07",
-        "description": "Offensive Agency reported a historical CyberStrikeAI console on this exact service.",
-        "source_url": "https://www.offensive.agency/api/v1/hosts/112.213.124.163"
+        "description": "ScanMalware captured a historical CyberStrikeAI-branded web console at the exact service.",
+        "source_url": "https://scanmalware.com/result/68e12bb8-713d-4d6f-b67a-afae7a571d16"
       }
     ]
   }
