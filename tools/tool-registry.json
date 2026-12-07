@@ -182,7 +182,7 @@
     "release_review": {
       "reviewed_at_utc": "2026-11-21T17:09:11.439785+00:00",
       "source_url": "https://github.com/BaaRai/ARTEX/releases/tag/v0.7.0",
-      "scope": "Latest stable release of the BaaRai English translation and continuation of Autumn-27 ARTEX. GitHub latest stable release metadata. The inspected source revisions are historical references. Campaign version and deployment claims require separate evidence.",
+      "scope": "Historical v0.7.0 stable-release review of the BaaRai English-language continuation. The latest_release field records the newer release. The inspected code pins and campaign versions use separate evidence.",
       "retrieved_at_utc": "",
       "retrieval_time_scope": "Release and latest metadata retrieved through the GitHub connector during this review. The connector supplies no transport timestamp.",
       "previous_latest_release": {
@@ -2065,12 +2065,13 @@
     "license_qualification": "GitHub repository license metadata; inspect pinned license for exact obligations.",
     "license_source_url": "https://api.github.com/repos/KeygraphHQ/shannon",
     "latest_release": {
-      "name": "v3.6.1",
-      "tag_name": "v3.6.1",
-      "published_at": "2026-11-20T21:41:18Z",
-      "prerelease": false,
+      "name": "v3.7.0",
+      "tag_name": "v3.7.0",
+      "published_at": "2026-12-02T09:11:26Z",
       "draft": false,
-      "html_url": "https://github.com/KeygraphHQ/shannon/releases/tag/v3.6.1"
+      "prerelease": false,
+      "html_url": "https://github.com/KeygraphHQ/shannon/releases/tag/v3.7.0",
+      "tag_commit": "ccd96a286f635c6d1d7ccab1e353f7146ed81fc0"
     },
     "lifecycle_stage": "released; runtime quality unassessed",
     "lifecycle_basis": "Latest visible GitHub release and pinned default-branch source snapshot; release status is not a production-readiness assessment.",
@@ -2141,20 +2142,20 @@
       }
     ],
     "release_review": {
-      "reviewed_at_utc": "2026-11-21T17:09:11.439785+00:00",
-      "source_url": "https://github.com/KeygraphHQ/shannon/releases/tag/v3.6.1",
-      "scope": "GitHub latest stable release metadata. The inspected source revisions are historical references. Campaign version and deployment claims require separate evidence.",
-      "retrieved_at_utc": "",
-      "retrieval_time_scope": "Release and latest metadata retrieved through the GitHub connector during this review. The connector supplies no transport timestamp.",
+      "reviewed_at_utc": "2026-12-07T21:14:29.460099+00:00",
+      "source_url": "https://github.com/KeygraphHQ/shannon/releases/tag/v3.7.0",
+      "release_api": "https://api.github.com/repos/KeygraphHQ/shannon/releases/tags/v3.7.0",
+      "tag_ref_api": "https://api.github.com/repos/KeygraphHQ/shannon/git/ref/tags/v3.7.0",
+      "tag_commit": "ccd96a286f635c6d1d7ccab1e353f7146ed81fc0",
+      "scope": "Stable release and resolved tag commit from official GitHub metadata. Earlier inspected source pins retain their own scope.",
       "previous_latest_release": {
-        "name": "v3.5.1",
-        "tag_name": "v3.5.1",
-        "published_at": "2026-11-11T21:20:17Z",
+        "name": "v3.6.1",
+        "tag_name": "v3.6.1",
+        "published_at": "2026-11-20T21:41:18Z",
         "prerelease": false,
         "draft": false,
-        "html_url": "https://github.com/KeygraphHQ/shannon/releases/tag/v3.5.1"
-      },
-      "tag_commit": "892fda0282d66e8d9190025893d1b494ccefb19f"
+        "html_url": "https://github.com/KeygraphHQ/shannon/releases/tag/v3.6.1"
+      }
     }
   },
   {
@@ -3210,10 +3211,13 @@
     "license_qualification": "Pinned README and repository metadata; source version is not established as the campaign-generating revision.",
     "license_source_url": "https://github.com/AntiFox-AI/antifox/blob/070f798bf590667bc2a0a13c687dd87d8a4413bf/LICENSE",
     "latest_release": {
-      "tag_name": "v2.0.3",
-      "published_at": "2026-10-30T08:33:21Z",
-      "html_url": "https://github.com/AntiFox-AI/antifox/releases/tag/v2.0.3",
-      "prerelease": false
+      "name": "v2.1.0",
+      "tag_name": "v2.1.0",
+      "published_at": "2026-11-23T04:36:44Z",
+      "draft": false,
+      "prerelease": false,
+      "html_url": "https://github.com/AntiFox-AI/antifox/releases/tag/v2.1.0",
+      "tag_commit": "deef065c4bff34c564e560ab3a7553316e91a5ab"
     },
     "lifecycle_stage": "released derivative; runtime quality unassessed",
     "lifecycle_basis": "Visible release and explicit upstream derivation statement; dates do not establish attack activity.",
@@ -3292,7 +3296,22 @@
     },
     "exact_incident_repository_link_verified": true,
     "tool_id": "antifox-ai--antifox",
-    "source_identification_hypotheses": []
+    "source_identification_hypotheses": [],
+    "release_review": {
+      "reviewed_at_utc": "2026-12-07T21:14:29.460099+00:00",
+      "source_url": "https://github.com/AntiFox-AI/antifox/releases/tag/v2.1.0",
+      "release_api": "https://api.github.com/repos/AntiFox-AI/antifox/releases/tags/v2.1.0",
+      "tag_ref_api": "https://api.github.com/repos/AntiFox-AI/antifox/git/ref/tags/v2.1.0",
+      "tag_commit": "deef065c4bff34c564e560ab3a7553316e91a5ab",
+      "scope": "Stable release and resolved tag commit from official GitHub metadata. Earlier inspected source pins retain their own scope.",
+      "previous_latest_release": {
+        "tag_name": "v2.0.3",
+        "published_at": "2026-10-30T08:33:21Z",
+        "html_url": "https://github.com/AntiFox-AI/antifox/releases/tag/v2.0.3",
+        "prerelease": false
+      },
+      "git_tag_object_api": "https://api.github.com/repos/AntiFox-AI/antifox/git/tags/b506a357b9b177dd454d07350dcac917d7efbc92"
+    }
   },
   {
     "name": "Fennec",

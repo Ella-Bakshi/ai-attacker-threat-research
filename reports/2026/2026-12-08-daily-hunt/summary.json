@@ -1,0 +1,30 @@
+{
+  "report_date": "2026-12-08",
+  "reviewed_at_utc": "2026-12-07T21:14:30.698765+00:00",
+  "new_canonical_memberships": 24,
+  "new_master_values": 24,
+  "additional_memberships": 0,
+  "classes": {
+    "deployment-leads": 16,
+    "sourced-iocs": 3,
+    "campaign-context": 5
+  },
+  "canonical_records": 21770,
+  "compact_records": 21540,
+  "master_values": 23158,
+  "master_only_values": 3728,
+  "review_states": {
+    "source_supported": 5870,
+    "historical_provider": 15289,
+    "artifact_supported": 576,
+    "unverified": 35
+  },
+  "remaining_unverified": 35,
+  "new_independently_verified_malicious_C2_IPs": 0,
+  "own_memberships": 0,
+  "external_memberships": 24,
+  "unchanged_prior_unverified": 35,
+  "new_tool_identities": 0,
+  "newly_selected_literal_IPs": 19,
+  "scope": "First-party public incident reporting and exact historical provider evidence, with software metadata reviewed separately."
+}

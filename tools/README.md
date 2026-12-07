@@ -39,7 +39,7 @@ Each entry records its owner, aliases, pinned revision, documentation/resources,
 | [AI-Infra-Guard](https://github.com/Tencent/AI-Infra-Guard) | Security assessment of AI infrastructure, agents, MCP tools, skills and model interfaces. | [v4.6.11](https://github.com/Tencent/AI-Infra-Guard/releases/tag/v4.6.11) (2026-11-19) |
 | [AutoHunter (Chris-biu)](https://github.com/Chris-biu/AutoHunter) | AI-orchestrated vulnerability-testing platform integrating conventional assessment tools and scope controls. | No GitHub release found |
 | [Cairn](https://github.com/oritera/Cairn) | General state-space search harness demonstrated by maintainers for autonomous penetration testing. | v0.2.1 (2026-05-10) |
-| [Shannon](https://github.com/KeygraphHQ/shannon) | Source-informed web/API assessment that uses browser and command-line actions to validate findings, per upstream documentation. | [v3.6.1](https://github.com/KeygraphHQ/shannon/releases/tag/v3.6.1) (2026-11-20) |
+| [Shannon](https://github.com/KeygraphHQ/shannon) | Source-informed web/API assessment that uses browser and command-line actions to validate findings, per upstream documentation. | [v3.7.0](https://github.com/KeygraphHQ/shannon/releases/tag/v3.7.0) (2026-12-02) |
 | [Agent Zero](https://github.com/agent0ai/agent-zero) | General agent with a Linux workspace, terminal, browser and desktop capabilities. | [v2.16](https://github.com/agent0ai/agent-zero/releases/tag/v2.16) (2026-11-17) |
 | [Hermes Agent](https://github.com/NousResearch/hermes-agent) | Persistent general agent with tool use and extensible skills, relevant as an orchestration substrate to monitor. | [v0.23.3](https://github.com/NousResearch/hermes-agent/releases/tag/v0.23.3) (2026-11-20) |
 
@@ -58,7 +58,7 @@ Each entry records its owner, aliases, pinned revision, documentation/resources,
 | [RAPTOR](https://github.com/gadievron/raptor) | Claude Code configuration and security workflows for analysis, research and assessment of authorized artifacts. | v3.1.0 (2026-09-07) |
 | [CyberStrike](https://github.com/CyberStrikeus/CyberStrike) | Agent-oriented security-testing harness with specialized workflows and integrations. | v2.0.1-beta.3 (2026-11-10) |
 | [ScopeWeaver](https://github.com/cskwork/scopeweaver) | ARTEX-derived platform with English/Korean interface and message localization, retaining upstream provenance. | v0.9.1 (2026-11-04) |
-| [AntiFox](https://github.com/AntiFox-AI/antifox) | ARTEX-derived multi-agent assessment platform focused by its maintainers on reproducible evidence and report delivery. | v2.0.3 (2026-10-30) |
+| [AntiFox](https://github.com/AntiFox-AI/antifox) | ARTEX-derived multi-agent assessment platform focused by its maintainers on reproducible evidence and report delivery. | [v2.1.0](https://github.com/AntiFox-AI/antifox/releases/tag/v2.1.0) (2026-11-23) |
 
 AntiFox and ScopeWeaver have pinned ARTEX lineage. CyberStrike is a separate project from CyberStrikeAI. Cybermes acknowledges NousResearch Hermes as its core; this is a software relationship, not a campaign attribution bridge. RAPTOR has MIT text despite GitHub NOASSERTION metadata. The AI-Infra-Guard source fingerprints refer to their inspected source revision.
 
