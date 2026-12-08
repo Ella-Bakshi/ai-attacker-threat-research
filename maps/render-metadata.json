@@ -1,9 +1,9 @@
 {
   "schema_version": "1.0",
   "renderer": "scripts/render_ip_map.py",
-  "rendered_at_utc": "2026-12-08T15:11:47.851172+00:00",
+  "rendered_at_utc": "2026-12-08T15:13:39.920820+00:00",
   "input": "data/ip-overview.json",
-  "input_sha256": "b6ce17d573253055c06c39c28bff1b1ac7234ebbef7e31f0833905a7ff3d8afe",
+  "input_sha256": "c9c7fc78cd5c51d2b9f7f4c8cdaa82f3f39a6b652518641c847bf37cb5ebf4ea",
   "geometry_source": "Natural Earth public-domain data via AshKyd/geojson-regions India POV; see maps/assets geometry provenance",
   "geometry_asset": "maps/assets/world-india-view.geojson",
   "geometry_sha256": "f16fb034333f7c07f0821cc63eeb7dd3f0818f656f0ba31ed0adcfae2c6240c8",
