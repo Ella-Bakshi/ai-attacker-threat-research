@@ -390,12 +390,13 @@
     "license_qualification": "Repository license metadata and pinned README; inspect source LICENSE for exact obligations.",
     "license_source_url": "https://github.com/vxcontrol/pentagi/blob/cffed9485aa1cca70762cd08a57ac62a80406258/LICENSE",
     "latest_release": {
-      "name": "2.2.0",
-      "tag_name": "v2.2.0",
-      "published_at": "2026-10-05T06:59:50Z",
-      "prerelease": false,
+      "name": "PentAGI Community Edition v2.3.0",
+      "tag_name": "v2.3.0",
+      "published_at": "2026-12-08T04:02:17Z",
       "draft": false,
-      "html_url": "https://github.com/vxcontrol/pentagi/releases/tag/v2.2.0"
+      "prerelease": false,
+      "html_url": "https://github.com/vxcontrol/pentagi/releases/tag/v2.3.0",
+      "tag_commit": "bfe9bf15a5748c71d265cad6c1ef8eab293ce98b"
     },
     "lifecycle_stage": "released; runtime quality unassessed",
     "lifecycle_basis": "Current repository archived flag, pinned default-branch commit and visible release metadata.",
@@ -463,7 +464,23 @@
     "global_novelty_claimed": false,
     "baseline_entry": true,
     "tool_id": "vxcontrol--pentagi",
-    "source_identification_hypotheses": []
+    "source_identification_hypotheses": [],
+    "release_review": {
+      "reviewed_at_utc": "2026-12-08T15:11:22.044661+00:00",
+      "source_url": "https://github.com/vxcontrol/pentagi/releases/tag/v2.3.0",
+      "release_api": "https://api.github.com/repos/vxcontrol/pentagi/releases/tags/v2.3.0",
+      "tag_commit": "bfe9bf15a5748c71d265cad6c1ef8eab293ce98b",
+      "previous_latest_release": {
+        "name": "2.2.0",
+        "tag_name": "v2.2.0",
+        "published_at": "2026-10-05T06:59:50Z",
+        "prerelease": false,
+        "draft": false,
+        "html_url": "https://github.com/vxcontrol/pentagi/releases/tag/v2.2.0"
+      },
+      "scope": "Stable MIT Community Edition. The separately licensed Enterprise 3.0 has a different version. The earlier source pin still applies to the inspected historical artifacts.",
+      "edition_license_source": "https://github.com/vxcontrol/pentagi/blob/bfe9bf15a5748c71d265cad6c1ef8eab293ce98b/LICENSE"
+    }
   },
   {
     "name": "AutoCVE",

@@ -1,0 +1,31 @@
+{
+  "report_date": "2026-12-08",
+  "reviewed_at_utc": "2026-12-08T15:11:37.917257+00:00",
+  "new_canonical_memberships": 45,
+  "new_master_values": 45,
+  "additional_memberships": 0,
+  "classes": {
+    "deployment-leads": 41,
+    "campaign-context": 2,
+    "sourced-iocs": 2
+  },
+  "canonical_records": 22177,
+  "compact_records": 21947,
+  "master_values": 23556,
+  "master_only_values": 3728,
+  "review_states": {
+    "source_supported": 5874,
+    "historical_provider": 15692,
+    "artifact_supported": 576,
+    "unverified": 35
+  },
+  "remaining_unverified": 35,
+  "new_independently_verified_malicious_C2_IPs": 0,
+  "new_primary_source_historical_C2_memberships": 1,
+  "own_memberships": 0,
+  "external_memberships": 45,
+  "unchanged_prior_unverified": 35,
+  "new_tool_identities": 0,
+  "newly_selected_literal_IPs": 38,
+  "scope": "Original public incident evidence and exact historical service observations with distinct role and date scopes."
+}

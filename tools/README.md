@@ -16,7 +16,7 @@ Each entry records its owner, aliases, pinned revision, documentation/resources,
 |---|---|---|
 | [ARTEX](https://github.com/BaaRai/ARTEX) | Go/Next.js multi-agent penetration-testing platform with planning, tool execution and optional offensive workflows. | [v0.7.1](https://github.com/BaaRai/ARTEX/releases/tag/v0.7.1) (2026-12-01) |
 | [CyberStrikeAI](https://github.com/AIPentest/CyberStrikeAI) | Security automation workspace combining agent planning, MCP tools, human oversight, evidence, workflows and optional C2 capabilities. | Last observed v1.8.1 (2026-11-19). [Open edition withdrawn 26 November](https://threatbook.io/press-releases/threatbook-discontinues-cyberstrikeai-open-source-version). |
-| [PentAGI](https://github.com/vxcontrol/pentagi) | Self-hosted multi-agent penetration-testing system using LLMs and conventional security tools. | v2.2.0 (2026-10-05) |
+| [PentAGI](https://github.com/vxcontrol/pentagi) | Self-hosted multi-agent penetration-testing system using LLMs and conventional security tools. | [Community v2.3.0](https://github.com/vxcontrol/pentagi/releases/tag/v2.3.0) (2026-12-08) |
 | [AutoCVE](https://github.com/larlarua/AutoCVE) | Multi-agent source auditing and vulnerability verification/reporting platform with sandboxed tool workflows. | v1.0.5 (2026-07-12), with later source tags |
 | [HexStrike AI](https://github.com/0x4m4/hexstrike-ai) | MCP-oriented security automation framework exposing conventional assessment tools to AI clients. | No GitHub release found |
 | [Strix](https://github.com/usestrix/strix) | Autonomous application-testing agents described as combining runtime assessment and vulnerability verification. | [v1.8.0](https://github.com/usestrix/strix/releases/tag/v1.8.0) (2026-11-30) |
