@@ -6142,5 +6142,953 @@
     "baseline_entry": false,
     "tool_id": "elder-plinius--t3mp3st",
     "reviewed_at_utc": "2026-11-26T18:19:30+00:00"
+  },
+  {
+    "name": "Pensar Apex",
+    "aliases": [],
+    "category": "AI security assessment tooling",
+    "what_it_does_reported": "Terminal agent for black-box and source-assisted application assessment and evidence-backed findings.",
+    "capability_validation": "Verified public source identity and observed publication metadata. Capability statements reflect upstream documentation.",
+    "ai_feature_assessment": "Maintainer documentation reviewed. Runtime capability is unmeasured.",
+    "official_repository": "https://github.com/pensarai/apex",
+    "repository_full_name": "pensarai/apex",
+    "upstream_identity_qualification": "GitHub ownership and commit-pinned documentation checked.",
+    "pinned_revision": "a4ed9c0ad2fc2ad23e24db2f98c972f37b9359f1",
+    "primary_language": "TypeScript",
+    "documentation_language": "en",
+    "last_activity_utc": "2026-12-10T17:17:37Z",
+    "last_activity_meaning": "Committer timestamp of observed default-branch HEAD. Documentation pin can differ.",
+    "repository_last_push_utc": "2026-12-10T22:44:49.000Z",
+    "repository_created_at_utc": "2025-10-10T01:25:55.000Z",
+    "license": "Apache-2.0",
+    "license_qualification": "Root LICENSE and README use Apache-2.0. The package manifest reports MIT at both the stable tag and inspected canary commit. License metadata conflict remains unresolved.",
+    "license_source_url": "https://github.com/pensarai/apex/blob/a4ed9c0ad2fc2ad23e24db2f98c972f37b9359f1/LICENSE",
+    "latest_release": {
+      "name": "v2.8.0",
+      "tag_name": "v2.8.0",
+      "published_at": "2026-12-09T22:26:35Z",
+      "html_url": "https://github.com/pensarai/apex/releases/tag/v2.8.0",
+      "tag_commit": "a4ed9c0ad2fc2ad23e24db2f98c972f37b9359f1",
+      "prerelease": false,
+      "draft": false
+    },
+    "lifecycle_stage": "Public release",
+    "lifecycle_basis": "Stable GitHub release and later canary prerelease each have release objects and resolved tag commits. The repository-wide push timestamp falls on 11 Dec IST. This timestamp does not date a release or the inspected default-branch commit.",
+    "resources": [
+      {
+        "kind": "repository",
+        "url": "https://github.com/pensarai/apex"
+      },
+      {
+        "kind": "pinned documentation",
+        "url": "https://github.com/pensarai/apex/blob/a4ed9c0ad2fc2ad23e24db2f98c972f37b9359f1/README.md#L1-L18"
+      },
+      {
+        "kind": "license",
+        "url": "https://github.com/pensarai/apex/blob/a4ed9c0ad2fc2ad23e24db2f98c972f37b9359f1/LICENSE"
+      },
+      {
+        "kind": "observed default head",
+        "url": "https://github.com/pensarai/apex/commit/872f584ce5d01fb58a095055f4bcc6ac6a8cbc45"
+      },
+      {
+        "kind": "package_manifest",
+        "url": "https://github.com/pensarai/apex/blob/a4ed9c0ad2fc2ad23e24db2f98c972f37b9359f1/package.json"
+      },
+      {
+        "kind": "canary_package_manifest",
+        "url": "https://github.com/pensarai/apex/blob/872f584ce5d01fb58a095055f4bcc6ac6a8cbc45/package.json"
+      },
+      {
+        "kind": "third_party_detection_context",
+        "url": "https://github.com/ThreatDefence/agentic-attack-detections/blob/main/frameworks/apex/source-code-signals.md"
+      },
+      {
+        "kind": "third_party_telemetry_context",
+        "url": "https://sgitf.org/agents/tools/apex"
+      },
+      {
+        "kind": "GitHub Release metadata",
+        "url": "https://github.com/pensarai/apex/releases/tag/v2.8.0"
+      },
+      {
+        "kind": "GitHub Release metadata",
+        "url": "https://github.com/pensarai/apex/releases/tag/v2.8.0-canary.872f584c"
+      }
+    ],
+    "observed_abuse": "not_established_in_reviewed_public_sources",
+    "observed_abuse_basis": "ThreatDefence publishes source-derived detection context. The SGITF page shows no confirmed hosts for its stated coverage. These reviewed sources contain no candidate-specific abuse case.",
+    "observed_abuse_primary_sources": [],
+    "ioc_status": "Tool registry context",
+    "new_network_iocs": 0,
+    "sources": [
+      "https://github.com/pensarai/apex",
+      "https://github.com/pensarai/apex/blob/a4ed9c0ad2fc2ad23e24db2f98c972f37b9359f1/README.md#L1-L18",
+      "https://github.com/pensarai/apex/blob/a4ed9c0ad2fc2ad23e24db2f98c972f37b9359f1/LICENSE",
+      "https://github.com/pensarai/apex/commit/872f584ce5d01fb58a095055f4bcc6ac6a8cbc45",
+      "https://github.com/pensarai/apex/blob/a4ed9c0ad2fc2ad23e24db2f98c972f37b9359f1/package.json",
+      "https://github.com/pensarai/apex/blob/872f584ce5d01fb58a095055f4bcc6ac6a8cbc45/package.json",
+      "https://github.com/ThreatDefence/agentic-attack-detections/blob/main/frameworks/apex/source-code-signals.md",
+      "https://sgitf.org/agents/tools/apex",
+      "https://github.com/pensarai/apex/releases/tag/v2.8.0",
+      "https://github.com/pensarai/apex/releases/tag/v2.8.0-canary.872f584c"
+    ],
+    "lineage": null,
+    "global_novelty_claimed": false,
+    "baseline_entry": false,
+    "tool_id": "pensarai--apex",
+    "reviewed_at_utc": "2026-12-10T23:39:09.701297+00:00",
+    "release_review": {
+      "default_branch": "canary",
+      "default_branch_commit": {
+        "sha": "872f584ce5d01fb58a095055f4bcc6ac6a8cbc45",
+        "committer_date_utc": "2026-12-10T17:17:37Z",
+        "url": "https://github.com/pensarai/apex/commit/872f584ce5d01fb58a095055f4bcc6ac6a8cbc45"
+      },
+      "latest_prerelease": {
+        "kind": "github_release",
+        "tag_name": "v2.8.0-canary.872f584c",
+        "published_at_utc": "2026-12-10T17:18:08Z",
+        "prerelease": true,
+        "draft": false,
+        "release_url": "https://github.com/pensarai/apex/releases/tag/v2.8.0-canary.872f584c",
+        "release_api_url": "https://api.github.com/repos/pensarai/apex/releases/tags/v2.8.0-canary.872f584c",
+        "tag_commit": "872f584ce5d01fb58a095055f4bcc6ac6a8cbc45",
+        "tag_commit_url": "https://github.com/pensarai/apex/commit/872f584ce5d01fb58a095055f4bcc6ac6a8cbc45"
+      },
+      "collection_url": "https://api.github.com/repos/pensarai/apex/releases"
+    },
+    "source_review": {
+      "documentation": {
+        "language": "en",
+        "url": "https://github.com/pensarai/apex/blob/a4ed9c0ad2fc2ad23e24db2f98c972f37b9359f1/README.md#L1-L18",
+        "git_blob_sha1": "f049689ff6f1916d8394fd4fac89e99b31cf249a"
+      },
+      "license": {
+        "github_spdx": "Apache-2.0",
+        "root_text": "Apache-2.0",
+        "source_url": "https://github.com/pensarai/apex/blob/a4ed9c0ad2fc2ad23e24db2f98c972f37b9359f1/LICENSE",
+        "git_blob_sha1": "4456ea4df7d9e3c430b1fb38069a3e12e57cae5b",
+        "qualification": "Root LICENSE and README use Apache-2.0. The package manifest reports MIT at both the stable tag and inspected canary commit. License metadata conflict remains unresolved."
+      }
+    }
+  },
+  {
+    "name": "clai",
+    "aliases": [],
+    "category": "AI security assessment tooling",
+    "what_it_does_reported": "General terminal coding agent with a documented scoped security-assessment mode and reviewable changes.",
+    "capability_validation": "Verified public source identity and observed publication metadata. Capability statements reflect upstream documentation.",
+    "ai_feature_assessment": "Maintainer documentation reviewed. Runtime capability is unmeasured.",
+    "official_repository": "https://github.com/pentoshi007/clai",
+    "repository_full_name": "pentoshi007/clai",
+    "upstream_identity_qualification": "GitHub ownership and commit-pinned documentation checked.",
+    "pinned_revision": "4591baa5b3bb5ad455fda7ea813a0808b4322249",
+    "primary_language": "TypeScript",
+    "documentation_language": "en",
+    "last_activity_utc": "2026-12-10T14:33:57Z",
+    "last_activity_meaning": "Committer timestamp of observed default-branch HEAD. Documentation pin can differ.",
+    "repository_last_push_utc": "2026-12-10T14:53:54.000Z",
+    "repository_created_at_utc": "2026-05-05T10:21:04.000Z",
+    "license": "MIT",
+    "license_qualification": null,
+    "license_source_url": "https://github.com/pentoshi007/clai/blob/4591baa5b3bb5ad455fda7ea813a0808b4322249/LICENSE",
+    "latest_release": {
+      "name": "v5.12.2",
+      "tag_name": "v5.12.2",
+      "published_at": "2026-12-10T14:55:09Z",
+      "html_url": "https://github.com/pentoshi007/clai/releases/tag/v5.12.2",
+      "tag_commit": "4591baa5b3bb5ad455fda7ea813a0808b4322249",
+      "prerelease": false,
+      "draft": false
+    },
+    "lifecycle_stage": "Public release",
+    "lifecycle_basis": "GitHub latest and tag-specific release endpoints agree, and the resolved tag commit is the inspected default-branch commit.",
+    "resources": [
+      {
+        "kind": "repository",
+        "url": "https://github.com/pentoshi007/clai"
+      },
+      {
+        "kind": "pinned documentation",
+        "url": "https://github.com/pentoshi007/clai/blob/4591baa5b3bb5ad455fda7ea813a0808b4322249/README.md#L3-L33"
+      },
+      {
+        "kind": "license",
+        "url": "https://github.com/pentoshi007/clai/blob/4591baa5b3bb5ad455fda7ea813a0808b4322249/LICENSE"
+      },
+      {
+        "kind": "observed default head",
+        "url": "https://github.com/pentoshi007/clai/commit/4591baa5b3bb5ad455fda7ea813a0808b4322249"
+      },
+      {
+        "kind": "package_manifest",
+        "url": "https://github.com/pentoshi007/clai/blob/4591baa5b3bb5ad455fda7ea813a0808b4322249/package.json"
+      },
+      {
+        "kind": "historical_third_party_static_review",
+        "url": "https://firewall.lpm.dev/npm/%40pentoshi/clai"
+      },
+      {
+        "kind": "GitHub Release metadata",
+        "url": "https://github.com/pentoshi007/clai/releases/tag/v5.12.2"
+      }
+    ],
+    "observed_abuse": "not_established_in_reviewed_public_sources",
+    "observed_abuse_basis": "An LPM report flags historical package capabilities based on static package review. No named incident or abuse of the framework was established in the material reviewed.",
+    "observed_abuse_primary_sources": [],
+    "ioc_status": "Tool registry context",
+    "new_network_iocs": 0,
+    "sources": [
+      "https://github.com/pentoshi007/clai",
+      "https://github.com/pentoshi007/clai/blob/4591baa5b3bb5ad455fda7ea813a0808b4322249/README.md#L3-L33",
+      "https://github.com/pentoshi007/clai/blob/4591baa5b3bb5ad455fda7ea813a0808b4322249/LICENSE",
+      "https://github.com/pentoshi007/clai/commit/4591baa5b3bb5ad455fda7ea813a0808b4322249",
+      "https://github.com/pentoshi007/clai/blob/4591baa5b3bb5ad455fda7ea813a0808b4322249/package.json",
+      "https://firewall.lpm.dev/npm/%40pentoshi/clai",
+      "https://github.com/pentoshi007/clai/releases/tag/v5.12.2"
+    ],
+    "lineage": null,
+    "global_novelty_claimed": false,
+    "baseline_entry": false,
+    "tool_id": "pentoshi007--clai",
+    "reviewed_at_utc": "2026-12-10T23:39:09.701297+00:00",
+    "release_review": {
+      "default_branch": "main",
+      "default_branch_commit": {
+        "sha": "4591baa5b3bb5ad455fda7ea813a0808b4322249",
+        "committer_date_utc": "2026-12-10T14:33:57Z",
+        "url": "https://github.com/pentoshi007/clai/commit/4591baa5b3bb5ad455fda7ea813a0808b4322249"
+      },
+      "latest_prerelease": null,
+      "collection_url": "https://api.github.com/repos/pentoshi007/clai/releases"
+    },
+    "source_review": {
+      "documentation": {
+        "language": "en",
+        "url": "https://github.com/pentoshi007/clai/blob/4591baa5b3bb5ad455fda7ea813a0808b4322249/README.md#L3-L33",
+        "git_blob_sha1": "c8a13eb46985b13ffe83164cdabbcca98519bd32"
+      },
+      "license": {
+        "github_spdx": "MIT",
+        "root_text": "MIT",
+        "source_url": "https://github.com/pentoshi007/clai/blob/4591baa5b3bb5ad455fda7ea813a0808b4322249/LICENSE",
+        "git_blob_sha1": "ae09a63bbba8fd029a2d2d693451a72f36049f2b",
+        "qualification": null
+      }
+    }
+  },
+  {
+    "name": "REDCELL",
+    "aliases": [],
+    "category": "AI security assessment tooling",
+    "what_it_does_reported": "Multi-agent assessment workspace with an orchestrator, containerized workers, a human operator console and report generation.",
+    "capability_validation": "Verified public source identity and observed publication metadata. Capability statements reflect upstream documentation.",
+    "ai_feature_assessment": "Maintainer documentation reviewed. Runtime capability is unmeasured.",
+    "official_repository": "https://github.com/martian56/redcell",
+    "repository_full_name": "martian56/redcell",
+    "upstream_identity_qualification": "GitHub ownership and commit-pinned documentation checked.",
+    "pinned_revision": "8f5bc49eab32659125983195c60b58d46901493b",
+    "primary_language": "Python",
+    "documentation_language": "en",
+    "last_activity_utc": "2026-12-03T06:42:56Z",
+    "last_activity_meaning": "Committer timestamp of observed default-branch HEAD. Documentation pin can differ.",
+    "repository_last_push_utc": "2026-12-09T19:40:30.000Z",
+    "repository_created_at_utc": "2026-08-02T10:49:51.000Z",
+    "license": "MIT",
+    "license_qualification": null,
+    "license_source_url": "https://github.com/martian56/redcell/blob/8f5bc49eab32659125983195c60b58d46901493b/LICENSE",
+    "latest_release": {
+      "name": "v0.13.3",
+      "tag_name": "v0.13.3",
+      "published_at": "2026-12-02T06:48:32Z",
+      "html_url": "https://github.com/martian56/redcell/releases/tag/v0.13.3",
+      "tag_commit": "10e6e6696e984993e11515664454ca1c75347062",
+      "prerelease": false,
+      "draft": false
+    },
+    "lifecycle_stage": "Public release",
+    "lifecycle_basis": "GitHub latest and tag-specific release endpoints agree. The release tag resolves to a separate commit from the default-branch documentation pin.",
+    "resources": [
+      {
+        "kind": "repository",
+        "url": "https://github.com/martian56/redcell"
+      },
+      {
+        "kind": "pinned documentation",
+        "url": "https://github.com/martian56/redcell/blob/8f5bc49eab32659125983195c60b58d46901493b/README.md#L35-L39"
+      },
+      {
+        "kind": "license",
+        "url": "https://github.com/martian56/redcell/blob/8f5bc49eab32659125983195c60b58d46901493b/LICENSE"
+      },
+      {
+        "kind": "observed default head",
+        "url": "https://github.com/martian56/redcell/commit/8f5bc49eab32659125983195c60b58d46901493b"
+      },
+      {
+        "kind": "name_collision_statement",
+        "url": "https://redcell.sh/blogs/best-ai-pentesting-tools"
+      },
+      {
+        "kind": "GitHub Release metadata",
+        "url": "https://github.com/martian56/redcell/releases/tag/v0.13.3"
+      }
+    ],
+    "observed_abuse": "not_established_in_reviewed_public_sources",
+    "observed_abuse_basis": "No candidate-specific first-party incident or telemetry evidence identified in the reviewed public sources.",
+    "observed_abuse_primary_sources": [],
+    "ioc_status": "Tool registry context",
+    "new_network_iocs": 0,
+    "sources": [
+      "https://github.com/martian56/redcell",
+      "https://github.com/martian56/redcell/blob/8f5bc49eab32659125983195c60b58d46901493b/README.md#L35-L39",
+      "https://github.com/martian56/redcell/blob/8f5bc49eab32659125983195c60b58d46901493b/LICENSE",
+      "https://github.com/martian56/redcell/commit/8f5bc49eab32659125983195c60b58d46901493b",
+      "https://redcell.sh/blogs/best-ai-pentesting-tools",
+      "https://github.com/martian56/redcell/releases/tag/v0.13.3"
+    ],
+    "lineage": "The company behind redcell.sh explicitly disclaims affiliation with martian56/redcell.",
+    "global_novelty_claimed": false,
+    "baseline_entry": false,
+    "tool_id": "martian56--redcell",
+    "reviewed_at_utc": "2026-12-10T23:39:09.701297+00:00",
+    "release_review": {
+      "default_branch": "main",
+      "default_branch_commit": {
+        "sha": "8f5bc49eab32659125983195c60b58d46901493b",
+        "committer_date_utc": "2026-12-03T06:42:56Z",
+        "url": "https://github.com/martian56/redcell/commit/8f5bc49eab32659125983195c60b58d46901493b"
+      },
+      "latest_prerelease": null,
+      "collection_url": "https://api.github.com/repos/martian56/redcell/releases"
+    },
+    "source_review": {
+      "documentation": {
+        "language": "en",
+        "url": "https://github.com/martian56/redcell/blob/8f5bc49eab32659125983195c60b58d46901493b/README.md#L35-L39",
+        "git_blob_sha1": "d1ab50649ee1facdb46c2d5fda56b377edb43717"
+      },
+      "license": {
+        "github_spdx": "MIT",
+        "root_text": "MIT",
+        "source_url": "https://github.com/martian56/redcell/blob/8f5bc49eab32659125983195c60b58d46901493b/LICENSE",
+        "git_blob_sha1": "a50733267cb5a0e84aed22327e7792afd6684a27",
+        "qualification": null
+      }
+    }
+  },
+  {
+    "name": "cyber-harness",
+    "aliases": [],
+    "category": "AI security assessment tooling",
+    "what_it_does_reported": "Extensible Go agent harness for security workflows with distinct assessment and source-audit modes.",
+    "capability_validation": "Verified public source identity and observed publication metadata. Capability statements reflect upstream documentation.",
+    "ai_feature_assessment": "Maintainer documentation reviewed. Runtime capability is unmeasured.",
+    "official_repository": "https://github.com/chainreactors/cyber-harness",
+    "repository_full_name": "chainreactors/cyber-harness",
+    "upstream_identity_qualification": "GitHub ownership and commit-pinned documentation checked.",
+    "pinned_revision": "9b0d42a64c66070bdad3fcabd48fb125f2c87332",
+    "primary_language": "Go",
+    "documentation_language": "en",
+    "last_activity_utc": "2026-12-09T21:07:04Z",
+    "last_activity_meaning": "Committer timestamp of observed default-branch HEAD. Documentation pin can differ.",
+    "repository_last_push_utc": "2026-12-09T21:07:04.000Z",
+    "repository_created_at_utc": "2026-05-07T13:46:47.000Z",
+    "license": "AGPL-3.0",
+    "license_qualification": null,
+    "license_source_url": "https://github.com/chainreactors/cyber-harness/blob/9b0d42a64c66070bdad3fcabd48fb125f2c87332/LICENSE",
+    "latest_release": {
+      "name": "v1.0.0-rc9",
+      "tag_name": "v1.0.0-rc9",
+      "published_at": "2026-10-29T00:58:39Z",
+      "html_url": "https://github.com/chainreactors/cyber-harness/releases/tag/v1.0.0-rc9",
+      "tag_commit": "6a5c5c88577b83108c0bec52bc04b3f70a3be5ef",
+      "prerelease": false,
+      "draft": false
+    },
+    "lifecycle_stage": "Public release",
+    "lifecycle_basis": "GitHub latest endpoint selects rc9 and labels it prerelease=false. The tag name is a release candidate. Later rc10 is explicitly marked prerelease=true.",
+    "resources": [
+      {
+        "kind": "repository",
+        "url": "https://github.com/chainreactors/cyber-harness"
+      },
+      {
+        "kind": "pinned documentation",
+        "url": "https://github.com/chainreactors/cyber-harness/blob/9b0d42a64c66070bdad3fcabd48fb125f2c87332/README.md#L16-L32"
+      },
+      {
+        "kind": "license",
+        "url": "https://github.com/chainreactors/cyber-harness/blob/9b0d42a64c66070bdad3fcabd48fb125f2c87332/LICENSE"
+      },
+      {
+        "kind": "observed default head",
+        "url": "https://github.com/chainreactors/cyber-harness/commit/9b0d42a64c66070bdad3fcabd48fb125f2c87332"
+      },
+      {
+        "kind": "GitHub Release metadata",
+        "url": "https://github.com/chainreactors/cyber-harness/releases/tag/v1.0.0-rc9"
+      },
+      {
+        "kind": "GitHub Release metadata",
+        "url": "https://github.com/chainreactors/cyber-harness/releases/tag/v1.0.0-rc10"
+      }
+    ],
+    "observed_abuse": "not_established_in_reviewed_public_sources",
+    "observed_abuse_basis": "No candidate-specific first-party incident or telemetry evidence identified in the reviewed public sources.",
+    "observed_abuse_primary_sources": [],
+    "ioc_status": "Tool registry context",
+    "new_network_iocs": 0,
+    "sources": [
+      "https://github.com/chainreactors/cyber-harness",
+      "https://github.com/chainreactors/cyber-harness/blob/9b0d42a64c66070bdad3fcabd48fb125f2c87332/README.md#L16-L32",
+      "https://github.com/chainreactors/cyber-harness/blob/9b0d42a64c66070bdad3fcabd48fb125f2c87332/LICENSE",
+      "https://github.com/chainreactors/cyber-harness/commit/9b0d42a64c66070bdad3fcabd48fb125f2c87332",
+      "https://github.com/chainreactors/cyber-harness/releases/tag/v1.0.0-rc9",
+      "https://github.com/chainreactors/cyber-harness/releases/tag/v1.0.0-rc10"
+    ],
+    "lineage": null,
+    "global_novelty_claimed": false,
+    "baseline_entry": false,
+    "tool_id": "chainreactors--cyber-harness",
+    "reviewed_at_utc": "2026-12-10T23:39:09.701297+00:00",
+    "release_review": {
+      "default_branch": "master",
+      "default_branch_commit": {
+        "sha": "9b0d42a64c66070bdad3fcabd48fb125f2c87332",
+        "committer_date_utc": "2026-12-09T21:07:04Z",
+        "url": "https://github.com/chainreactors/cyber-harness/commit/9b0d42a64c66070bdad3fcabd48fb125f2c87332"
+      },
+      "latest_prerelease": {
+        "kind": "github_release",
+        "tag_name": "v1.0.0-rc10",
+        "published_at_utc": "2026-11-14T12:26:10Z",
+        "prerelease": true,
+        "draft": false,
+        "release_url": "https://github.com/chainreactors/cyber-harness/releases/tag/v1.0.0-rc10",
+        "release_api_url": "https://api.github.com/repos/chainreactors/cyber-harness/releases/tags/v1.0.0-rc10",
+        "tag_commit": "21e62cfd827a5c9b856c908c1ed97486dd4fe85c",
+        "tag_commit_url": "https://github.com/chainreactors/cyber-harness/commit/21e62cfd827a5c9b856c908c1ed97486dd4fe85c"
+      },
+      "collection_url": "https://api.github.com/repos/chainreactors/cyber-harness/releases"
+    },
+    "source_review": {
+      "documentation": {
+        "language": "en",
+        "url": "https://github.com/chainreactors/cyber-harness/blob/9b0d42a64c66070bdad3fcabd48fb125f2c87332/README.md#L16-L32",
+        "git_blob_sha1": "8aef6438a1d55278a6e3768f082fa45e51f243db"
+      },
+      "license": {
+        "github_spdx": "AGPL-3.0",
+        "root_text": "AGPL-3.0",
+        "source_url": "https://github.com/chainreactors/cyber-harness/blob/9b0d42a64c66070bdad3fcabd48fb125f2c87332/LICENSE",
+        "git_blob_sha1": "fe6b9036ba1818c79c15f802a586a9711ece2b97",
+        "qualification": null
+      }
+    }
+  },
+  {
+    "name": "PentesterFlow",
+    "aliases": [],
+    "category": "AI security assessment tooling",
+    "what_it_does_reported": "Human-directed assessment CLI for managing engagement stages, evidence and findings.",
+    "capability_validation": "Verified public source identity and observed publication metadata. Capability statements reflect upstream documentation.",
+    "ai_feature_assessment": "Maintainer documentation reviewed. Runtime capability is unmeasured.",
+    "official_repository": "https://github.com/PentesterFlow/agent",
+    "repository_full_name": "PentesterFlow/agent",
+    "upstream_identity_qualification": "GitHub ownership and commit-pinned documentation checked.",
+    "pinned_revision": "98882325026ea84793c9b2bc3c48b4767fe2941d",
+    "primary_language": "TypeScript",
+    "documentation_language": "en",
+    "last_activity_utc": "2026-12-10T10:41:39Z",
+    "last_activity_meaning": "Committer timestamp of observed default-branch HEAD. Documentation pin can differ.",
+    "repository_last_push_utc": "2026-12-10T10:41:39.000Z",
+    "repository_created_at_utc": "2026-05-31T11:14:35.000Z",
+    "license": "Apache-2.0",
+    "license_qualification": null,
+    "license_source_url": "https://github.com/PentesterFlow/agent/blob/98882325026ea84793c9b2bc3c48b4767fe2941d/LICENSE",
+    "latest_release": {
+      "name": "v0.1.20",
+      "tag_name": "v0.1.20",
+      "published_at": "2026-06-14T08:52:11Z",
+      "html_url": "https://github.com/PentesterFlow/agent/releases/tag/v0.1.20",
+      "tag_commit": "117c95c224e7ac22df36261b27e1c41e995113d9",
+      "prerelease": false,
+      "draft": false
+    },
+    "lifecycle_stage": "Public release",
+    "lifecycle_basis": "GitHub release history ends at v0.1.20 in reviewed metadata. Source manifest version 0.3.0 is a separate claim. The public npm package metadata lookup returned HTTP 404 and package publication was not established.",
+    "resources": [
+      {
+        "kind": "repository",
+        "url": "https://github.com/PentesterFlow/agent"
+      },
+      {
+        "kind": "pinned documentation",
+        "url": "https://github.com/PentesterFlow/agent/blob/98882325026ea84793c9b2bc3c48b4767fe2941d/README.md#L5-L9"
+      },
+      {
+        "kind": "license",
+        "url": "https://github.com/PentesterFlow/agent/blob/98882325026ea84793c9b2bc3c48b4767fe2941d/LICENSE"
+      },
+      {
+        "kind": "observed default head",
+        "url": "https://github.com/PentesterFlow/agent/commit/98882325026ea84793c9b2bc3c48b4767fe2941d"
+      },
+      {
+        "kind": "source_version_0.3.0",
+        "url": "https://github.com/PentesterFlow/agent/blob/98882325026ea84793c9b2bc3c48b4767fe2941d/package.json#L1-L5"
+      },
+      {
+        "kind": "public_npm_metadata_lookup_404",
+        "url": "https://registry.npmjs.org/@pentesterflow%2fagent"
+      },
+      {
+        "kind": "GitHub Release metadata",
+        "url": "https://github.com/PentesterFlow/agent/releases/tag/v0.1.20"
+      }
+    ],
+    "observed_abuse": "not_established_in_reviewed_public_sources",
+    "observed_abuse_basis": "No candidate-specific first-party incident or telemetry evidence identified in the reviewed public sources.",
+    "observed_abuse_primary_sources": [],
+    "ioc_status": "Tool registry context",
+    "new_network_iocs": 0,
+    "sources": [
+      "https://github.com/PentesterFlow/agent",
+      "https://github.com/PentesterFlow/agent/blob/98882325026ea84793c9b2bc3c48b4767fe2941d/README.md#L5-L9",
+      "https://github.com/PentesterFlow/agent/blob/98882325026ea84793c9b2bc3c48b4767fe2941d/LICENSE",
+      "https://github.com/PentesterFlow/agent/commit/98882325026ea84793c9b2bc3c48b4767fe2941d",
+      "https://github.com/PentesterFlow/agent/blob/98882325026ea84793c9b2bc3c48b4767fe2941d/package.json#L1-L5",
+      "https://registry.npmjs.org/@pentesterflow%2fagent",
+      "https://github.com/PentesterFlow/agent/releases/tag/v0.1.20"
+    ],
+    "lineage": null,
+    "global_novelty_claimed": false,
+    "baseline_entry": false,
+    "tool_id": "pentesterflow--agent",
+    "reviewed_at_utc": "2026-12-10T23:39:09.701297+00:00",
+    "release_review": {
+      "default_branch": "main",
+      "default_branch_commit": {
+        "sha": "98882325026ea84793c9b2bc3c48b4767fe2941d",
+        "committer_date_utc": "2026-12-10T10:41:39Z",
+        "url": "https://github.com/PentesterFlow/agent/commit/98882325026ea84793c9b2bc3c48b4767fe2941d"
+      },
+      "latest_prerelease": null,
+      "collection_url": "https://api.github.com/repos/PentesterFlow/agent/releases"
+    },
+    "source_review": {
+      "documentation": {
+        "language": "en",
+        "url": "https://github.com/PentesterFlow/agent/blob/98882325026ea84793c9b2bc3c48b4767fe2941d/README.md#L5-L9",
+        "git_blob_sha1": "558c40ae98199222efbf91a2359242510f0aa317"
+      },
+      "license": {
+        "github_spdx": "Apache-2.0",
+        "root_text": "Apache-2.0",
+        "source_url": "https://github.com/PentesterFlow/agent/blob/98882325026ea84793c9b2bc3c48b4767fe2941d/LICENSE",
+        "git_blob_sha1": "b3a07fa34b84f0cf18935242079aef65fb45d767",
+        "qualification": null
+      }
+    }
+  },
+  {
+    "name": "AgntX-Hunter",
+    "aliases": [],
+    "category": "AI security assessment tooling",
+    "what_it_does_reported": "OpenCode-based orchestration layer with documented scope control, evidence review and human sign-off.",
+    "capability_validation": "Verified public source identity and observed publication metadata. Capability statements reflect upstream documentation.",
+    "ai_feature_assessment": "Maintainer documentation reviewed. Runtime capability is unmeasured.",
+    "official_repository": "https://github.com/Monesgoda/AgntX-Hunter",
+    "repository_full_name": "Monesgoda/AgntX-Hunter",
+    "upstream_identity_qualification": "GitHub ownership and commit-pinned documentation checked.",
+    "pinned_revision": "78ff100dc9ac41eb9eb030f207efd2a0ee5ab5a7",
+    "primary_language": "Python",
+    "documentation_language": "en",
+    "last_activity_utc": "2026-11-30T03:51:41Z",
+    "last_activity_meaning": "Committer timestamp of observed default-branch HEAD. Documentation pin can differ.",
+    "repository_last_push_utc": "2026-11-30T03:51:42.000Z",
+    "repository_created_at_utc": "2026-11-26T14:22:37.000Z",
+    "license": "MIT",
+    "license_qualification": "The repository uses root MIT text. Its third-party notice leaves separate rights in imported reference materials unresolved.",
+    "license_source_url": "https://github.com/Monesgoda/AgntX-Hunter/blob/78ff100dc9ac41eb9eb030f207efd2a0ee5ab5a7/LICENSE",
+    "latest_release": null,
+    "lifecycle_stage": "Source repository",
+    "lifecycle_basis": "GitHub release and tag collections were empty. Pinned RELEASE.json identifies source package version 4.6.4-merged.6-runtime-patch4-lean+local-tokenless-review.7. The adjacent README_PUBLIC_RELEASE.md identifies .6, so preserve the manifest location and treat this label as source metadata.",
+    "resources": [
+      {
+        "kind": "repository",
+        "url": "https://github.com/Monesgoda/AgntX-Hunter"
+      },
+      {
+        "kind": "pinned documentation",
+        "url": "https://github.com/Monesgoda/AgntX-Hunter/blob/78ff100dc9ac41eb9eb030f207efd2a0ee5ab5a7/README.md#L28-L38"
+      },
+      {
+        "kind": "license",
+        "url": "https://github.com/Monesgoda/AgntX-Hunter/blob/78ff100dc9ac41eb9eb030f207efd2a0ee5ab5a7/LICENSE"
+      },
+      {
+        "kind": "observed default head",
+        "url": "https://github.com/Monesgoda/AgntX-Hunter/commit/78ff100dc9ac41eb9eb030f207efd2a0ee5ab5a7"
+      },
+      {
+        "kind": "source_release_metadata",
+        "url": "https://github.com/Monesgoda/AgntX-Hunter/blob/78ff100dc9ac41eb9eb030f207efd2a0ee5ab5a7/RELEASE.json#L1-L8"
+      },
+      {
+        "kind": "readme_source_version_conflict",
+        "url": "https://github.com/Monesgoda/AgntX-Hunter/blob/78ff100dc9ac41eb9eb030f207efd2a0ee5ab5a7/README_PUBLIC_RELEASE.md#L1-L7"
+      },
+      {
+        "kind": "third_party_notice",
+        "url": "https://github.com/Monesgoda/AgntX-Hunter/blob/78ff100dc9ac41eb9eb030f207efd2a0ee5ab5a7/THIRD_PARTY_NOTICE.md#L1-L14"
+      }
+    ],
+    "observed_abuse": "not_established_in_reviewed_public_sources",
+    "observed_abuse_basis": "No candidate-specific first-party incident or telemetry evidence identified in the reviewed public sources.",
+    "observed_abuse_primary_sources": [],
+    "ioc_status": "Tool registry context",
+    "new_network_iocs": 0,
+    "sources": [
+      "https://github.com/Monesgoda/AgntX-Hunter",
+      "https://github.com/Monesgoda/AgntX-Hunter/blob/78ff100dc9ac41eb9eb030f207efd2a0ee5ab5a7/README.md#L28-L38",
+      "https://github.com/Monesgoda/AgntX-Hunter/blob/78ff100dc9ac41eb9eb030f207efd2a0ee5ab5a7/LICENSE",
+      "https://github.com/Monesgoda/AgntX-Hunter/commit/78ff100dc9ac41eb9eb030f207efd2a0ee5ab5a7",
+      "https://github.com/Monesgoda/AgntX-Hunter/blob/78ff100dc9ac41eb9eb030f207efd2a0ee5ab5a7/RELEASE.json#L1-L8",
+      "https://github.com/Monesgoda/AgntX-Hunter/blob/78ff100dc9ac41eb9eb030f207efd2a0ee5ab5a7/README_PUBLIC_RELEASE.md#L1-L7",
+      "https://github.com/Monesgoda/AgntX-Hunter/blob/78ff100dc9ac41eb9eb030f207efd2a0ee5ab5a7/THIRD_PARTY_NOTICE.md#L1-L14"
+    ],
+    "lineage": "Built on the OpenCode V2 CLI according to upstream; no repository fork claimed.",
+    "global_novelty_claimed": false,
+    "baseline_entry": false,
+    "tool_id": "monesgoda--agntx-hunter",
+    "reviewed_at_utc": "2026-12-10T23:39:09.701297+00:00",
+    "release_review": {
+      "default_branch": "main",
+      "default_branch_commit": {
+        "sha": "78ff100dc9ac41eb9eb030f207efd2a0ee5ab5a7",
+        "committer_date_utc": "2026-11-30T03:51:41Z",
+        "url": "https://github.com/Monesgoda/AgntX-Hunter/commit/78ff100dc9ac41eb9eb030f207efd2a0ee5ab5a7"
+      },
+      "latest_prerelease": null,
+      "collection_url": "https://api.github.com/repos/Monesgoda/AgntX-Hunter/releases"
+    },
+    "source_review": {
+      "documentation": {
+        "language": "en",
+        "url": "https://github.com/Monesgoda/AgntX-Hunter/blob/78ff100dc9ac41eb9eb030f207efd2a0ee5ab5a7/README.md#L28-L38",
+        "git_blob_sha1": "4ae82001da66bd40e4a85cc0f9d8362e1d4d1b14"
+      },
+      "license": {
+        "github_spdx": "MIT",
+        "root_text": "MIT",
+        "source_url": "https://github.com/Monesgoda/AgntX-Hunter/blob/78ff100dc9ac41eb9eb030f207efd2a0ee5ab5a7/LICENSE",
+        "git_blob_sha1": "2a5138668086baad1d62386424c95db1de259e53",
+        "qualification": "The repository uses root MIT text. Its third-party notice leaves separate rights in imported reference materials unresolved."
+      }
+    }
+  },
+  {
+    "name": "Elenxa",
+    "aliases": [],
+    "category": "AI security assessment tooling",
+    "what_it_does_reported": "ARTEX-derived agent assessment platform with maintainer-described deployment and browser hardening.",
+    "capability_validation": "Verified public source identity and observed publication metadata. Capability statements reflect upstream documentation.",
+    "ai_feature_assessment": "Maintainer documentation reviewed. Runtime capability is unmeasured.",
+    "official_repository": "https://github.com/Aporixa/elenxa",
+    "repository_full_name": "Aporixa/elenxa",
+    "upstream_identity_qualification": "GitHub ownership and commit-pinned documentation checked.",
+    "pinned_revision": "5c77a72b20a465199b2318ab68660d84623a968d",
+    "primary_language": "Go",
+    "documentation_language": "en",
+    "last_activity_utc": "2026-11-29T18:55:07Z",
+    "last_activity_meaning": "Committer timestamp of observed default-branch HEAD. Documentation pin can differ.",
+    "repository_last_push_utc": "2026-11-29T18:55:07.000Z",
+    "repository_created_at_utc": "2026-11-18T16:09:41.000Z",
+    "license": "AGPL-3.0",
+    "license_qualification": "Pinned provenance identifies separately licensed vendored Norma and upstream MIT UI template components.",
+    "license_source_url": "https://github.com/Aporixa/elenxa/blob/5c77a72b20a465199b2318ab68660d84623a968d/LICENSE",
+    "latest_release": null,
+    "lifecycle_stage": "Source repository",
+    "lifecycle_basis": "GitHub release and tag collections were empty.",
+    "resources": [
+      {
+        "kind": "repository",
+        "url": "https://github.com/Aporixa/elenxa"
+      },
+      {
+        "kind": "pinned documentation",
+        "url": "https://github.com/Aporixa/elenxa/blob/5c77a72b20a465199b2318ab68660d84623a968d/README.md#L3-L24"
+      },
+      {
+        "kind": "license",
+        "url": "https://github.com/Aporixa/elenxa/blob/5c77a72b20a465199b2318ab68660d84623a968d/LICENSE"
+      },
+      {
+        "kind": "observed default head",
+        "url": "https://github.com/Aporixa/elenxa/commit/5c77a72b20a465199b2318ab68660d84623a968d"
+      },
+      {
+        "kind": "upstream_provenance",
+        "url": "https://github.com/Aporixa/elenxa/blob/5c77a72b20a465199b2318ab68660d84623a968d/PROVENANCE.md#L1-L28"
+      }
+    ],
+    "observed_abuse": "not_established_in_reviewed_public_sources",
+    "observed_abuse_basis": "No candidate-specific first-party incident or telemetry evidence identified in the reviewed public sources.",
+    "observed_abuse_primary_sources": [],
+    "ioc_status": "Tool registry context",
+    "new_network_iocs": 0,
+    "sources": [
+      "https://github.com/Aporixa/elenxa",
+      "https://github.com/Aporixa/elenxa/blob/5c77a72b20a465199b2318ab68660d84623a968d/README.md#L3-L24",
+      "https://github.com/Aporixa/elenxa/blob/5c77a72b20a465199b2318ab68660d84623a968d/LICENSE",
+      "https://github.com/Aporixa/elenxa/commit/5c77a72b20a465199b2318ab68660d84623a968d",
+      "https://github.com/Aporixa/elenxa/blob/5c77a72b20a465199b2318ab68660d84623a968d/PROVENANCE.md#L1-L28"
+    ],
+    "lineage": "Maintainer provenance identifies the ARTEX v0.3.15 source commit e6ec56999175509551a1e43a3ee3b053d0941bd9 imported from RuoJi6/ARTEX-fork-backup. GitHub fork=false reflects snapshot import. No independent tree reconstruction was performed.",
+    "global_novelty_claimed": false,
+    "baseline_entry": false,
+    "tool_id": "aporixa--elenxa",
+    "reviewed_at_utc": "2026-12-10T23:39:09.701297+00:00",
+    "release_review": {
+      "default_branch": "main",
+      "default_branch_commit": {
+        "sha": "5c77a72b20a465199b2318ab68660d84623a968d",
+        "committer_date_utc": "2026-11-29T18:55:07Z",
+        "url": "https://github.com/Aporixa/elenxa/commit/5c77a72b20a465199b2318ab68660d84623a968d"
+      },
+      "latest_prerelease": null,
+      "collection_url": "https://api.github.com/repos/Aporixa/elenxa/releases"
+    },
+    "source_review": {
+      "documentation": {
+        "language": "en",
+        "url": "https://github.com/Aporixa/elenxa/blob/5c77a72b20a465199b2318ab68660d84623a968d/README.md#L3-L24",
+        "git_blob_sha1": "e1c9f817f8bc7dbb17cced239aee7b66e10c3971"
+      },
+      "license": {
+        "github_spdx": "AGPL-3.0",
+        "root_text": "AGPL-3.0",
+        "source_url": "https://github.com/Aporixa/elenxa/blob/5c77a72b20a465199b2318ab68660d84623a968d/LICENSE",
+        "git_blob_sha1": "be3f7b28e564e7dd05eaf59d64adba1a4065ac0e",
+        "qualification": "Pinned provenance identifies separately licensed vendored Norma and upstream MIT UI template components."
+      }
+    }
+  },
+  {
+    "name": "Kestrel Agent",
+    "aliases": [],
+    "category": "AI security assessment tooling",
+    "what_it_does_reported": "Terminal-first agent marketed for security assessment, security research and systems work.",
+    "capability_validation": "Verified public source identity and observed publication metadata. Capability statements reflect upstream documentation.",
+    "ai_feature_assessment": "Maintainer documentation reviewed. Runtime capability is unmeasured.",
+    "official_repository": "https://github.com/sepiol026-wq/Kestrel",
+    "repository_full_name": "sepiol026-wq/Kestrel",
+    "upstream_identity_qualification": "GitHub ownership and commit-pinned documentation checked.",
+    "pinned_revision": "846710bc11a3c3e05d646dd1a485295369cd1ca7",
+    "primary_language": "Python",
+    "documentation_language": "en",
+    "last_activity_utc": "2026-11-22T23:00:37Z",
+    "last_activity_meaning": "Committer timestamp of observed default-branch HEAD. Documentation pin can differ.",
+    "repository_last_push_utc": "2026-11-29T19:23:16.000Z",
+    "repository_created_at_utc": "2026-11-22T15:31:04.000Z",
+    "license": "AGPL-3.0",
+    "license_qualification": "GitHub and root text identify AGPL v3. The package manifest spells AGPL-3.0-or-later. The maintainer notice preserves MIT permissions for upstream components.",
+    "license_source_url": "https://github.com/sepiol026-wq/Kestrel/blob/846710bc11a3c3e05d646dd1a485295369cd1ca7/LICENSE",
+    "latest_release": null,
+    "lifecycle_stage": "Source repository",
+    "lifecycle_basis": "GitHub release and tag collections were empty. Version 0.20.0 is present in the pinned source package manifest.",
+    "resources": [
+      {
+        "kind": "repository",
+        "url": "https://github.com/sepiol026-wq/Kestrel"
+      },
+      {
+        "kind": "pinned documentation",
+        "url": "https://github.com/sepiol026-wq/Kestrel/blob/846710bc11a3c3e05d646dd1a485295369cd1ca7/README.md#L14-L28"
+      },
+      {
+        "kind": "license",
+        "url": "https://github.com/sepiol026-wq/Kestrel/blob/846710bc11a3c3e05d646dd1a485295369cd1ca7/LICENSE"
+      },
+      {
+        "kind": "observed default head",
+        "url": "https://github.com/sepiol026-wq/Kestrel/commit/846710bc11a3c3e05d646dd1a485295369cd1ca7"
+      },
+      {
+        "kind": "upstream_notice",
+        "url": "https://github.com/sepiol026-wq/Kestrel/blob/846710bc11a3c3e05d646dd1a485295369cd1ca7/NOTICE#L6-L28"
+      },
+      {
+        "kind": "source_package_manifest",
+        "url": "https://github.com/sepiol026-wq/Kestrel/blob/846710bc11a3c3e05d646dd1a485295369cd1ca7/pyproject.toml#L5-L17"
+      }
+    ],
+    "observed_abuse": "not_established_in_reviewed_public_sources",
+    "observed_abuse_basis": "No candidate-specific first-party incident or telemetry evidence identified in the reviewed public sources.",
+    "observed_abuse_primary_sources": [],
+    "ioc_status": "Tool registry context",
+    "new_network_iocs": 0,
+    "sources": [
+      "https://github.com/sepiol026-wq/Kestrel",
+      "https://github.com/sepiol026-wq/Kestrel/blob/846710bc11a3c3e05d646dd1a485295369cd1ca7/README.md#L14-L28",
+      "https://github.com/sepiol026-wq/Kestrel/blob/846710bc11a3c3e05d646dd1a485295369cd1ca7/LICENSE",
+      "https://github.com/sepiol026-wq/Kestrel/commit/846710bc11a3c3e05d646dd1a485295369cd1ca7",
+      "https://github.com/sepiol026-wq/Kestrel/blob/846710bc11a3c3e05d646dd1a485295369cd1ca7/NOTICE#L6-L28",
+      "https://github.com/sepiol026-wq/Kestrel/blob/846710bc11a3c3e05d646dd1a485295369cd1ca7/pyproject.toml#L5-L17"
+    ],
+    "lineage": "Maintainer NOTICE identifies a derivative of Hermes Agent and Qwerty. Source-level lineage gives no basis for inheriting any incident attribution to those projects.",
+    "global_novelty_claimed": false,
+    "baseline_entry": false,
+    "tool_id": "sepiol026-wq--kestrel",
+    "reviewed_at_utc": "2026-12-10T23:39:09.701297+00:00",
+    "release_review": {
+      "default_branch": "main",
+      "default_branch_commit": {
+        "sha": "846710bc11a3c3e05d646dd1a485295369cd1ca7",
+        "committer_date_utc": "2026-11-22T23:00:37Z",
+        "url": "https://github.com/sepiol026-wq/Kestrel/commit/846710bc11a3c3e05d646dd1a485295369cd1ca7"
+      },
+      "latest_prerelease": null,
+      "collection_url": "https://api.github.com/repos/sepiol026-wq/Kestrel/releases"
+    },
+    "source_review": {
+      "documentation": {
+        "language": "en",
+        "url": "https://github.com/sepiol026-wq/Kestrel/blob/846710bc11a3c3e05d646dd1a485295369cd1ca7/README.md#L14-L28",
+        "git_blob_sha1": "248c45b942eeb93817a6148e951cf15db6b9c00d"
+      },
+      "license": {
+        "github_spdx": "AGPL-3.0",
+        "root_text": "AGPL-3.0",
+        "source_url": "https://github.com/sepiol026-wq/Kestrel/blob/846710bc11a3c3e05d646dd1a485295369cd1ca7/LICENSE",
+        "git_blob_sha1": "0ad25db4bd1d86c452db3f9602ccdbe172438f52",
+        "qualification": "GitHub and root text identify AGPL v3. The package manifest spells AGPL-3.0-or-later. The maintainer notice preserves MIT permissions for upstream components."
+      }
+    }
+  },
+  {
+    "name": "clpzcode",
+    "aliases": [
+      "CLPZ"
+    ],
+    "category": "Assessment-focused coding-agent derivative",
+    "what_it_does_reported": "The maintainer describes a terminal assessment agent derived from Claude Code with support for multiple model providers.",
+    "capability_validation": "Pinned maintainer documentation and one conditional User-Agent construction reviewed statically.",
+    "ai_feature_assessment": "Maintainer-described AI assessment agent. Runtime capability is unmeasured.",
+    "official_repository": "https://github.com/clpzbug/clpzcode",
+    "repository_full_name": "clpzbug/clpzcode",
+    "upstream_identity_qualification": "Observed main HEAD and pinned documentation belong to clpzbug. The maintainer identifies independent Claude Code lineage.",
+    "pinned_revision": "5721e23570758764f1ccb87dccf91a372bb39408",
+    "primary_language": "TypeScript",
+    "documentation_language": "en",
+    "last_activity_utc": "2026-06-05T04:59:54Z",
+    "last_activity_meaning": "Default-branch HEAD committer timestamp converted from the offset in GitHub's commit metadata.",
+    "license": "MIT for fork-original contributions",
+    "license_qualification": "Pinned license says Claude Code-derived portions remain subject to Anthropic’s terms. The scope of each underlying component requires its own review.",
+    "license_source_url": "https://github.com/clpzbug/clpzcode/blob/5721e23570758764f1ccb87dccf91a372bb39408/LICENSE",
+    "latest_release": null,
+    "lifecycle_stage": "Public repository",
+    "lifecycle_basis": "GitHub Releases showed the empty release page and no Git tags were advertised. 0.14.0 appears in the pinned package manifest.",
+    "resources": [
+      {
+        "kind": "pinned documentation",
+        "url": "https://github.com/clpzbug/clpzcode/blob/5721e23570758764f1ccb87dccf91a372bb39408/README.md"
+      },
+      {
+        "kind": "pinned license",
+        "url": "https://github.com/clpzbug/clpzcode/blob/5721e23570758764f1ccb87dccf91a372bb39408/LICENSE"
+      },
+      {
+        "kind": "release status",
+        "url": "https://github.com/clpzbug/clpzcode/releases"
+      },
+      {
+        "kind": "sanitized public incident reporting",
+        "url": "https://github.com/ThreatDefence/agentic-attack-detections/blob/13dfbbe79d23c7532a2faa6e3760b784d8d2b201/frameworks/clpz/README.md"
+      }
+    ],
+    "observed_abuse": "name_level_context_only",
+    "observed_abuse_basis": "ThreatDefence published markers attributed to a CLPZ-labelled kit in a Brazilian government intrusion. The publisher separates operator identifiers from public source markers. The generating revision or exact source tree is unestablished.",
+    "observed_abuse_primary_sources": [
+      "https://github.com/ThreatDefence/agentic-attack-detections/blob/13dfbbe79d23c7532a2faa6e3760b784d8d2b201/frameworks/clpz/README.md"
+    ],
+    "ioc_status": "Conditional source fingerprint, with separately scoped operator markers.",
+    "exact_incident_repository_link_verified": false,
+    "reviewed_at_utc": "2026-12-10T23:39:09.701297+00:00",
+    "sources": [
+      "https://github.com/clpzbug/clpzcode/blob/5721e23570758764f1ccb87dccf91a372bb39408/README.md",
+      "https://github.com/clpzbug/clpzcode/blob/5721e23570758764f1ccb87dccf91a372bb39408/LICENSE",
+      "https://github.com/clpzbug/clpzcode/releases",
+      "https://github.com/ThreatDefence/agentic-attack-detections/blob/13dfbbe79d23c7532a2faa6e3760b784d8d2b201/frameworks/clpz/README.md"
+    ],
+    "baseline_entry": false,
+    "global_novelty_claimed": false,
+    "new_network_iocs": 0,
+    "tool_id": "clpzbug--clpzcode"
+  },
+  {
+    "name": "Oktos (XRED.TEAM)",
+    "aliases": [
+      "Oktos",
+      "OKTOS"
+    ],
+    "category": "AI-assisted red-team platform, public documentation",
+    "what_it_does_reported": "The Chinese-language maintainer documentation describes a post-exploitation assessment platform with an integrated AI assistant.",
+    "capability_validation": "Pinned upstream documentation, tag and GitHub Release metadata reviewed. Runtime capability is unmeasured.",
+    "ai_feature_assessment": "AI assistant is described in the maintainer documentation.",
+    "official_repository": "https://github.com/1y0n/oktos",
+    "repository_full_name": "1y0n/oktos",
+    "upstream_identity_qualification": "The pinned README explicitly names Oktos and XRED.TEAM. The similarly named oktos.ai project has a different purpose and owner.",
+    "pinned_revision": "0782b327eb2d81110ec09baf10275696d5d0351c",
+    "primary_language": "Unestablished for implementation",
+    "documentation_language": "zh",
+    "last_activity_utc": "2026-10-17T14:44:57Z",
+    "last_activity_meaning": "Default-branch HEAD committer timestamp converted from the offset in GitHub's commit metadata.",
+    "license": "Unestablished",
+    "license_qualification": "The inspected tree exposes documentation and media. An implementation license was not found in that tree.",
+    "license_source_url": "",
+    "latest_release": {
+      "name": "0.3.0",
+      "tag_name": "0.3.0",
+      "published_at": "2026-10-17T14:43:37Z",
+      "prerelease": false,
+      "draft": false,
+      "html_url": "https://github.com/1y0n/oktos/releases/tag/0.3.0",
+      "tag_commit": "1273aa1773c29a617dfe3a5a0bc57dec84220970"
+    },
+    "lifecycle_stage": "Public documentation and release metadata",
+    "lifecycle_basis": "Main documentation and the 0.3.0 Git tag resolve to distinct revisions.",
+    "resources": [
+      {
+        "kind": "pinned maintainer documentation",
+        "url": "https://github.com/1y0n/oktos/blob/0782b327eb2d81110ec09baf10275696d5d0351c/README.md"
+      },
+      {
+        "kind": "release metadata",
+        "url": "https://github.com/1y0n/oktos/releases/tag/0.3.0"
+      },
+      {
+        "kind": "publisher aggregate context",
+        "url": "https://www.group-ib.com/media-center/press-releases/ai-agent-financial-data-breach/"
+      }
+    ],
+    "observed_abuse": "unestablished",
+    "observed_abuse_basis": "Group-IB includes the Oktos name in a nine-tool aggregate inventory. The aggregate does not establish per-tool malicious use or connect any observed instance to a particular revision.",
+    "observed_abuse_primary_sources": [],
+    "ioc_status": "Tool identity and aggregate deployment context.",
+    "exact_incident_repository_link_verified": false,
+    "reviewed_at_utc": "2026-12-10T23:39:09.701297+00:00",
+    "sources": [
+      "https://github.com/1y0n/oktos/blob/0782b327eb2d81110ec09baf10275696d5d0351c/README.md",
+      "https://github.com/1y0n/oktos/releases/tag/0.3.0",
+      "https://www.group-ib.com/media-center/press-releases/ai-agent-financial-data-breach/"
+    ],
+    "baseline_entry": false,
+    "global_novelty_claimed": false,
+    "new_network_iocs": 0,
+    "tool_id": "1y0n--oktos"
   }
 ]
