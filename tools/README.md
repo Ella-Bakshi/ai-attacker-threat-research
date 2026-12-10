@@ -1,6 +1,6 @@
 # AI security tooling index
 
-Updated **11 December 2026**. This registry covers **68 project identities**, including fourteen added on 21 November, one on 16 November, nine on 15 November and ten on 13 November. Earlier pinned source revisions remain historical inspected references. It includes dedicated security agents, AI-assisted auditing, conventional reconnaissance and adjacent general agents. A project's presence here does not establish maliciousness or a hostile deployment. Capabilities are upstream descriptions, not executed or independently benchmarked results.
+Updated **11 December 2026**. This registry covers **70 project identities**, including fourteen added on 21 November, one on 16 November, nine on 15 November and ten on 13 November. Earlier pinned source revisions remain historical inspected references. It includes dedicated security agents, AI-assisted auditing, conventional reconnaissance and adjacent general agents. A project's presence here does not establish maliciousness or a hostile deployment. Capabilities are upstream descriptions, not executed or independently benchmarked results.
 
 [Full JSON](tool-registry.json) · [Importable CSV](tool-registry.csv) · [Our source identification hypotheses](source-identification-hypotheses.json)
 
@@ -9,6 +9,8 @@ Each entry records its owner, aliases, pinned revision, documentation/resources,
 ## Indexed on 11 December 2026
 
 [Framework horizon review](2026-12-11-framework-horizon.md) adds ten project identities and documents release, licensing, lineage and incident evidence.
+
+[RedAmon and adjacent tools follow-up](2026-12-11-redamon-and-release-followup.md) adds Viper and VulnClaw and updates recent source-tag and release evidence.
 
 ## Indexed on 26 November 2026
 
@@ -53,11 +55,11 @@ Each entry records its owner, aliases, pinned revision, documentation/resources,
 
 | Project and source | Maintainer-described purpose | Latest visible release |
 |---|---|---|
-| [RedAmon](https://github.com/samugit83/redamon) | Self-hosted assessment agents organize findings in a graph and propose remediations, with documented approval gates. | [v8.0.0](https://github.com/samugit83/redamon/releases/tag/v8.0.0) (2026-11-28) |
+| [RedAmon](https://github.com/samugit83/redamon) | Self-hosted assessment agents organize findings in a graph and propose remediations, with documented approval gates. | [v8.0.0 release](https://github.com/samugit83/redamon/releases/tag/v8.0.0) (2026-11-28), [v8.0.4 source tag](https://github.com/samugit83/redamon/releases/tag/v8.0.4) (2026-12-09) |
 | [Decepticon](https://github.com/BitterSecurity/Decepticon) | Agent framework for orchestrating red-team assessment workflows and security-tool interactions. | v2.2.2 (2026-10-28) |
 | [PentestAgent](https://github.com/GH05TCREW/pentestagent) | Agent-based black-box security testing with workflows for authorized assessments and bug-bounty research. | No GitHub release found |
 | [Cybermes](https://github.com/Zyrexnn/Cybermes) | Security-focused harness combining a Hermes engine, specialized skills and model/tool orchestration. | v3.5.1 (2026-11-13) |
-| [Xalgorix](https://github.com/xalgorix/xalgorix) | Agent-driven assessment orchestration with reconnaissance, finding review and a web interface. | [v4.6.200](https://github.com/xalgorix/xalgorix/releases/tag/v4.6.200) (2026-11-21) |
+| [Xalgorix](https://github.com/xalgorix/xalgorix) | Agent-driven assessment orchestration with reconnaissance, finding review and a web interface. | [v4.6.228](https://github.com/xalgorix/xalgorix/releases/tag/v4.6.228) (2026-12-10) |
 | [AIRecon](https://github.com/pikpikcu/airecon) | Local-model reconnaissance/assessment assistant paired with a Kali-based container environment and terminal interface. | 0.1.7-beta (2026-04-03) |
 | [RAPTOR](https://github.com/gadievron/raptor) | Claude Code configuration and security workflows for analysis, research and assessment of authorized artifacts. | v3.1.0 (2026-09-07) |
 | [CyberStrike](https://github.com/CyberStrikeus/CyberStrike) | Agent-oriented security-testing harness with specialized workflows and integrations. | v2.0.1-beta.3 (2026-11-10) |
@@ -111,7 +113,7 @@ These entries verify software identity. Reported abuse, where available, has its
 | [sapper-v2](https://github.com/N1nEmAn/sapper-v2) | Competition-oriented multi-agent assessment orchestrator; benchmark/championship claims remain maintainer assertions. | v18-champion (2026-11-01) |
 | [HalberdStrike](https://github.com/kuaiyelink/HalberdStrike) | LLM assessment harness; PenTestGPT-inspired design is a maintainer claim, not independently verified code lineage. | No GitHub release found |
 | [Bulwark](https://github.com/bulwark-sec/bulwark) | Pinned LICENSE/top badges say AGPL-3.0; README footer claims Apache-2.0. Conflict unresolved. | v5.26.0 (2026-06-10) |
-| [0security](https://github.com/0sec-labs/0security) | Canonical repository now `0sec-labs/0security`; the old `0` alias verified. Both license files checked; disclosure totals unverified. | [v0.41.0](https://github.com/0sec-labs/0security/releases/tag/v0.41.0) (2026-11-20) |
+| [0security](https://github.com/0sec-labs/0security) | Canonical repository now `0sec-labs/0security`; the old `0` alias verified. Both license files checked; disclosure totals unverified. | [v0.49.0](https://github.com/0sec-labs/0security/releases/tag/v0.49.0) (2026-12-09) |
 | [DarkMoon](https://github.com/ASCIT31/Dark-Moon) | Upstream-described autonomous local-LLM assessment framework and privacy gateway; source/runtime/benchmark claims remain distinct. No malicious use established. | [v1.7.0](https://github.com/ASCIT31/Dark-Moon/releases/tag/v1.7.0) (2026-11-20) |
 
 Acronis [reports HalberdStrike use in BOSSAI operations](https://www.acronis.com/en/tru/posts/bossai-inside-the-ai-attack-mesh-that-targeted-taiwans-emergency-services/). The reported owner/name match the indexed upstream; the exact deployed revision, modifications and bytes remain unknown. The report describes operator-mediated transfers of reconnaissance reports, not direct autonomous communication between those agents.

@@ -2546,7 +2546,26 @@
           "maintainer_reported_changes": "Maintainer reports multi-user identity/access management and scoped project sharing.",
           "retrieved_at_utc": "2026-11-15T09:35:27.491Z"
         }
-      }
+      },
+      "tag_checked_at_utc": "2026-12-10T23:53:35.612853+00:00",
+      "latest_release_route": "https://github.com/samugit83/redamon/releases/latest",
+      "newer_source_tags": [
+        {
+          "tag_name": "v8.0.4",
+          "tagged_at": "2026-12-09T18:20:29Z",
+          "tag_commit": "8960f819cdeb81c8b76ca6030e22f4520ccec5db",
+          "tag_url": "https://github.com/samugit83/redamon/releases/tag/v8.0.4",
+          "kind": "source_tag"
+        },
+        {
+          "tag_name": "v8.0.3",
+          "tagged_at": "2026-12-02T15:37:18Z",
+          "tag_commit": "03c570a3907f4dae37e2e679bdd3c6504da4c1e9",
+          "tag_url": "https://github.com/samugit83/redamon/releases/tag/v8.0.3",
+          "kind": "source_tag"
+        }
+      ],
+      "source_tag_scope": "GitHub marks v8.0.0 Latest. The newer pages label these as tags, with tag times and peeled commits."
     },
     "observed_abuse_reviewed_at_utc": "2026-12-03T13:32:19.783473+00:00",
     "observed_abuse_identity_scope": "framework-level historical observation"
@@ -2814,12 +2833,13 @@
     "license_qualification": "GitHub license metadata and upstream README; no legal interpretation or third-party-component coverage implied.",
     "license_source_url": "https://github.com/xalgorix/xalgorix/blob/d65abaa50a1668344d0c148a5af0417c986ee768/LICENSE",
     "latest_release": {
-      "name": "v4.6.200",
-      "tag_name": "v4.6.200",
-      "published_at": "2026-11-21T05:33:13Z",
+      "name": "v4.6.228",
+      "tag_name": "v4.6.228",
+      "published_at": "2026-12-10T05:40:01Z",
+      "html_url": "https://github.com/xalgorix/xalgorix/releases/tag/v4.6.228",
+      "tag_commit": "b6ac72baa39eb6d36ed0a3d614562272560c73d1",
       "prerelease": false,
-      "draft": false,
-      "html_url": "https://github.com/xalgorix/xalgorix/releases/tag/v4.6.200"
+      "draft": false
     },
     "lifecycle_stage": "released; not executed or benchmarked",
     "lifecycle_basis": "Latest visible GitHub release is separate from source commit and any README version label.",
@@ -2871,26 +2891,18 @@
     "tool_id": "xalgorix--xalgorix",
     "source_identification_hypotheses": [],
     "release_review": {
-      "reviewed_at_utc": "2026-11-21T17:09:11.439785+00:00",
-      "source_url": "https://github.com/xalgorix/xalgorix/releases/tag/v4.6.200",
-      "scope": "GitHub latest stable release metadata. The inspected source revisions are historical references. Campaign version and deployment claims require separate evidence.",
-      "retrieved_at_utc": "",
-      "retrieval_time_scope": "Release and latest metadata retrieved through the GitHub connector during this review. The connector supplies no transport timestamp.",
+      "reviewed_at_utc": "2026-12-10T23:53:35.612853+00:00",
+      "source_url": "https://github.com/xalgorix/xalgorix/releases/tag/v4.6.228",
+      "tag_commit": "b6ac72baa39eb6d36ed0a3d614562272560c73d1",
       "previous_latest_release": {
-        "name": "v4.6.193",
-        "tag_name": "v4.6.193",
-        "published_at": "2026-11-15T00:26:03Z",
-        "html_url": "https://github.com/xalgorix/xalgorix/releases/tag/v4.6.193",
+        "name": "v4.6.200",
+        "tag_name": "v4.6.200",
+        "published_at": "2026-11-21T05:33:13Z",
         "prerelease": false,
-        "draft": false
+        "draft": false,
+        "html_url": "https://github.com/xalgorix/xalgorix/releases/tag/v4.6.200"
       },
-      "previous_release_review": {
-        "reviewed_at_utc": "2026-11-15T09:37:30.945347+00:00",
-        "source_url": "https://github.com/xalgorix/xalgorix/releases/tag/v4.6.193",
-        "scope": "Latest public stable-release metadata. Historical pinned README/source fingerprint retained; no campaign/deployed version inference.",
-        "maintainer_reported_changes": "Maintainer reports scope-guard refinements and safeguards for scan-output directories.",
-        "retrieved_at_utc": "2026-11-15T09:35:27.509Z"
-      }
+      "scope": "Official GitHub release metadata and tag commit. Previously inspected revisions retain their scope."
     }
   },
   {
@@ -4174,12 +4186,13 @@
     "license_qualification": "Canonical repository now0sec-labs/0security; old0 alias verified. Both license files checked; disclosure totals unverified.",
     "license_source_url": "https://github.com/0sec-labs/0security/blob/4688f26c19e5d3e927e336b588dd66510133ed82/LICENSE-APACHE",
     "latest_release": {
-      "name": "v0.41.0",
-      "tag_name": "v0.41.0",
-      "published_at": "2026-11-20T02:46:52Z",
+      "name": "v0.49.0",
+      "tag_name": "v0.49.0",
+      "published_at": "2026-12-09T01:38:51Z",
+      "html_url": "https://github.com/0sec-labs/0security/releases/tag/v0.49.0",
+      "tag_commit": "65d2b43abe91e3864f73e75d0bf384ad70241bb1",
       "prerelease": false,
-      "draft": false,
-      "html_url": "https://github.com/0sec-labs/0security/releases/tag/v0.41.0"
+      "draft": false
     },
     "reviewed_at_utc": "2026-11-15T16:54:32.404901+00:00",
     "tool_id": "0sec-labs--0security",
@@ -4274,19 +4287,18 @@
       "scope": "GitHub API canonical full_name/redirect plus pinned README links."
     },
     "release_review": {
-      "reviewed_at_utc": "2026-11-21T17:09:11.439785+00:00",
-      "source_url": "https://github.com/0sec-labs/0security/releases/tag/v0.41.0",
-      "scope": "GitHub latest stable release metadata. The inspected source revisions are historical references. Campaign version and deployment claims require separate evidence.",
-      "retrieved_at_utc": "",
-      "retrieval_time_scope": "Release and latest metadata retrieved through the GitHub connector during this review. The connector supplies no transport timestamp.",
+      "reviewed_at_utc": "2026-12-10T23:53:35.612853+00:00",
+      "source_url": "https://github.com/0sec-labs/0security/releases/tag/v0.49.0",
+      "tag_commit": "65d2b43abe91e3864f73e75d0bf384ad70241bb1",
       "previous_latest_release": {
-        "name": "v0.32.0",
-        "tag_name": "v0.32.0",
-        "published_at": "2026-11-15T08:44:14Z",
+        "name": "v0.41.0",
+        "tag_name": "v0.41.0",
+        "published_at": "2026-11-20T02:46:52Z",
         "prerelease": false,
         "draft": false,
-        "html_url": "https://github.com/0sec-labs/0security/releases/tag/v0.32.0"
-      }
+        "html_url": "https://github.com/0sec-labs/0security/releases/tag/v0.41.0"
+      },
+      "scope": "Official GitHub release metadata and tag commit. Previously inspected revisions retain their scope."
     }
   },
   {
@@ -7090,5 +7102,130 @@
     "global_novelty_claimed": false,
     "new_network_iocs": 0,
     "tool_id": "1y0n--oktos"
+  },
+  {
+    "name": "Viper (FunnyWolf)",
+    "aliases": [],
+    "category": "Commercial AI-assisted red-team platform",
+    "what_it_does_reported": "Vendor describes an AI-assisted red-team platform with a centralized console.",
+    "capability_validation": "Official documentation and passive publisher scope reviewed.",
+    "ai_feature_assessment": "Vendor describes an AI-assisted red-team platform with a centralized console.",
+    "official_repository": "https://github.com/FunnyWolf/Viper",
+    "repository_full_name": "FunnyWolf/Viper",
+    "upstream_identity_qualification": "Public documentation and release repository for a separately licensed product. Distinct from the Viper binary-analysis framework.",
+    "pinned_revision": "78ffab8729aeb227ab7056ad06140c070ebe2e79",
+    "documentation_language": "zh; en vendor documentation",
+    "license": "Vendor Community and Professional terms",
+    "license_qualification": "Public documentation and release repository for a separately licensed product. Distinct from the Viper binary-analysis framework.",
+    "license_source_url": "https://www.viperrtp.com/guide/license",
+    "latest_release": {
+      "name": "v3.1.11",
+      "tag_name": "v3.1.11",
+      "published_at": "2026-03-31T10:09:38Z",
+      "html_url": "https://github.com/FunnyWolf/Viper/releases/tag/v3.1.11",
+      "tag_commit": "b707b0bade2cc711148725ca14b5b6acffc73f30",
+      "prerelease": false,
+      "draft": false
+    },
+    "lifecycle_stage": "Public GitHub Release metadata",
+    "lifecycle_basis": "Public documentation and release repository for a separately licensed product. Distinct from the Viper binary-analysis framework.",
+    "resources": [
+      {
+        "kind": "upstream",
+        "url": "https://github.com/FunnyWolf/Viper"
+      },
+      {
+        "kind": "vendor terms",
+        "url": "https://www.viperrtp.com/guide/license"
+      },
+      {
+        "kind": "pinned documentation revision",
+        "url": "https://github.com/FunnyWolf/Viper/commit/78ffab8729aeb227ab7056ad06140c070ebe2e79"
+      },
+      {
+        "kind": "release",
+        "url": "https://github.com/FunnyWolf/Viper/releases/tag/v3.1.11"
+      },
+      {
+        "kind": "passive publisher profile",
+        "url": "https://sgitf.org/agents/tools/viper"
+      }
+    ],
+    "observed_abuse": "unestablished",
+    "observed_abuse_basis": "SGITF documents historically fingerprinted consoles. Campaign attribution is unestablished.",
+    "observed_abuse_primary_sources": [],
+    "ioc_status": "Upstream identity and passive deployment context.",
+    "new_network_iocs": 0,
+    "sources": [
+      "https://github.com/FunnyWolf/Viper",
+      "https://www.viperrtp.com/guide/license",
+      "https://github.com/FunnyWolf/Viper/commit/78ffab8729aeb227ab7056ad06140c070ebe2e79",
+      "https://github.com/FunnyWolf/Viper/releases/tag/v3.1.11",
+      "https://sgitf.org/agents/tools/viper"
+    ],
+    "global_novelty_claimed": false,
+    "baseline_entry": false,
+    "tool_id": "funnywolf--viper",
+    "reviewed_at_utc": "2026-12-10T23:53:35.612853+00:00"
+  },
+  {
+    "name": "VulnClaw",
+    "aliases": [],
+    "category": "AI-assisted assessment tooling",
+    "what_it_does_reported": "The maintainer describes an AI-assisted platform for organizing authorized security assessments and reviewing their output.",
+    "capability_validation": "Official documentation and passive publisher scope reviewed.",
+    "ai_feature_assessment": "The maintainer describes an AI-assisted platform for organizing authorized security assessments and reviewing their output.",
+    "official_repository": "https://github.com/Netw0rkNoob/VulnClaw",
+    "repository_full_name": "Netw0rkNoob/VulnClaw",
+    "upstream_identity_qualification": "The canonical public repository is Netw0rkNoob/VulnClaw. The project describes its lifecycle as public alpha.",
+    "pinned_revision": "0b34878f84b089b21fcf85ecd445315f14df0672",
+    "documentation_language": "en; zh",
+    "license": "MIT",
+    "license_qualification": "The canonical public repository is Netw0rkNoob/VulnClaw. The project describes its lifecycle as public alpha.",
+    "license_source_url": "https://github.com/Netw0rkNoob/VulnClaw/blob/0b34878f84b089b21fcf85ecd445315f14df0672/LICENSE",
+    "latest_release": {
+      "name": "v0.4.1",
+      "tag_name": "v0.4.1",
+      "published_at": "2026-10-06T05:26:08Z",
+      "html_url": "https://github.com/Netw0rkNoob/VulnClaw/releases/tag/v0.4.1",
+      "tag_commit": "0b34878f84b089b21fcf85ecd445315f14df0672",
+      "prerelease": false,
+      "draft": false
+    },
+    "lifecycle_stage": "Public GitHub Release metadata",
+    "lifecycle_basis": "The canonical public repository is Netw0rkNoob/VulnClaw. The project describes its lifecycle as public alpha.",
+    "resources": [
+      {
+        "kind": "pinned English documentation",
+        "url": "https://github.com/Netw0rkNoob/VulnClaw/blob/0b34878f84b089b21fcf85ecd445315f14df0672/README_EN.md"
+      },
+      {
+        "kind": "pinned license",
+        "url": "https://github.com/Netw0rkNoob/VulnClaw/blob/0b34878f84b089b21fcf85ecd445315f14df0672/LICENSE"
+      },
+      {
+        "kind": "release",
+        "url": "https://github.com/Netw0rkNoob/VulnClaw/releases/tag/v0.4.1"
+      },
+      {
+        "kind": "passive publisher profile",
+        "url": "https://sgitf.org/agents/tools/vulnclaw"
+      }
+    ],
+    "observed_abuse": "unestablished",
+    "observed_abuse_basis": "The reviewed SGITF probable listings rely on titles. Abuse and matching deployments remain unconfirmed.",
+    "observed_abuse_primary_sources": [],
+    "ioc_status": "Upstream identity and passive deployment context.",
+    "new_network_iocs": 0,
+    "sources": [
+      "https://github.com/Netw0rkNoob/VulnClaw/blob/0b34878f84b089b21fcf85ecd445315f14df0672/README_EN.md",
+      "https://github.com/Netw0rkNoob/VulnClaw/blob/0b34878f84b089b21fcf85ecd445315f14df0672/LICENSE",
+      "https://github.com/Netw0rkNoob/VulnClaw/releases/tag/v0.4.1",
+      "https://sgitf.org/agents/tools/vulnclaw"
+    ],
+    "global_novelty_claimed": false,
+    "baseline_entry": false,
+    "tool_id": "netw0rknoob--vulnclaw",
+    "reviewed_at_utc": "2026-12-10T23:53:35.612853+00:00"
   }
 ]
