@@ -90,7 +90,8 @@
     "reports/2026/2026-12-08-publisher-archive-supplement/records.json",
     "reports/2026/2026-12-08-deep-source-review/records.json",
     "reports/2026/2026-12-11-daily-hunt/records.json",
-    "reports/2026/2026-12-11-redamon-followup/records.json"
+    "reports/2026/2026-12-11-redamon-followup/records.json",
+    "reports/2026/2026-12-11-nemesiis-endpoint-review/records.json"
   ],
   "supplementary_scope": "Separate India AI-campaign, independent public-artifact, and dated global AI-tool/campaign research; evidence classes and attribution remain distinct."
 }

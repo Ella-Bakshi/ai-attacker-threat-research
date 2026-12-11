@@ -1,9 +1,9 @@
 {
   "schema_version": "1.0",
   "renderer": "scripts/render_ip_map.py",
-  "rendered_at_utc": "2026-12-10T23:55:03.235990+00:00",
+  "rendered_at_utc": "2026-12-11T00:25:25.735147+00:00",
   "input": "data/ip-overview.json",
-  "input_sha256": "9b50f43053bcf88808bc7b5bf70926b05f763be2090fed77743ded2062a4f33f",
+  "input_sha256": "7ebf6ff55bb1bb3737abac298093f166eee0ee71f9ba316a9704a984caf2ccb2",
   "geometry_source": "Natural Earth public-domain data via AshKyd/geojson-regions India POV; see maps/assets geometry provenance",
   "geometry_asset": "maps/assets/world-india-view.geojson",
   "geometry_sha256": "f16fb034333f7c07f0821cc63eeb7dd3f0818f656f0ba31ed0adcfae2c6240c8",
@@ -14,8 +14,8 @@
     "displayed_vertices": 51270,
     "simplification_degrees": 0
   },
-  "input_unique_ips": 11839,
-  "mapped_unique_ips": 11839,
+  "input_unique_ips": 11840,
+  "mapped_unique_ips": 11840,
   "unmapped_unique_ips": 0,
   "all_categories_default": true,
   "external_runtime_requests_required": false,
@@ -25,15 +25,15 @@
   "ui_reference": "https://github.com/Ella-Bakshi/cctv-scanner-result/tree/b234b7533d7d10933c43727e4f858500c88d587b",
   "embedded_font_sha256": "3100e775e8616cd2611beecfa23a4263d7037586789b43f035236a2e6fbd4c62",
   "overview": {
-    "evidence_records": 22443,
-    "distinct_master_values": 23768
+    "evidence_records": 22444,
+    "distinct_master_values": 23769
   },
   "latest_changes": {
     "date": "2026-12-11",
-    "report_url": "https://github.com/Ella-Bakshi/ai-attacker-threat-research/blob/main/reports/2026/2026-12-11-redamon-followup/README.md",
-    "new_evidence_records": 8,
-    "new_distinct_values": 8,
-    "new_map_ips": 5,
+    "report_url": "https://github.com/Ella-Bakshi/ai-attacker-threat-research/blob/main/reports/2026/2026-12-11-nemesiis-endpoint-review/README.md",
+    "new_evidence_records": 1,
+    "new_distinct_values": 1,
+    "new_map_ips": 1,
     "dated_ips": 0,
     "observations": []
   }

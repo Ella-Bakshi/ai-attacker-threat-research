@@ -1,0 +1,29 @@
+{
+  "report_date": "2026-12-11",
+  "reviewed_at_utc": "2026-12-11T00:25:04.278022+00:00",
+  "new_canonical_memberships": 1,
+  "new_master_values": 1,
+  "additional_memberships": 0,
+  "classes": {
+    "report-host-network-artifacts": 1
+  },
+  "canonical_records": 22444,
+  "compact_records": 22214,
+  "master_values": 23769,
+  "master_only_values": 3728,
+  "review_states": {
+    "source_supported": 5928,
+    "historical_provider": 15904,
+    "artifact_supported": 577,
+    "unverified": 35
+  },
+  "remaining_unverified": 35,
+  "new_independently_verified_malicious_C2_IPs": 0,
+  "new_primary_source_historical_C2_memberships": 0,
+  "own_memberships": 0,
+  "external_memberships": 1,
+  "unchanged_prior_unverified": 35,
+  "new_tool_identities": 0,
+  "newly_selected_literal_IPs": 1,
+  "scope": "Dated original NemesIIS endpoint evidence with explicit direction and no inferred swarm membership."
+}
