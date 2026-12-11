@@ -12,7 +12,7 @@ The main CSV contains IP, source-observation timestamp, ASN, hosting/network org
 
 **This is a research inventory, not an automatic block list.** Review the [evidence classes and reliability limits](docs/indicator-reliability.md) before enforcement.
 
-The inventory total counts unique IP addresses across evidence classes. It does not count active AI agents, successful attacks or systems targeting a particular country. The current catalog has **22,444 canonical source records**; the master has **23,769 distinct type/value pairs**, including **3,728 master-only historical values**. These counts include hashes, domains, paths, patterns and multiple source memberships for one IP. They differ from the map's selected unique-IP count.
+The inventory total counts unique IP addresses across evidence classes. It does not count active AI agents, successful attacks or systems targeting a particular country. The current catalog has **22,776 canonical source records**; the master has **24,041 distinct type/value pairs**, including **3,728 master-only historical values**. These counts include hashes, domains, paths, patterns and multiple source memberships for one IP. They differ from the map's selected unique-IP count.
 
 ## Tool index
 
@@ -81,7 +81,7 @@ The original main-record cohorts contain **18 ARTEX-associated** and **9 CyberSt
 - [ARTEX incident indicators](frameworks/ARTEX/README.md)
 - [CyberStrikeAI incident indicators](frameworks/CyberStrikeAI/README.md)
 - [Research appendices](research/README.md)
-- [Compact research catalog](data/catalog.csv) and [master union](data/ALL-FOUND-master.csv): 23,769 distinct type/value records across evidence classes, not a count of malicious systems
+- [Compact research catalog](data/catalog.csv) and [master union](data/ALL-FOUND-master.csv): 24,041 distinct type/value records across evidence classes, not a count of malicious systems
 
 ## India-related evidence
 
@@ -110,6 +110,7 @@ The [catalog](data/catalog.csv) links each record to its evidence source. Accoun
 - [Global threat research](reports/2026/2026-12-11-daily-hunt/README.md) adds 258 scoped records and indexes ten more projects.
 - [RedAmon and NemesIIS follow-up](reports/2026/2026-12-11-redamon-followup/README.md) adds 8 records and updates framework and incident context.
 - [NemesIIS endpoint evidence review](reports/2026/2026-12-11-nemesiis-endpoint-review/README.md) adds a dated staging endpoint and documents the limits of public ARTEX attribution.
+- [Public-source corroboration](reports/2026/2026-12-11-public-corroboration/README.md) adds 332 dated deployment and incident-evidence records.
 
 ### 2026-12-08
 

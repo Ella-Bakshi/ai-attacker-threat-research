@@ -1,0 +1,32 @@
+{
+  "report_date": "2026-12-11",
+  "reviewed_at_utc": "2026-12-11T00:41:31.969104+00:00",
+  "new_canonical_memberships": 332,
+  "new_master_values": 272,
+  "additional_memberships": 60,
+  "classes": {
+    "deployment-leads": 314,
+    "report-host-network-artifacts": 4,
+    "sourced-iocs": 10,
+    "campaign-context": 4
+  },
+  "canonical_records": 22776,
+  "compact_records": 22546,
+  "master_values": 24041,
+  "master_only_values": 3728,
+  "review_states": {
+    "source_supported": 5946,
+    "historical_provider": 16218,
+    "artifact_supported": 577,
+    "unverified": 35
+  },
+  "remaining_unverified": 35,
+  "new_independently_verified_malicious_C2_IPs": 0,
+  "new_primary_source_historical_C2_memberships": 2,
+  "own_memberships": 0,
+  "external_memberships": 332,
+  "unchanged_prior_unverified": 35,
+  "new_tool_identities": 0,
+  "newly_selected_literal_IPs": 222,
+  "scope": "Original public dated deployment observations and independent incident source evidence with exact roles."
+}
