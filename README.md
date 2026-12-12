@@ -1,6 +1,6 @@
 # AI Attacker Threat Research
 
-Research into the abuse of AI offensive frameworks and AI-assisted malware development, with sources, dates, scoped confidence and reproducible static evidence. Snapshot: **11 December 2026**.
+Research into the abuse of AI offensive frameworks and AI-assisted malware development, with sources, dates, scoped confidence and reproducible static evidence. Snapshot updated **13 December 2026**.
 
 ## IP overview and map
 
@@ -12,13 +12,15 @@ The main CSV contains IP, source-observation timestamp, ASN, hosting/network org
 
 **This is a research inventory, not an automatic block list.** Review the [evidence classes and reliability limits](docs/indicator-reliability.md) before enforcement.
 
-The inventory total counts unique IP addresses across evidence classes. It does not count active AI agents, successful attacks or systems targeting a particular country. The current catalog has **22,776 canonical source records**; the master has **24,041 distinct type/value pairs**, including **3,728 master-only historical values**. These counts include hashes, domains, paths, patterns and multiple source memberships for one IP. They differ from the map's selected unique-IP count.
+The inventory total counts unique IP addresses across evidence classes. It does not count active AI agents, successful attacks or systems targeting a particular country. The current catalog has **22,784 canonical source records**; the master has **24,047 distinct type/value pairs**, including **3,728 master-only historical values**. These counts include hashes, domains, paths, patterns and multiple source memberships for one IP. They differ from the map's selected unique-IP count.
 
 ## Tool index
 
-[**58 verified project identities and resources**](tools/README.md), including fourteen added on 21 November, with earlier additions retained: capabilities, official sources/fork lineage, releases, license qualifications, AI features and scoped abuse evidence. Early releases and adjacent general agents remain labeled. [Our two source identification hypotheses](tools/source-identification-hypotheses.json) are runtime-untested software research, separate from admitted IOCs.
+[**70 project identities and resources**](tools/README.md) · [13 December framework review](tools/2026-12-13-evidence-review.md). The registry separates release history, observed use and unresolved attribution. [Source identification hypotheses](tools/source-identification-hypotheses.json) remain separate from the incident catalog.
 
 ## Our findings
+
+Our [13 December comparison](reports/2026/2026-12-13-daily-hunt/README.md#what-the-nemesiis-counts-measure) found likely overlap between two accounts of government-sector activity. We kept their counts separate and could not verify the size of the reported ARTEX node population.
 
 On 28 November, we independently verified two new pinned ARTEX and HexStrike AI asset fingerprints. [28 November hunt](reports/2026/2026-11-28-daily-hunt/README.md).
 
@@ -74,6 +76,8 @@ We also performed [two first-party endpoint observations](research/first-party/R
 
 ## Sourced IOCs
 
+The [13 December review](reports/2026/2026-12-13-daily-hunt/README.md) adds four incident indicators and four contextual artifacts. One previously passive address now has victim-side incident evidence. Both reviewed addresses were already on the map.
+
 On 21 November, the follow-up added 17 source records from the AWS Cairn investigation and two Symantec reports. The two AWS addresses have unspecified network roles. [Public-source follow-up](reports/2026/2026-11-21-followup/README.md).
 
 The original main-record cohorts contain **18 ARTEX-associated** and **9 CyberStrikeAI-associated** records. Later case-qualified source additions are retained in the incident exports and dated reports. The CyberStrikeAI export also includes eight externally reported crosshash identities for four known samples. All three formerly algorithm-unverified CyberStrikeAI/script hashes now have explicit publisher digest bridges. The supporting PowerShell script and its crosshashes remain in supporting tools; the [current untyped-hash export](frameworks/CyberStrikeAI/unverified-file-hash-leads.csv) is empty; all nine historical source values remain in the dated source report and canonical catalog. The [15 November review](reports/2026/2026-11-15-peak-review/README.md) preserves the literal values and publisher roles while narrowing these classifications. Every record retains role, source, dates, confidence scope and verification status. Supporting tools, software fingerprints, passive sightings and unresolved claims remain separate.
@@ -81,9 +85,11 @@ The original main-record cohorts contain **18 ARTEX-associated** and **9 CyberSt
 - [ARTEX incident indicators](frameworks/ARTEX/README.md)
 - [CyberStrikeAI incident indicators](frameworks/CyberStrikeAI/README.md)
 - [Research appendices](research/README.md)
-- [Compact research catalog](data/catalog.csv) and [master union](data/ALL-FOUND-master.csv): 24,041 distinct type/value records across evidence classes, not a count of malicious systems
+- [Compact research catalog](data/catalog.csv) and [master union](data/ALL-FOUND-master.csv): 24,047 distinct type/value records across evidence classes, not a count of malicious systems
 
 ## India-related evidence
+
+[CrowdStrike’s 10 December report](https://www.crowdstrike.com/en-us/blog/new-details-vapor-panda-global-artex-campaign/) names Indian mining organizations among VAPOR PANDA’s targets. [TrendAI’s separate investigation](https://www.trendaisecurity.com/en-us/resources-insights/research/tracking-artex-targeting-japan) found records from an Indian gift-card provider. Neither finding identifies an individual India-specific endpoint. [Review and limitations](reports/2026/2026-12-13-daily-hunt/README.md#india-and-regional-reporting).
 
 “Targeting India” refers to the victims or campaign target selection, regardless of infrastructure hosting country. The [dedicated C2 infrastructure view](india/C2-INFRASTRUCTURE.md) contains **18 source-reported C2 records**, with [delivery infrastructure](india/delivery-infrastructure-targeting-india.csv) and [backup configuration resources](india/c2-configuration-resources-targeting-india.csv) kept separate. Campaign-level targeting evidence is sufficient for these scoped associations; a named individual victim is not required for each endpoint.
 
@@ -104,6 +110,10 @@ The separate [India AI campaign supplement](india/additional-ai-campaigns/README
 The [catalog](data/catalog.csv) links each record to its evidence source. Account-only exports and review notes stay private. [Attribution and reuse notice](NOTICE.md)
 
 ## Browse dated reports
+
+### 2026-12-13
+
+- [ARTEX incident evidence and framework review](reports/2026/2026-12-13-daily-hunt/README.md) adds eight records covering six new values and reviews 70 project identities.
 
 ### 2026-12-11
 
