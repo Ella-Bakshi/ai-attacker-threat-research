@@ -1,9 +1,9 @@
 {
   "schema_version": "1.0",
   "renderer": "scripts/render_ip_map.py",
-  "rendered_at_utc": "2026-12-11T00:43:01.146189+00:00",
+  "rendered_at_utc": "2026-12-12T19:26:42.884651+00:00",
   "input": "data/ip-overview.json",
-  "input_sha256": "08858c40efe23edd7e730a6f2d4ea2b10b934cd3f5bbffadad33165016ffa964",
+  "input_sha256": "443ef246a7ddbe84c19bb1b0f8291377082df8cd443c6b653dd2aab99c362edd",
   "geometry_source": "Natural Earth public-domain data via AshKyd/geojson-regions India POV; see maps/assets geometry provenance",
   "geometry_asset": "maps/assets/world-india-view.geojson",
   "geometry_sha256": "f16fb034333f7c07f0821cc63eeb7dd3f0818f656f0ba31ed0adcfae2c6240c8",
@@ -25,32 +25,24 @@
   "ui_reference": "https://github.com/Ella-Bakshi/cctv-scanner-result/tree/b234b7533d7d10933c43727e4f858500c88d587b",
   "embedded_font_sha256": "3100e775e8616cd2611beecfa23a4263d7037586789b43f035236a2e6fbd4c62",
   "overview": {
-    "evidence_records": 22776,
-    "distinct_master_values": 24041
+    "evidence_records": 22784,
+    "distinct_master_values": 24047
   },
   "latest_changes": {
-    "date": "2026-12-11",
-    "report_url": "https://github.com/Ella-Bakshi/ai-attacker-threat-research/blob/main/reports/2026/2026-12-11-public-corroboration/README.md",
-    "new_evidence_records": 332,
-    "new_distinct_values": 272,
-    "new_map_ips": 222,
-    "dated_ips": 34,
+    "date": "2026-12-13",
+    "report_url": "https://github.com/Ella-Bakshi/ai-attacker-threat-research/blob/main/reports/2026/2026-12-13-daily-hunt/README.md",
+    "new_evidence_records": 8,
+    "new_distinct_values": 6,
+    "new_map_ips": 0,
+    "dated_ips": 1,
     "observations": [
       {
-        "ip": "23.140.244.83",
-        "display_ip": "23[.]140[.]244[.]83",
-        "first_seen": null,
+        "ip": "179.43.140.215",
+        "display_ip": "179[.]43[.]140[.]215",
+        "first_seen": "2026-12-10",
         "last_seen": "2026-12-10",
-        "description": "Offensive Agency reported a historical CyberStrikeAI console on this exact service.",
-        "source_url": "https://www.offensive.agency/api/v1/hosts/23.140.244.83"
-      },
-      {
-        "ip": "91.224.92.103",
-        "display_ip": "91[.]224[.]92[.]103",
-        "first_seen": null,
-        "last_seen": "2026-12-09",
-        "description": "Offensive Agency reported a historical CyberStrikeAI console on this exact service.",
-        "source_url": "https://www.offensive.agency/api/v1/hosts/91.224.92.103"
+        "description": "ARTEX-associated source of the inbound connection in a confirmed NemesIIS intrusion.",
+        "source_url": "https://www.esentire.com/blog/iis-it-over-yet-tracking-nemesiis-exploitation-and-post-compromise-activity"
       }
     ]
   }
