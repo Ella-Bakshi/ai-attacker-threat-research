@@ -16,9 +16,21 @@ We compared the public release listings for [all 70 entries](tool-registry.json)
 | ARTEX and derivatives | [TrendAI, 10 December, Case 2](https://www.trendaisecurity.com/en-us/resources-insights/research/tracking-artex-targeting-japan) describes POJUN as derived from ARTEX and HYSEC ARTEX as derived from POJUN. [CyCraft](https://www.cycraft.com/news/artex-20261210) also describes controlled ARTEX use in an authorized assessment service. | These names remain in the case notes pending upstream identity evidence. No new registry identities or service classifications follow from the names. |
 | RedAmon and PentAGI | [Arctic Wolf](https://arcticwolf.com/resources/blog/agentic-intrusions-in-the-wild/) names both in connection with malicious activity. | No new tool-specific incident record met the evidence threshold in this review. AutoCVE also retains its prior assessment. |
 
+## How we assessed attribution
+
+**CyberStrikeAI.** [TrendAI, 2 December, introduction and conclusion](https://www.trendaisecurity.com/en-us/resources-insights/research/inside-a-modified-cyberstrikeai-44-ai-agents-and-expanded-attack-capabilities) counted 44 kinds of specialist agents in one modified package found in October. The researchers suggest the name NetScope based on text in the package. The count describes software roles. It gives no count of operators, installations or affected systems. We kept the proposed name specific to this case.
+
+**PentAGI and HexStrike AI.** [GTIG and Mandiant’s October report](https://cloud.google.com/blog/topics/threat-intelligence/artex-and-friends-enter-agentic-offensive-frameworks/) identifies HexStrike in incident response work. [GTIG’s November tracker](https://cloud.google.com/blog/topics/threat-intelligence/agentic-threat-activity-crosses-a-significant-threshold) separately describes experimentation with HexStrike AI and CyberStrikeAI. It also documents a customized PentAGI derivative in use from late August to early October. The November account does not retract the October findings. The November tracker gives 16 November in UTC and 17 November in India.
+
+**Names and source independence.** [The CSIRT Italia bulletin republished by Tuscany on 23 November](https://csirt.regione.toscana.it/impiego-di-agenti-di-ia-in-campagne-di-compromissione-automatizzate-bl01-261123-csirt-ita/) names CyberStrikeAI in its text and CyberStrike in a linked warning title. The two registry entries remain separate. We could not establish the developer of the Red Team Mode extension for DeepSeek Harness named in the bulletin. [Talos in November](https://blog.talosintelligence.com/artex-and-beyond/) refers back to [its August discussion of Hephaestus](https://blog.talosintelligence.com/keep-going-bro-youve-got-this-a-data-driven-look-at-how-adversaries-are-weaponizing-ai/) and the [Oasis Security case](https://oasis-security.io/blog/hephaestus-automated-attack-framework-targeting-government-and-educational-institutions-in-indonesia). We count this as one reporting chain and retain Hephaestus as a case name.
+
+**AutoCVE and Scope Sentry.** [Recorded Future, Figure 1](https://www.recordedfuture.com/blog/ai-assisted-attack-infrastructure) reports the share of observed hosts associated with each panel during 1–28 November. Hosts could appear under several labels. The shares cannot establish malicious use of a particular installation.
+
 ## Release metadata
 
 Ten stable records and one prerelease changed. Dates below describe GitHub publication in UTC. Historical source pins and prior release evidence remain available in the registry. We compared the GitHub release page with the release API for changed stable records. For LunaFox, the public release list identifies the newer alpha as a prerelease.
+
+RedAmon illustrates why we distinguish these dates. The latest stable release we verified was [v8.0.0 on 28 November](https://github.com/samugit83/redamon/releases/tag/v8.0.0). The [v8.0.4 source tag](https://github.com/samugit83/redamon/releases/tag/v8.0.4) dates to 9 December. An [11 December commit mentioning 8.0.6](https://github.com/samugit83/redamon/commit/29bce24f474244bea5dab0208ac6082fb9249302) does not by itself establish a published release.
 
 | Project | Previous reference | Reviewed reference | Published UTC |
 | --- | --- | --- | --- |

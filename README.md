@@ -20,7 +20,7 @@ The inventory total counts unique IP addresses across evidence classes. It does 
 
 ## Our findings
 
-Our [13 December comparison](reports/2026/2026-12-13-daily-hunt/README.md#what-the-nemesiis-counts-measure) found likely overlap between two accounts of government-sector activity. We kept their counts separate and could not verify the size of the reported ARTEX node population.
+Our [13 December comparison](reports/2026/2026-12-13-daily-hunt/README.md#what-the-nemesiis-counts-measure) found likely overlap between two accounts of government-sector activity. In a second operation, [527 hosts were a subset of 532](reports/2026/2026-12-13-daily-hunt/README.md#why-532-and-527-describe-overlapping-groups). These counts describe affected systems. The reported size of the ARTEX node population remains unverified.
 
 On 28 November, we independently verified two new pinned ARTEX and HexStrike AI asset fingerprints. [28 November hunt](reports/2026/2026-11-28-daily-hunt/README.md).
 

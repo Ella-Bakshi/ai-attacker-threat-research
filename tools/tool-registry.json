@@ -74,19 +74,25 @@
       "https://github.com/Ella-Bakshi/ai-attacker-threat-research/blob/main/research/software-fingerprints/ARTEX.csv"
     ],
     "observed_abuse": "yes-reported-at-framework-level",
-    "observed_abuse_basis": "GTIG reports threat-actor abuse of the named framework. This does not establish maliciousness of this source revision or every deployment. eSentire records an ARTEX-associated intrusion in victim telemetry. CrowdStrike reports a separate VAPOR PANDA targeting campaign. Neither source establishes a specific upstream build.",
+    "observed_abuse_basis": "GTIG reports threat-actor abuse of the named framework. This does not establish maliciousness of this source revision or every deployment. eSentire records an ARTEX-associated intrusion in victim telemetry. CrowdStrike reports a separate VAPOR PANDA targeting campaign. Neither source establishes a specific upstream build. SOCRadar found ARTEX work on one operator server but could not establish who wrote the intrusion scripts. Acronis and Field Effect found insufficient evidence to attribute activity from an output label alone.",
     "observed_abuse_primary_sources": [
       "https://cloud.google.com/blog/topics/threat-intelligence/artex-and-friends-enter-agentic-offensive-frameworks",
       "https://www.esentire.com/blog/iis-it-over-yet-tracking-nemesiis-exploitation-and-post-compromise-activity",
       "https://www.crowdstrike.com/en-us/blog/new-details-vapor-panda-global-artex-campaign/",
-      "https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/"
+      "https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/",
+      "https://socradar.io/blog/global-nemesiis-pandemic/"
     ],
     "ioc_status": "tool-registry-only; generic software identity is not a malicious IOC or a claim of live C2",
     "new_network_iocs": 0,
     "sources": [
       "https://github.com/BaaRai/ARTEX/blob/ff75bfaf1ff60ab3c9fa6544bc598c68b49b65d8/README.md",
       "https://github.com/BaaRai/ARTEX/tree/ff75bfaf1ff60ab3c9fa6544bc598c68b49b65d8",
-      "https://cloud.google.com/blog/topics/threat-intelligence/artex-and-friends-enter-agentic-offensive-frameworks"
+      "https://cloud.google.com/blog/topics/threat-intelligence/artex-and-friends-enter-agentic-offensive-frameworks",
+      "https://www.hudsonrock.com/blog/inside-a-second-nemesiis-attack-operation-527-compromised-hosts-across-273-organizations",
+      "https://www.acronis.com/en/tru/posts/nemesiis-48-hours-in-who-is-exploiting-cve-2026-142748-and-what-they-want/",
+      "https://fieldeffect.com/blog/mass-exploitation-nemesiis-cve-2026-142748",
+      "https://raw.githubusercontent.com/bitdefender/malware-ioc/668047fd8d5ceb00cd0ebe80836e91cccc41fb48/2026_12-nemesiis-iocs.csv",
+      "https://raw.githubusercontent.com/sophoslabs/IoCs/90fa8b34351881764ed3fe5c3557f3a609efd8da/NemesIIS_IOCs_Dec2026.csv"
     ],
     "reviewed_at_utc": "2026-11-12T02:57:16.217248+00:00",
     "global_novelty_claimed": false,
@@ -214,11 +220,12 @@
       "draft": false,
       "html_url": "https://github.com/BaaRai/ARTEX/releases/tag/v0.7.0"
     },
-    "observed_abuse_reviewed_at_utc": "2026-12-12T19:24:11+00:00",
+    "observed_abuse_reviewed_at_utc": "2026-12-12T19:54:16Z",
     "observed_abuse_source_locators": [
       "https://www.esentire.com/blog/iis-it-over-yet-tracking-nemesiis-exploitation-and-post-compromise-activity — 10 Dec 2026, Table 1",
       "https://www.crowdstrike.com/en-us/blog/new-details-vapor-panda-global-artex-campaign/ — 10 Dec 2026, Target Footprint",
-      "https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/ — 11 Dec 2026, Figure 2"
+      "https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/ — 11 Dec 2026, Figure 2",
+      "https://socradar.io/blog/global-nemesiis-pandemic/ — 12 Dec 2026, ARTEX on the Operator Server and the separate account of hands-on intrusions"
     ],
     "observed_abuse_identity_scope": "Named tool or case only. Exact upstream revision and unrelated installations remain unassessed."
   },
@@ -321,12 +328,13 @@
       "https://github.com/Ella-Bakshi/ai-attacker-threat-research/blob/main/research/software-fingerprints/CyberStrikeAI.csv"
     ],
     "observed_abuse": "yes-reported-at-framework-level",
-    "observed_abuse_basis": "Existing source-reported incident corpus links CyberStrikeAI-lineage artifacts/infrastructure; source revision, current operator and every deployment remain separate claims. Microsoft links one ISP intrusion to CyberStrikeAI and leaves seven similar cases unattributed. Okta reports framework deployment separately.",
+    "observed_abuse_basis": "Microsoft links one ISP intrusion to CyberStrikeAI and leaves seven similar cases unattributed. Okta reports framework deployment separately. GTIG describes experimentation in its November tracker. TrendAI found 44 specialist roles in one modified package and tentatively calls it NetScope. Those roles do not measure deployments or identify the version used in other cases.",
     "observed_abuse_primary_sources": [
       "https://securelist.com/tr/cyberstrikeai-attacks/121715/",
       "https://www.team-cymru.com/post/tracking-cyberstrikeai-usage",
       "https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/",
-      "https://www.okta.com/blog/threat-intelligence/how-attackers-use-agentic-offensive-frameworks/"
+      "https://www.okta.com/blog/threat-intelligence/how-attackers-use-agentic-offensive-frameworks/",
+      "https://www.trendaisecurity.com/en-us/resources-insights/research/inside-a-modified-cyberstrikeai-44-ai-agents-and-expanded-attack-capabilities"
     ],
     "ioc_status": "tool-registry-only; generic software identity is not a malicious IOC or a claim of live C2",
     "new_network_iocs": 0,
@@ -336,7 +344,9 @@
       "https://securelist.com/tr/cyberstrikeai-attacks/121715/",
       "https://www.team-cymru.com/post/tracking-cyberstrikeai-usage",
       "https://threatbook.io/press-releases/threatbook-acquires-leading-ai-native-security-testing-platform-cyberstrikeai",
-      "https://threatbook.io/press-releases/threatbook-discontinues-cyberstrikeai-open-source-version"
+      "https://threatbook.io/press-releases/threatbook-discontinues-cyberstrikeai-open-source-version",
+      "https://cloud.google.com/blog/topics/threat-intelligence/agentic-threat-activity-crosses-a-significant-threshold",
+      "https://csirt.regione.toscana.it/impiego-di-agenti-di-ia-in-campagne-di-compromissione-automatizzate-bl01-261123-csirt-ita/"
     ],
     "reviewed_at_utc": "2026-11-12T02:57:16.217248+00:00",
     "global_novelty_claimed": false,
@@ -381,10 +391,11 @@
         }
       }
     ],
-    "observed_abuse_reviewed_at_utc": "2026-12-12T19:24:11+00:00",
+    "observed_abuse_reviewed_at_utc": "2026-12-12T19:54:16Z",
     "observed_abuse_source_locators": [
       "https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/ — 1 Dec 2026, Similar operating patterns in seven other intrusions",
-      "https://www.okta.com/blog/threat-intelligence/how-attackers-use-agentic-offensive-frameworks/ — 1 Dec 2026, Executive summary"
+      "https://www.okta.com/blog/threat-intelligence/how-attackers-use-agentic-offensive-frameworks/ — 1 Dec 2026, Executive summary",
+      "https://www.trendaisecurity.com/en-us/resources-insights/research/inside-a-modified-cyberstrikeai-44-ai-agents-and-expanded-attack-capabilities — 2 Dec 2026, introduction and conclusion on the modified package"
     ],
     "observed_abuse_identity_scope": "Named tool or case only. Exact upstream revision and unrelated installations remain unassessed."
   },
@@ -467,16 +478,19 @@
     "runtime_fingerprint_status": "Existing separately scoped source fingerprints linked where present; no new runtime validation in this metadata lane.",
     "existing_fingerprint_resources": [],
     "observed_abuse": "yes-reported-at-framework-level",
-    "observed_abuse_basis": "GTIG reports threat-actor abuse of the named framework. This does not establish maliciousness of this source revision or every deployment.",
+    "observed_abuse_basis": "GTIG observed a customized derivative in use from late August to early October 2026. Arctic Wolf also names PentAGI in connection with malicious activity. Neither account identifies the exact upstream release involved.",
     "observed_abuse_primary_sources": [
-      "https://cloud.google.com/blog/topics/threat-intelligence/artex-and-friends-enter-agentic-offensive-frameworks"
+      "https://cloud.google.com/blog/topics/threat-intelligence/artex-and-friends-enter-agentic-offensive-frameworks",
+      "https://cloud.google.com/blog/topics/threat-intelligence/agentic-threat-activity-crosses-a-significant-threshold",
+      "https://arcticwolf.com/resources/blog/agentic-intrusions-in-the-wild/"
     ],
     "ioc_status": "tool-registry-only; generic software identity is not a malicious IOC or a claim of live C2",
     "new_network_iocs": 0,
     "sources": [
       "https://github.com/vxcontrol/pentagi/blob/cffed9485aa1cca70762cd08a57ac62a80406258/README.md",
       "https://github.com/vxcontrol/pentagi/tree/cffed9485aa1cca70762cd08a57ac62a80406258",
-      "https://cloud.google.com/blog/topics/threat-intelligence/artex-and-friends-enter-agentic-offensive-frameworks"
+      "https://cloud.google.com/blog/topics/threat-intelligence/artex-and-friends-enter-agentic-offensive-frameworks",
+      "https://csirt.regione.toscana.it/impiego-di-agenti-di-ia-in-campagne-di-compromissione-automatizzate-bl01-261123-csirt-ita/"
     ],
     "reviewed_at_utc": "2026-11-12T02:57:16.217248+00:00",
     "global_novelty_claimed": false,
@@ -498,7 +512,13 @@
       },
       "scope": "Stable MIT Community Edition. The separately licensed Enterprise 3.0 has a different version. The earlier source pin still applies to the inspected historical artifacts.",
       "edition_license_source": "https://github.com/vxcontrol/pentagi/blob/bfe9bf15a5748c71d265cad6c1ef8eab293ce98b/LICENSE"
-    }
+    },
+    "observed_abuse_reviewed_at_utc": "2026-12-12T19:54:16Z",
+    "observed_abuse_source_locators": [
+      "https://cloud.google.com/blog/topics/threat-intelligence/agentic-threat-activity-crosses-a-significant-threshold — 16 Nov 2026 UTC, Multi-Agent Frameworks in Cyber Intrusions, PentAGI entry",
+      "https://arcticwolf.com/resources/blog/agentic-intrusions-in-the-wild/ — 2 Dec 2026, opening discussion of frameworks observed in connection with malicious activity"
+    ],
+    "observed_abuse_identity_scope": "Framework or derivative as identified by the publisher. Other installations remain unassessed."
   },
   {
     "name": "AutoCVE",
@@ -570,13 +590,14 @@
     "runtime_fingerprint_status": "Existing separately scoped source fingerprints linked where present; no new runtime validation in this metadata lane.",
     "existing_fingerprint_resources": [],
     "observed_abuse": "unknown",
-    "observed_abuse_basis": "No tool-specific malicious-use conclusion added by this bounded metadata refresh.",
+    "observed_abuse_basis": "Recorded Future reports a share of observed hosts for this panel during 1–28 November 2026 in Figure 1. The same host can appear under several labels. Panel observations alone cannot establish malicious use.",
     "observed_abuse_primary_sources": [],
     "ioc_status": "tool-registry-only; generic software identity is not a malicious IOC or a claim of live C2",
     "new_network_iocs": 0,
     "sources": [
       "https://github.com/larlarua/AutoCVE/blob/b26025f27199ba2d93145e4a08fc9015e8d846e4/README.md",
-      "https://github.com/larlarua/AutoCVE/tree/b26025f27199ba2d93145e4a08fc9015e8d846e4"
+      "https://github.com/larlarua/AutoCVE/tree/b26025f27199ba2d93145e4a08fc9015e8d846e4",
+      "https://www.recordedfuture.com/blog/ai-assisted-attack-infrastructure"
     ],
     "reviewed_at_utc": "2026-11-12T02:57:16.217248+00:00",
     "global_novelty_claimed": false,
@@ -614,7 +635,8 @@
           "release_object_http_status": 404
         }
       ]
-    }
+    },
+    "observed_abuse_reviewed_at_utc": "2026-12-12T19:54:16Z"
   },
   {
     "name": "HexStrike AI",
@@ -684,7 +706,7 @@
     "runtime_fingerprint_status": "Existing separately scoped source fingerprints linked where present; no new runtime validation in this metadata lane.",
     "existing_fingerprint_resources": [],
     "observed_abuse": "yes-reported-at-framework-level",
-    "observed_abuse_basis": "GTIG and Mandiant report framework-level abuse in incident response engagements in their October 30 publication. GTIG also describes experimentation with HexStrike AI in the November 17 update. Neither observation establishes maliciousness of this source revision or every deployment. Acronis describes installation and configuration in the BOSSAI case. Individual incident outcomes cannot be assigned from that alone.",
+    "observed_abuse_basis": "GTIG and Mandiant reported abuse of HexStrike during incident response in their October article. The November GTIG tracker describes experimentation with HexStrike AI. Each statement is limited to its source observations. Acronis records configuration in the BOSSAI case without assigning a specific compromise to the tool.",
     "observed_abuse_primary_sources": [
       "https://cloud.google.com/blog/topics/threat-intelligence/artex-and-friends-enter-agentic-offensive-frameworks",
       "https://www.acronis.com/en/tru/posts/bossai-inside-the-ai-attack-mesh-that-targeted-taiwans-emergency-services/"
@@ -702,9 +724,10 @@
     "baseline_entry": true,
     "tool_id": "0x4m4--hexstrike-ai",
     "source_identification_hypotheses": [],
-    "observed_abuse_reviewed_at_utc": "2026-12-12T19:24:11+00:00",
+    "observed_abuse_reviewed_at_utc": "2026-12-12T19:54:16Z",
     "observed_abuse_source_locators": [
-      "https://www.acronis.com/en/tru/posts/bossai-inside-the-ai-attack-mesh-that-targeted-taiwans-emergency-services/ — 4 Nov 2026, text following Figure 15"
+      "https://www.acronis.com/en/tru/posts/bossai-inside-the-ai-attack-mesh-that-targeted-taiwans-emergency-services/ — 4 Nov 2026, text following Figure 15",
+      "https://cloud.google.com/blog/topics/threat-intelligence/artex-and-friends-enter-agentic-offensive-frameworks — October 2026, opening account of incident response engagements"
     ],
     "observed_abuse_identity_scope": "Named tool or case only. Exact upstream revision and unrelated installations remain unassessed."
   },
@@ -1299,19 +1322,21 @@
     ],
     "runtime_fingerprint_status": "Not independently derived in this metadata lane; carry to source/asset review backlog.",
     "observed_abuse": "unknown",
-    "observed_abuse_basis": "No tool-specific malicious-use conclusion established in this bounded metadata review.",
+    "observed_abuse_basis": "Recorded Future reports a share of observed hosts for this panel during 1–28 November 2026 in Figure 1. The same host can appear under several labels. Panel observations alone cannot establish malicious use.",
     "observed_abuse_primary_sources": [],
     "ioc_status": "tool-registry-only; generic software identity is not a malicious IOC or a claim of live C2",
     "new_network_iocs": 0,
     "sources": [
       "https://github.com/Autumn-27/ScopeSentry/blob/d770b7a137ec2de15816fea4bd561f49cf486db2/README.md",
       "https://github.com/Autumn-27/ScopeSentry/tree/d770b7a137ec2de15816fea4bd561f49cf486db2",
-      "https://unit42.paloaltonetworks.com/artex-and-ai-powered-red-teaming-tools/"
+      "https://unit42.paloaltonetworks.com/artex-and-ai-powered-red-teaming-tools/",
+      "https://www.recordedfuture.com/blog/ai-assisted-attack-infrastructure"
     ],
     "reviewed_at_utc": "2026-11-12T02:50:20.994780+00:00",
     "global_novelty_claimed": false,
     "tool_id": "autumn-27--scopesentry",
-    "source_identification_hypotheses": []
+    "source_identification_hypotheses": [],
+    "observed_abuse_reviewed_at_utc": "2026-12-12T19:54:16Z"
   },
   {
     "name": "Nemo",
@@ -2602,7 +2627,7 @@
       "tag_commit": "e384d6a9425bb55890639b45f7d95e5a3ac69f80"
     },
     "lifecycle_stage": "released; not executed or benchmarked",
-    "lifecycle_basis": "The pinned README and source revision remain historical. v8.0.0 is the current stable GitHub Release, and v8.0.3 is a later source tag.",
+    "lifecycle_basis": "The pinned source remains historical. The latest stable release verified on 13 December was v8.0.0, published 28 November 2026. The later v8.0.4 source tag dates to 9 December. A commit message mentioning 8.0.6 on 11 December does not establish a new release.",
     "horizon_evidence": [],
     "resources": [
       {
@@ -2654,7 +2679,8 @@
     "new_network_iocs": 0,
     "sources": [
       "https://github.com/samugit83/redamon/blob/442debbf95ff6f4cace7f9f8e134780aa3eb7d60/README.md",
-      "https://blog.gitguardian.com/ai-pentesting-tools-beyond-artex/"
+      "https://blog.gitguardian.com/ai-pentesting-tools-beyond-artex/",
+      "https://github.com/samugit83/redamon/commit/29bce24f474244bea5dab0208ac6082fb9249302"
     ],
     "reviewed_at_utc": "2026-11-13T02:10:18.007411+00:00",
     "global_novelty_claimed": false,
@@ -3298,7 +3324,8 @@
     "new_network_iocs": 0,
     "sources": [
       "https://github.com/CyberStrikeus/CyberStrike/blob/4a066b7e2be595f999a5370b3415cbc528ab2cab/README.md",
-      "https://blog.gitguardian.com/ai-pentesting-tools-beyond-artex/"
+      "https://blog.gitguardian.com/ai-pentesting-tools-beyond-artex/",
+      "https://csirt.regione.toscana.it/impiego-di-agenti-di-ia-in-campagne-di-compromissione-automatizzate-bl01-261123-csirt-ita/"
     ],
     "reviewed_at_utc": "2026-11-13T02:10:18.007411+00:00",
     "global_novelty_claimed": false,
