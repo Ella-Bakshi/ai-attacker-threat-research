@@ -1,9 +1,9 @@
 {
   "schema_version": "1.0",
   "renderer": "scripts/render_ip_map.py",
-  "rendered_at_utc": "2026-12-12T19:57:03.389888+00:00",
+  "rendered_at_utc": "2026-12-18T17:48:14.965438+00:00",
   "input": "data/ip-overview.json",
-  "input_sha256": "d464b178b35cb85c4e5f1cb3d9d0d011caf91e830c5252efd128dbb9bee569f8",
+  "input_sha256": "cf00903d2d9e51795447e3f6e1d13101e61ba23e97dd7827f3a15b03abe94b47",
   "geometry_source": "Natural Earth public-domain data via AshKyd/geojson-regions India POV; see maps/assets geometry provenance",
   "geometry_asset": "maps/assets/world-india-view.geojson",
   "geometry_sha256": "f16fb034333f7c07f0821cc63eeb7dd3f0818f656f0ba31ed0adcfae2c6240c8",
@@ -14,8 +14,8 @@
     "displayed_vertices": 51270,
     "simplification_degrees": 0
   },
-  "input_unique_ips": 12062,
-  "mapped_unique_ips": 12062,
+  "input_unique_ips": 12073,
+  "mapped_unique_ips": 12073,
   "unmapped_unique_ips": 0,
   "all_categories_default": true,
   "external_runtime_requests_required": false,
@@ -25,25 +25,16 @@
   "ui_reference": "https://github.com/Ella-Bakshi/cctv-scanner-result/tree/b234b7533d7d10933c43727e4f858500c88d587b",
   "embedded_font_sha256": "3100e775e8616cd2611beecfa23a4263d7037586789b43f035236a2e6fbd4c62",
   "overview": {
-    "evidence_records": 22784,
-    "distinct_master_values": 24047
+    "evidence_records": 22876,
+    "distinct_master_values": 24132
   },
   "latest_changes": {
-    "date": "2026-12-13",
-    "report_url": "https://github.com/Ella-Bakshi/ai-attacker-threat-research/blob/main/reports/2026/2026-12-13-daily-hunt/README.md",
-    "new_evidence_records": 8,
-    "new_distinct_values": 6,
-    "new_map_ips": 0,
-    "dated_ips": 1,
-    "observations": [
-      {
-        "ip": "179.43.140.215",
-        "display_ip": "179[.]43[.]140[.]215",
-        "first_seen": "2026-12-10",
-        "last_seen": "2026-12-10",
-        "description": "ARTEX-associated source of the inbound connection in a confirmed NemesIIS intrusion.",
-        "source_url": "https://www.esentire.com/blog/iis-it-over-yet-tracking-nemesiis-exploitation-and-post-compromise-activity"
-      }
-    ]
+    "date": "2026-12-18",
+    "report_url": "https://github.com/Ella-Bakshi/ai-attacker-threat-research/blob/main/reports/2026/2026-12-18-daily-hunt/README.md",
+    "new_evidence_records": 92,
+    "new_distinct_values": 85,
+    "new_map_ips": 11,
+    "dated_ips": 0,
+    "observations": []
   }
 }
