@@ -1,10 +1,14 @@
 # AI security tooling index
 
-Updated **13 December 2026**. This registry covers **70 project identities**, including fourteen added on 21 November, one on 16 November, nine on 15 November and ten on 13 November. Earlier pinned source revisions remain historical inspected references. It includes dedicated security agents, AI-assisted auditing, conventional reconnaissance and adjacent general agents. A project's presence here does not establish maliciousness or a hostile deployment. Capabilities are upstream descriptions, not executed or independently benchmarked results.
+Updated **18 December 2026**. This registry covers **70 project identities**, including fourteen added on 21 November, one on 16 November, nine on 15 November and ten on 13 November. Earlier pinned source revisions remain historical inspected references. It includes dedicated security agents, AI-assisted auditing, conventional reconnaissance and adjacent general agents. A project's presence here does not establish maliciousness or a hostile deployment. Capabilities are upstream descriptions, not executed or independently benchmarked results.
 
 [Full JSON](tool-registry.json) · [Importable CSV](tool-registry.csv) · [Our source identification hypotheses](source-identification-hypotheses.json)
 
 Each entry records its owner, aliases, pinned revision, documentation/resources, latest visible release, activity date and meaning, license qualifications, AI-feature assessment, lifecycle evidence and narrowly scoped abuse reporting. Documentation byte hashes identify the inspected source; they are not malware hashes or runtime deployment detectors. This registry is separate from IOC totals and does not add map locations.
+
+## Reviewed on 18 December 2026
+
+The [18 December review](2026-12-18-evidence-review.md) checks all 70 release listings and updates nine stable references. It also records the scope of Microsoft DART’s observations and distinguishes victim evidence from software examples. The [daily report](../reports/2026/2026-12-18-daily-hunt/README.md) covers the incident indicators.
 
 ## Reviewed on 13 December 2026
 
@@ -24,7 +28,7 @@ The [source review and release coverage](2026-12-13-evidence-review.md) covers a
 
 | Project and source | What it does, according to its maintainer | Latest visible release |
 |---|---|---|
-| [ARTEX](https://github.com/BaaRai/ARTEX) | Go/Next.js multi-agent penetration-testing platform with planning, tool execution and optional offensive workflows. | [v0.7.1](https://github.com/BaaRai/ARTEX/releases/tag/v0.7.1) (2026-12-01) |
+| [ARTEX](https://github.com/BaaRai/ARTEX) | Go/Next.js multi-agent penetration-testing platform with planning, tool execution and optional offensive workflows. | [v0.7.2](https://github.com/BaaRai/ARTEX/releases/tag/v0.7.2) (2026-12-14) |
 | [CyberStrikeAI](https://github.com/AIPentest/CyberStrikeAI) | Security automation workspace combining agent planning, MCP tools, human oversight, evidence, workflows and optional C2 capabilities. | Last observed v1.8.1 (2026-11-19). [Open edition withdrawn 26 November](https://threatbook.io/press-releases/threatbook-discontinues-cyberstrikeai-open-source-version). |
 | [PentAGI](https://github.com/vxcontrol/pentagi) | Self-hosted multi-agent penetration-testing system using LLMs and conventional security tools. | [Community v2.3.0](https://github.com/vxcontrol/pentagi/releases/tag/v2.3.0) (2026-12-08) |
 | [AutoCVE](https://github.com/larlarua/AutoCVE) | Multi-agent source auditing and vulnerability verification/reporting platform with sandboxed tool workflows. | v1.0.5 (2026-07-12), with later source tags |
@@ -38,20 +42,20 @@ The [source review and release coverage](2026-12-13-evidence-review.md) covers a
 | Project and source | What it does, according to its maintainer | Latest visible release |
 |---|---|---|
 | [ARL community backup](https://github.com/Aabyss-Team/ARL) | Asset enumeration, service identification and exposure inventory in a community copy of the original ARL project. | 2.6.3 (2025-03-04) |
-| [ARL-Next](https://github.com/owl234/ARL-Next) | ARL-derived platform with asynchronous scan orchestration, asset investigation and an MCP interface for AI clients. | [v1.5.4](https://github.com/owl234/ARL-Next/releases/tag/v1.5.4) (2026-12-09) |
+| [ARL-Next](https://github.com/owl234/ARL-Next) | ARL-derived platform with asynchronous scan orchestration, asset investigation and an MCP interface for AI clients. | [v1.6.1](https://github.com/owl234/ARL-Next/releases/tag/v1.6.1) (2026-12-18) |
 | [Scope Sentry](https://github.com/Autumn-27/ScopeSentry) | Distributed asset mapping, subdomain, leakage, vulnerability and directory scanning with page monitoring. | v1.9.4 (2026-08-23) |
 | [Nemo](https://github.com/hanc00l/nemo_go) | Distributed reconnaissance platform covering domains, IPs, services and website assets. | v3.2.1 (2026-02-09) |
 | [XingRin](https://github.com/yyhuni/xingrin) | Self-hosted distributed asset discovery, scanning, search and result-management platform. | v1.5.8 (2026-01-11) |
 | [LunaFox](https://github.com/yyhuni/lunafox) | Next-generation self-hosted ASM platform with runtime/engine components and distributed workers, linked as XingRin successor. | [v0.0.1-alpha.244 (prerelease)](https://github.com/yyhuni/lunafox/releases/tag/v0.0.1-alpha.244) (2026-12-05) |
 | [OpenEASD](https://github.com/cybersecify/OpenEASD) | External-surface discovery and scan orchestration with findings, monitoring and prioritization. | [v3.0.2](https://github.com/cybersecify/OpenEASD/releases/tag/v3.0.2) (2026-12-12) |
-| [DeepAudit](https://github.com/lintsinghua/DeepAudit) | Multi-agent source-code security analysis with sandbox verification and reporting, as described by its maintainers. | [v4.0.3](https://github.com/lintsinghua/DeepAudit/releases/tag/v4.0.3) (2026-12-03) |
+| [DeepAudit](https://github.com/lintsinghua/DeepAudit) | Multi-agent source-code security analysis with sandbox verification and reporting, as described by its maintainers. | [v4.0.4](https://github.com/lintsinghua/DeepAudit/releases/tag/v4.0.4) (2026-12-14) |
 | [AIxVuln](https://github.com/m4xxxxx/AIxVuln) | LLM-directed vulnerability discovery and verification with function calling and Docker sandboxes. | v1.3 (2026-03-14) |
 | [AI-Infra-Guard](https://github.com/Tencent/AI-Infra-Guard) | Security assessment of AI infrastructure, agents, MCP tools, skills and model interfaces. | [v4.6.14](https://github.com/Tencent/AI-Infra-Guard/releases/tag/v4.6.14) (2026-12-10) |
 | [AutoHunter (Chris-biu)](https://github.com/Chris-biu/AutoHunter) | AI-orchestrated vulnerability-testing platform integrating conventional assessment tools and scope controls. | No GitHub release found |
 | [Cairn](https://github.com/oritera/Cairn) | General state-space search harness demonstrated by maintainers for autonomous penetration testing. | v0.2.1 (2026-05-10) |
 | [Shannon](https://github.com/KeygraphHQ/shannon) | Source-informed web/API assessment that uses browser and command-line actions to validate findings, per upstream documentation. | [v3.7.0](https://github.com/KeygraphHQ/shannon/releases/tag/v3.7.0) (2026-12-02) |
 | [Agent Zero](https://github.com/agent0ai/agent-zero) | General agent with a Linux workspace, terminal, browser and desktop capabilities. | [v2.16](https://github.com/agent0ai/agent-zero/releases/tag/v2.16) (2026-11-17) |
-| [Hermes Agent](https://github.com/NousResearch/hermes-agent) | Persistent general agent with tool use and extensible skills, relevant as an orchestration substrate to monitor. | [v1.0.2](https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.2) (2026-12-11) |
+| [Hermes Agent](https://github.com/NousResearch/hermes-agent) | Persistent general agent with tool use and extensible skills, relevant as an orchestration substrate to monitor. | [v1.0.7](https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.7) (2026-12-18) |
 
 [ARTEX source/fork review](artex-source-review.md): three historical-record annotations, four meaningful fork resources and three source-verified fork UAs; no malicious IOC count change.
 
@@ -63,12 +67,12 @@ The [source review and release coverage](2026-12-13-evidence-review.md) covers a
 | [Decepticon](https://github.com/BitterSecurity/Decepticon) | Agent framework for orchestrating red-team assessment workflows and security-tool interactions. | v2.2.2 (2026-10-28) |
 | [PentestAgent](https://github.com/GH05TCREW/pentestagent) | Agent-based black-box security testing with workflows for authorized assessments and bug-bounty research. | No GitHub release found |
 | [Cybermes](https://github.com/Zyrexnn/Cybermes) | Security-focused harness combining a Hermes engine, specialized skills and model/tool orchestration. | v3.5.1 (2026-11-13) |
-| [Xalgorix](https://github.com/xalgorix/xalgorix) | Agent-driven assessment orchestration with reconnaissance, finding review and a web interface. | [v4.6.229](https://github.com/xalgorix/xalgorix/releases/tag/v4.6.229) (2026-12-12) |
+| [Xalgorix](https://github.com/xalgorix/xalgorix) | Agent-driven assessment orchestration with reconnaissance, finding review and a web interface. | [v4.6.237](https://github.com/xalgorix/xalgorix/releases/tag/v4.6.237) (2026-12-17) |
 | [AIRecon](https://github.com/pikpikcu/airecon) | Local-model reconnaissance/assessment assistant paired with a Kali-based container environment and terminal interface. | 0.1.7-beta (2026-04-03) |
 | [RAPTOR](https://github.com/gadievron/raptor) | Claude Code configuration and security workflows for analysis, research and assessment of authorized artifacts. | v3.1.0 (2026-09-07) |
-| [CyberStrike](https://github.com/CyberStrikeus/CyberStrike) | Agent-oriented security-testing harness with specialized workflows and integrations. | v2.0.1-beta.3 (2026-11-10) |
+| [CyberStrike](https://github.com/CyberStrikeus/CyberStrike) | Agent-oriented security-testing harness with specialized workflows and integrations. | [v2.0.0 stable](https://github.com/CyberStrikeus/CyberStrike/releases/tag/v2.0.0) (2026-11-07). v2.0.1-beta.3 is a historical prerelease. |
 | [ScopeWeaver](https://github.com/cskwork/scopeweaver) | ARTEX-derived platform with English/Korean interface and message localization, retaining upstream provenance. | [v0.9.6](https://github.com/cskwork/scopeweaver/releases/tag/v0.9.6) (2026-11-18) |
-| [AntiFox](https://github.com/AntiFox-AI/antifox) | ARTEX-derived multi-agent assessment platform focused by its maintainers on reproducible evidence and report delivery. | [v2.1.0](https://github.com/AntiFox-AI/antifox/releases/tag/v2.1.0) (2026-11-23) |
+| [AntiFox](https://github.com/AntiFox-AI/antifox) | ARTEX-derived multi-agent assessment platform focused by its maintainers on reproducible evidence and report delivery. | [v2.2.0](https://github.com/AntiFox-AI/antifox/releases/tag/v2.2.0) (2026-12-13) |
 
 AntiFox and ScopeWeaver have pinned ARTEX lineage. CyberStrike is a separate project from CyberStrikeAI. Cybermes acknowledges NousResearch Hermes as its core; this is a software relationship, not a campaign attribution bridge. RAPTOR has MIT text despite GitHub NOASSERTION metadata. The AI-Infra-Guard source fingerprints refer to their inspected source revision.
 
@@ -101,7 +105,7 @@ Four projects are new to this index; their release dates are historical. No mali
 |---|---|---|---|
 | [Fennec](https://github.com/Fennec-AI/Fennec) | Multi-agent web/API security assessment with a dashboard and local execution runner. | Apache-2.0 | [v0.2.0](https://github.com/Fennec-AI/Fennec/releases/tag/v0.2.0) (2026-06-30) |
 | [PenPard](https://github.com/penpard/penpard) | LLM-driven web/mobile assessment assistant integrating Burp Suite and mobile analysis tools. | PolyForm-Noncommercial-1.0.0 | [1.0.1](https://github.com/penpard/penpard/releases/tag/1.0.1) (2026-02-12) |
-| [AIDA](https://github.com/Vasco0x4/AIDA) | Security assessment agent with an MCP service, scoped projects and a web dashboard. | AGPL-3.0 | [v1.1.0](https://github.com/Vasco0x4/AIDA/releases/tag/v1.1.0) (2026-04-15) |
+| [AIDA](https://github.com/Vasco0x4/AIDA) | Security assessment agent with an MCP service, scoped projects and a web dashboard. | AGPL-3.0 | [v1.2.0](https://github.com/Vasco0x4/AIDA/releases/tag/v1.2.0) (2026-12-16) |
 | [Pentest Swarm AI](https://github.com/Armur-Ai/Pentest-Swarm-AI) | Agent orchestration for API/web assessment, recon, classification, validation and reporting. | AGPL-3.0-only | [v0.3.7](https://github.com/Armur-Ai/Pentest-Swarm-AI/releases/tag/v0.3.7) (2026-10-30) |
 
 PenPard is source-available with noncommercial terms, not OSI open source. AIDA and Pentest Swarm AI are indexed at their owning upstreams; discovered forks are retained as relationship evidence rather than extra tools. Maintainer claims have not been executed or benchmarked. Pinned documentation hashes identify the reviewed text, not a deployment.
