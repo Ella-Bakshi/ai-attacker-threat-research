@@ -37,6 +37,18 @@ The dates below come from the organizations that investigated the activity. The 
 
 An address in a victim’s log identifies where a request came from as observed by that victim. It may be a proxy. Even a timestamp and a tool-specific marker cannot establish that the address hosted a control service. A service association requires evidence tying the address, service port, date and software together in the same observation. An incident role needs its own supporting evidence.
 
+### What a date can establish
+
+| Original evidence | Date interpretation |
+| --- | --- |
+| [Arctic Wolf, Figure 1 and indicator table](https://arcticwolf.com/resources/blog/agentic-intrusions-in-the-wild/) | The 23 October–24 November window covers the telemetry as a whole. Individual entries have no corresponding first or last observation date. |
+| [Wiz, indicator table](https://www.wiz.io/blog/agentic-attacks-artex-offensive-ai-frameworks) and [eSentire, source column](https://www.esentire.com/security-advisories/increase-in-artex-and-other-autonomous-penetration-testing-framework-usage) | Keep the precision of each Wiz window. When eSentire credits Wiz, its publication date adds no new sighting. |
+| [Hex, machine-readable indicators](https://hex.tech/blog/agentic-security-attacks-third-party-breaches/) | Use the UTC dates in the individual row. The dates of an entire wave may span a different interval. |
+| [Fluency, incident telemetry](https://manual.fluencysecurity.com/splash/2026-12-10-nemesiis-iis-exploitation/) | A download destination and an incoming request have different roles. A port observed for one direction cannot be assigned to the other. |
+| [Portugal’s CNCS, 14 December, page 7](https://www.cncs.gov.pt/docs/orientacao-tecnica-cncs-artex.pdf) | Prior assignments can change. Check current defensive telemetry before taking action on a historical address. |
+
+The [Bangladesh advisory citation](../docs/research-source-directory.md#bangladesh-advisory-citation) preserves the original publication date after a filename change.
+
 ## Stable release changes
 
 | Project | Previous | Current | Published in UTC |
