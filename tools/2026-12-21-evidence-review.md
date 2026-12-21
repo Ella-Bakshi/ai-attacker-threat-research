@@ -7,11 +7,35 @@ We checked the [70 project identities](tool-registry.json) against their public 
 | Framework | Source and scope |
 | --- | --- |
 | ARTEX | [Microsoft](https://techcommunity.microsoft.com/blog/microsoftthreatprotectionblog/protect-against-agentic-offensive-frameworks-with-microsoft-defender-and-microso/4583399) attributes a December enterprise incident to ARTEX. [AWS CIRT](https://aws.amazon.com/blogs/security/how-to-detect-and-defend-against-artex-ai-agent-activity-in-your-aws-environment/) gives examples for log review. [Hex](https://hex.tech/blog/agentic-security-attacks-third-party-breaches/) reports request markers, with separate UTC dates in its [CSV](https://cdn.sanity.io/files/e92memrj/production/0cd8edaa698f4f2c577c50681b44a3d8b2ff88b7.csv). A marker cannot establish what software an address hosts. |
+| CyberStrikeAI | [TrendAI](https://www.trendaisecurity.com/en-us/resources-insights/research/not-only-artex-the-different-levels-ai-is-used-in-attacks-targeting-japan) identifies the framework in an October investigation. The [December analysis](#cyberstrikeai-in-japan) examines the same case. |
 | HexStrike AI | [Lupovis](https://www.lupovis.io/blog/forty-ai-agents-food-multinational-operator-files-teardown) describes 649 working files in a food-sector investigation. Workspace and tool references support a framework association. The session on 2 October and the report on 19 December are distinct events. Investigators could not name the AI model. |
 | Hermes Agent | [Flare](https://flare.io/learn/resources/blog/lola-ai-agent-storm-3358-artex-driven-bank-intrusions) calls one installation LOLA and also describes ARTEX use. The name is the researcher’s nickname. The report gives no basis for assigning every action to ARTEX. |
 | Cairn | [Gambit](https://gambit.security/blog-posts/ai-cyberattacks-autonomous-agents) reports artifacts in a Taiwan investigation in mid-June. Authorized testing remains possible. The report cannot establish state sponsorship. |
 
 [Gambit](https://gambit.security/blog-posts/ai-cyberattacks-autonomous-agents) describes Ling as a renamed ARTEX in the Railway investigation. [Railway](https://blog.railway.com/p/incident-report-october-security-incident) attributes the comparison to Wiz and describes similarity. We retain both assessments and leave the exact code relationship unresolved.
+
+## ARTEX incident timelines
+
+The dates below come from the organizations that investigated the activity. The reports give different levels of evidence for tool use and for the outcome of the incident.
+
+| Activity in 2026 | Published | Evidence and scope |
+| --- | --- | --- |
+| 31 October–4 November | [Dosu, 8 November](https://dosu.dev/security/incident-2026-11-02) | The incident table gives two UTC windows. One runs from 31 October at 06:45 to 4 November at 04:35. The other runs from 04:11 to 07:59 on 2 November. Dosu attributes the attack to ARTEX and describes an impact on some customers. The longer window cannot be read as continuous access. |
+| 17 November | [Ferentin, 17 November](https://www.ferentin.com/blog/artex-agentic-pentest-defense-in-depth/) | Ferentin observed ARTEX markers between 03:38 and 12:40 UTC. All 298 sign-in and token requests failed. Ferentin says it issued no token. |
+| 19 November | [Jarvi, 3 December](https://www.jarvi.tech/en/blog/ai-cyberattack-api-key/) | Jarvi attributes the activity to ARTEX. Its account of an exposed API key distinguishes existing key access from the attempted privilege increase. The attacker did not obtain administrator rights. |
+| 15 December | [basebox, 17 December](https://basebox.ai/blog/sicherheitsvorfall-15-dezember-2026) | The company places the first requests at 15:49 UTC. It reports 13 sham organizations and says existing customer organizations remained protected. Names containing ARTEX are evidence of a marker. The names alone cannot identify the software build or operator. |
+
+[TSV Group’s 25 November review](https://tsvgroup.co/blog/artex-ai-attack-tool-three-regions/) illustrates why attribution differs between investigations. Responders found a named user agent in one incident and a workspace trace in another. Their Middle East assessment relied on behavior alone. These cases do not establish a common operator.
+
+## CyberStrikeAI in Japan
+
+[TrendAI’s 27 October report](https://www.trendaisecurity.com/en-us/resources-insights/research/not-only-artex-the-different-levels-ai-is-used-in-attacks-targeting-japan) describes attempted activity against **at least 19 organizations**, including **at least 16 in Japan**. Its Case A table dates the activity to October 2026. The researchers examined material on the attacker side and found evidence of deep compromise for only a small proportion of those targets. They withheld indicators while investigations continued.
+
+[TrendAI’s 2 December analysis](https://www.trendaisecurity.com/en-us/resources-insights/research/inside-a-modified-cyberstrikeai-44-ai-agents-and-expanded-attack-capabilities) explicitly links the modified package to Case A. Its **44 specialist roles** describe the contents of that package. Both publications cover the same case. The number of roles cannot establish the number of affected organizations, installations or concurrent sessions.
+
+## How we read a source address
+
+An address in a victim’s log identifies where a request came from as observed by that victim. It may be a proxy. Even a timestamp and a tool-specific marker cannot establish that the address hosted a control service. A service association requires evidence tying the address, service port, date and software together in the same observation. An incident role needs its own supporting evidence.
 
 ## Stable release changes
 
