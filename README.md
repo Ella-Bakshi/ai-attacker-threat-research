@@ -1,6 +1,6 @@
 # AI Attacker Threat Research
 
-Research into the abuse of AI offensive frameworks and AI-assisted malware development, with sources, dates, scoped confidence and reproducible static evidence. Snapshot updated **18 December 2026**.
+Research into the abuse of AI offensive frameworks and AI-assisted malware development, with sources, dates, scoped confidence and reproducible static evidence. Snapshot updated **21 December 2026**.
 
 ## IP overview and map
 
@@ -12,13 +12,15 @@ The main CSV contains IP, source-observation timestamp, ASN, hosting/network org
 
 **This is a research inventory, not an automatic block list.** Review the [evidence classes and reliability limits](docs/indicator-reliability.md) before enforcement.
 
-The inventory total counts unique IP addresses across evidence classes. It does not count active AI agents, successful attacks or systems targeting a particular country. The current catalog has **22,876 canonical source records**; the master has **24,132 distinct type/value pairs**, including **3,728 master-only historical values**. These counts include hashes, domains, paths, patterns and multiple source memberships for one IP. They differ from the map's selected unique-IP count.
+The inventory total counts unique IP addresses across evidence classes. It does not count active AI agents, successful attacks or systems targeting a particular country. The current catalog has **22,927 canonical source records**. The master has **24,168 distinct type/value pairs**, including **3,728 master-only historical values**. These counts include hashes, domains, paths, patterns and multiple source memberships for one IP. They differ from the map's selected unique-IP count.
 
 ## Tool index
 
-[**70 project identities and resources**](tools/README.md) · [18 December framework review](tools/2026-12-18-evidence-review.md). The registry separates release history, observed use and unresolved attribution. [Source identification hypotheses](tools/source-identification-hypotheses.json) remain separate from the incident catalog.
+[**70 project identities and resources**](tools/README.md) · [21 December framework review](tools/2026-12-21-evidence-review.md). The registry separates release history, observed use and unresolved attribution. [Source identification hypotheses](tools/source-identification-hypotheses.json) remain separate from the incident catalog.
 
 ## Our findings
+
+Our [21 December comparison](reports/2026/2026-12-21-daily-hunt/README.md) matched four Blackpoint file hashes to Microsoft’s earlier list. Two probe files were new to this catalog. We also checked HarfangLab’s five appendix entries against its article and kept them under a single publisher.
 
 Our [18 December comparison](reports/2026/2026-12-18-daily-hunt/README.md#two-publications-about-the-deutz-updater) reconciled 19 file hashes with 14 filenames in Microsoft’s updater investigation. Four names cover multiple variants. Five file paths reported earlier by Field Effect share filenames with Microsoft’s list.
 
@@ -78,7 +80,9 @@ We also performed [two first-party endpoint observations](research/first-party/R
 
 ## Sourced IOCs
 
-The [18 December review](reports/2026/2026-12-18-daily-hunt/README.md) adds **28 file hashes**, **11 historical traffic sources** confirmed by Apify and **53 contextual records**. The map now covers **12,073 unique IPs**. Apify cautions that traffic may have passed through proxies or compromised hosts. We identified no new command servers.
+The [21 December review](reports/2026/2026-12-21-daily-hunt/README.md) adds **16 incident indicators** and **35 contextual artifacts** from five publishers. Seven addresses are new to the map and two gain additional evidence. The map now covers **12,080 unique IPs**. None of these additions establishes a new command server.
+
+The [18 December review](reports/2026/2026-12-18-daily-hunt/README.md) adds **28 file hashes**, **11 historical traffic sources** confirmed by Apify and **53 contextual records**. The map then covered **12,073 unique IPs**. Apify cautions that traffic may have passed through proxies or compromised hosts. We identified no new command servers.
 
 The [13 December review](reports/2026/2026-12-13-daily-hunt/README.md) adds four incident indicators and four contextual artifacts. One previously passive address now has victim-side incident evidence. Both reviewed addresses were already on the map.
 
@@ -89,9 +93,11 @@ The original main-record cohorts contain **18 ARTEX-associated** and **9 CyberSt
 - [ARTEX incident indicators](frameworks/ARTEX/README.md)
 - [CyberStrikeAI incident indicators](frameworks/CyberStrikeAI/README.md)
 - [Research appendices](research/README.md)
-- [Compact research catalog](data/catalog.csv) and [master union](data/ALL-FOUND-master.csv): 24,132 distinct type/value records across evidence classes, not a count of malicious systems
+- [Compact research catalog](data/catalog.csv) and [master union](data/ALL-FOUND-master.csv): 24,168 distinct type/value records across evidence classes, not a count of malicious systems
 
 ## India-related evidence
+
+[Flare’s 17 December investigation](https://flare.io/learn/resources/blog/lola-ai-agent-storm-3358-artex-driven-bank-intrusions) describes attacks on lenders in India. The operator notes alone cannot verify payments or connect an individual address to an Indian victim. [Scope and timeline](india/README.md).
 
 [CrowdStrike’s 10 December report](https://www.crowdstrike.com/en-us/blog/new-details-vapor-panda-global-artex-campaign/) names Indian mining organizations among VAPOR PANDA’s targets. [TrendAI’s separate investigation](https://www.trendaisecurity.com/en-us/resources-insights/research/tracking-artex-targeting-japan) found records from an Indian gift-card provider. Neither finding identifies an individual India-specific endpoint. [Review and limitations](reports/2026/2026-12-13-daily-hunt/README.md#india-and-regional-reporting).
 
@@ -114,6 +120,10 @@ The separate [India AI campaign supplement](india/additional-ai-campaigns/README
 The [catalog](data/catalog.csv) links each record to its evidence source. Account-only exports and review notes stay private. [Attribution and reuse notice](NOTICE.md)
 
 ## Browse dated reports
+
+### 2026-12-21
+
+- [Hex, HarfangLab, the DEUTZ updater and AWS application evidence](reports/2026/2026-12-21-daily-hunt/README.md) adds 51 records and 36 new distinct values.
 
 ### 2026-12-18
 

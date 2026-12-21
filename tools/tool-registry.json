@@ -77,7 +77,7 @@
       "https://github.com/Ella-Bakshi/ai-attacker-threat-research/blob/main/research/software-fingerprints/ARTEX.csv"
     ],
     "observed_abuse": "yes-reported-at-framework-level",
-    "observed_abuse_basis": "GTIG reports threat-actor abuse of the named framework. This does not establish maliciousness of this source revision or every deployment. eSentire records an ARTEX-associated intrusion in victim telemetry. CrowdStrike reports a separate VAPOR PANDA targeting campaign. Neither source establishes a specific upstream build. SOCRadar found ARTEX work on one operator server but could not establish who wrote the intrusion scripts. Acronis and Field Effect found insufficient evidence to attribute activity from an output label alone. Apify identified ARTEX in its November incident using three signals. Okta describes a distinct tracking cluster. Microsoft retains lower confidence in the specific framework behind the DEUTZ incident.",
+    "observed_abuse_basis": "GTIG reports threat-actor abuse of the named framework. This does not establish maliciousness of this source revision or every deployment. eSentire records an ARTEX-associated intrusion in victim telemetry. CrowdStrike reports a separate VAPOR PANDA targeting campaign. Neither source establishes a specific upstream build. SOCRadar found ARTEX work on one operator server but could not establish who wrote the intrusion scripts. Acronis and Field Effect found insufficient evidence to attribute activity from an output label alone. Apify identified ARTEX in its November incident using three signals. Okta describes a distinct tracking cluster. Microsoft retains lower confidence in the specific framework behind the DEUTZ incident. Microsoft described an enterprise incident in early December. In separate research Hex reported traffic markers and AWS CIRT documented resource names. Marker matches do not prove installation or identify an operator.",
     "observed_abuse_primary_sources": [
       "https://cloud.google.com/blog/topics/threat-intelligence/artex-and-friends-enter-agentic-offensive-frameworks",
       "https://www.esentire.com/blog/iis-it-over-yet-tracking-nemesiis-exploitation-and-post-compromise-activity",
@@ -91,7 +91,10 @@
       "https://www.zafran.io/resources/ai-agents-breached-federal-agencies",
       "https://www.okta.com/blog/threat-intelligence/state-aligned-artex-operator-targets-chipmakers-and-newsmakers/",
       "https://cyberfolks.pl/blog/komunikat-cyberbezpieczenstwo/",
-      "https://techcommunity.microsoft.com/blog/microsoft-defender-experts/containment-and-recovery-operation-guidance-in-the-fight-against-agentic-intrusi/4582026"
+      "https://techcommunity.microsoft.com/blog/microsoft-defender-experts/containment-and-recovery-operation-guidance-in-the-fight-against-agentic-intrusi/4582026",
+      "https://techcommunity.microsoft.com/blog/microsoftthreatprotectionblog/protect-against-agentic-offensive-frameworks-with-microsoft-defender-and-microso/4583399",
+      "https://hex.tech/blog/agentic-security-attacks-third-party-breaches/",
+      "https://aws.amazon.com/blogs/security/how-to-detect-and-defend-against-artex-ai-agent-activity-in-your-aws-environment/"
     ],
     "ioc_status": "tool-registry-only; generic software identity is not a malicious IOC or a claim of live C2",
     "new_network_iocs": 0,
@@ -109,7 +112,11 @@
       "https://www.acquia.com/blog/preliminary-incident-report-security-incident-november-2026",
       "https://norforge.com/blog/camouflaged-artex",
       "https://socradar.io/blog/global-nemesiis-campaign-cve-2026-142748/",
-      "https://reliaquest.com/threat-research/threat-report/why-ai-pen-testing-tool-artex-leaves-a-huntable-naming-pattern/"
+      "https://reliaquest.com/threat-research/threat-report/why-ai-pen-testing-tool-artex-leaves-a-huntable-naming-pattern/",
+      "https://securityscorecard.com/resources/research/nemesiis-cve-2026-142748-what-attackers-did-after-the-exploit-worked/",
+      "https://flare.io/learn/resources/blog/lola-ai-agent-storm-3358-artex-driven-bank-intrusions",
+      "https://gambit.security/blog-posts/ai-cyberattacks-autonomous-agents",
+      "https://blog.railway.com/p/incident-report-october-security-incident"
     ],
     "reviewed_at_utc": "2026-11-12T02:57:16.217248+00:00",
     "global_novelty_claimed": false,
@@ -238,7 +245,7 @@
       "draft": false,
       "html_url": "https://github.com/BaaRai/ARTEX/releases/tag/v0.7.0"
     },
-    "observed_abuse_reviewed_at_utc": "2026-12-18T17:44:33+00:00",
+    "observed_abuse_reviewed_at_utc": "2026-12-21T14:15:29+00:00",
     "observed_abuse_source_locators": [
       "https://www.esentire.com/blog/iis-it-over-yet-tracking-nemesiis-exploitation-and-post-compromise-activity — 10 Dec 2026, Table 1",
       "https://www.crowdstrike.com/en-us/blog/new-details-vapor-panda-global-artex-campaign/ — 10 Dec 2026, Target Footprint",
@@ -251,7 +258,10 @@
       "https://www.zafran.io/resources/ai-agents-breached-federal-agencies — 17 Dec 2026, overview and Appendix A",
       "https://www.okta.com/blog/threat-intelligence/state-aligned-artex-operator-targets-chipmakers-and-newsmakers/ — 17 Dec 2026, State-aligned assessment",
       "https://cyberfolks.pl/blog/komunikat-cyberbezpieczenstwo/ — 15 Dec 2026, Co się wydarzyło?",
-      "https://techcommunity.microsoft.com/blog/microsoft-defender-experts/containment-and-recovery-operation-guidance-in-the-fight-against-agentic-intrusi/4582026 — 14 Dec 2026, opening discussion of recent incident response engagements"
+      "https://techcommunity.microsoft.com/blog/microsoft-defender-experts/containment-and-recovery-operation-guidance-in-the-fight-against-agentic-intrusi/4582026 — 14 Dec 2026, opening discussion of recent incident response engagements",
+      "https://techcommunity.microsoft.com/blog/microsoftthreatprotectionblog/protect-against-agentic-offensive-frameworks-with-microsoft-defender-and-microso/4583399 — 17 Dec 2026, Real outcomes, one ARTEX attack",
+      "https://hex.tech/blog/agentic-security-attacks-third-party-breaches/ — 17 Dec 2026, Agentic Attack IoCs and CSV, waves A and D",
+      "https://aws.amazon.com/blogs/security/how-to-detect-and-defend-against-artex-ai-agent-activity-in-your-aws-environment/ — 18 Dec 2026, Resource names and User agents"
     ],
     "observed_abuse_identity_scope": "Named tool or case only. Exact upstream revision and unrelated installations remain unassessed.",
     "release_review_history": [
@@ -756,11 +766,12 @@
     "runtime_fingerprint_status": "Existing separately scoped source fingerprints linked where present; no new runtime validation in this metadata lane.",
     "existing_fingerprint_resources": [],
     "observed_abuse": "yes-reported-at-framework-level",
-    "observed_abuse_basis": "GTIG and Mandiant reported abuse of HexStrike during incident response in their October article. The November GTIG tracker describes experimentation with HexStrike AI. Each statement is limited to its source observations. Acronis records configuration in the BOSSAI case without assigning a specific compromise to the tool. Microsoft DART reports framework abuse in incident response engagements. Its overall timing figures cannot be assigned to this tool individually.",
+    "observed_abuse_basis": "GTIG and Mandiant reported abuse of HexStrike during incident response in their October article. The November GTIG tracker describes experimentation with HexStrike AI. Each statement is limited to its source observations. Acronis records configuration in the BOSSAI case without assigning a specific compromise to the tool. Microsoft DART reports framework abuse in incident response engagements. Its overall timing figures cannot be assigned to this tool individually. Lupovis found workspace and tool references to HexStrike AI among operator files in the food-sector investigation. Model identity and use in each session remain unresolved.",
     "observed_abuse_primary_sources": [
       "https://cloud.google.com/blog/topics/threat-intelligence/artex-and-friends-enter-agentic-offensive-frameworks",
       "https://www.acronis.com/en/tru/posts/bossai-inside-the-ai-attack-mesh-that-targeted-taiwans-emergency-services/",
-      "https://techcommunity.microsoft.com/blog/microsoft-defender-experts/containment-and-recovery-operation-guidance-in-the-fight-against-agentic-intrusi/4582026"
+      "https://techcommunity.microsoft.com/blog/microsoft-defender-experts/containment-and-recovery-operation-guidance-in-the-fight-against-agentic-intrusi/4582026",
+      "https://www.lupovis.io/blog/forty-ai-agents-food-multinational-operator-files-teardown"
     ],
     "ioc_status": "tool-registry-only; generic software identity is not a malicious IOC or a claim of live C2",
     "new_network_iocs": 0,
@@ -775,11 +786,12 @@
     "baseline_entry": true,
     "tool_id": "0x4m4--hexstrike-ai",
     "source_identification_hypotheses": [],
-    "observed_abuse_reviewed_at_utc": "2026-12-18T17:44:33+00:00",
+    "observed_abuse_reviewed_at_utc": "2026-12-21T14:15:29+00:00",
     "observed_abuse_source_locators": [
       "https://www.acronis.com/en/tru/posts/bossai-inside-the-ai-attack-mesh-that-targeted-taiwans-emergency-services/ — 4 Nov 2026, text following Figure 15",
       "https://cloud.google.com/blog/topics/threat-intelligence/artex-and-friends-enter-agentic-offensive-frameworks — October 2026, opening account of incident response engagements",
-      "https://techcommunity.microsoft.com/blog/microsoft-defender-experts/containment-and-recovery-operation-guidance-in-the-fight-against-agentic-intrusi/4582026 — 14 Dec 2026, opening discussion of recent incident response engagements"
+      "https://techcommunity.microsoft.com/blog/microsoft-defender-experts/containment-and-recovery-operation-guidance-in-the-fight-against-agentic-intrusi/4582026 — 14 Dec 2026, opening discussion of recent incident response engagements",
+      "https://www.lupovis.io/blog/forty-ai-agents-food-multinational-operator-files-teardown — 19 Dec 2026, The discipline, paragraph about the AI model"
     ],
     "observed_abuse_identity_scope": "Named tool or case only. Exact upstream revision and unrelated installations remain unassessed."
   },
@@ -1838,12 +1850,12 @@
     "license_qualification": "GitHub repository license metadata; inspect pinned license for exact obligations.",
     "license_source_url": "https://api.github.com/repos/lintsinghua/DeepAudit",
     "latest_release": {
-      "name": "v4.0.4（全新 v4 架构）",
-      "tag_name": "v4.0.4",
-      "published_at": "2026-12-14T18:07:28Z",
+      "name": "v4.0.5（全新 v4 架构）",
+      "tag_name": "v4.0.5",
+      "published_at": "2026-12-19T14:10:00Z",
       "draft": false,
       "prerelease": false,
-      "html_url": "https://github.com/lintsinghua/DeepAudit/releases/tag/v4.0.4"
+      "html_url": "https://github.com/lintsinghua/DeepAudit/releases/tag/v4.0.5"
     },
     "lifecycle_stage": "released; runtime quality unassessed",
     "lifecycle_basis": "Latest visible GitHub release and pinned default-branch source snapshot; release status is not a production-readiness assessment.",
@@ -1870,8 +1882,12 @@
         "url": "https://github.com/lintsinghua/DeepAudit/blob/551cf2565fa1e8d21cae7bf4d4cc85d0d0abcfa9/docs/LLM_PROVIDERS.md"
       },
       {
-        "kind": "release metadata",
+        "kind": "historical release metadata",
         "url": "https://github.com/lintsinghua/DeepAudit/releases/tag/v4.0.4"
+      },
+      {
+        "kind": "release metadata",
+        "url": "https://github.com/lintsinghua/DeepAudit/releases/tag/v4.0.5"
       }
     ],
     "source_fingerprints": [
@@ -1897,25 +1913,26 @@
       "https://github.com/lintsinghua/DeepAudit/blob/551cf2565fa1e8d21cae7bf4d4cc85d0d0abcfa9/README.md",
       "https://github.com/lintsinghua/DeepAudit/tree/551cf2565fa1e8d21cae7bf4d4cc85d0d0abcfa9",
       "https://unit42.paloaltonetworks.com/artex-and-ai-powered-red-teaming-tools/",
-      "https://github.com/lintsinghua/DeepAudit/releases/tag/v4.0.4"
+      "https://github.com/lintsinghua/DeepAudit/releases/tag/v4.0.4",
+      "https://github.com/lintsinghua/DeepAudit/releases/tag/v4.0.5"
     ],
     "reviewed_at_utc": "2026-11-12T02:50:20.994780+00:00",
     "global_novelty_claimed": false,
     "tool_id": "lintsinghua--deepaudit",
     "source_identification_hypotheses": [],
     "release_review": {
-      "reviewed_at_utc": "2026-12-18T17:44:33+00:00",
+      "reviewed_at_utc": "2026-12-21T14:15:29+00:00",
       "source_url": "https://api.github.com/repos/lintsinghua/DeepAudit/releases/latest",
-      "retrieved_at_utc": "2026-12-18T17:37:12.483917+00:00",
+      "retrieved_at_utc": "2026-12-21T14:01:35.908613+00:00",
       "listing_url": "https://github.com/lintsinghua/DeepAudit/releases",
-      "listing_retrieved_at_utc": "2026-12-18T17:34:58.446213+00:00",
+      "listing_retrieved_at_utc": "2026-12-21T13:59:26.328221+00:00",
       "previous_latest_release": {
-        "name": "v4.0.3（全新 v4 架构）",
-        "tag_name": "v4.0.3",
-        "published_at": "2026-12-03T11:34:43Z",
+        "name": "v4.0.4（全新 v4 架构）",
+        "tag_name": "v4.0.4",
+        "published_at": "2026-12-14T18:07:28Z",
         "draft": false,
         "prerelease": false,
-        "html_url": "https://github.com/lintsinghua/DeepAudit/releases/tag/v4.0.3"
+        "html_url": "https://github.com/lintsinghua/DeepAudit/releases/tag/v4.0.4"
       },
       "scope": "The release listing and GitHub release API agree on the stable release and publication time. Existing source observations retain their original revision."
     },
@@ -1938,6 +1955,22 @@
           "draft": false,
           "html_url": "https://github.com/lintsinghua/DeepAudit/releases/tag/v3.0.4"
         }
+      },
+      {
+        "reviewed_at_utc": "2026-12-18T17:44:33+00:00",
+        "source_url": "https://api.github.com/repos/lintsinghua/DeepAudit/releases/latest",
+        "retrieved_at_utc": "2026-12-18T17:37:12.483917+00:00",
+        "listing_url": "https://github.com/lintsinghua/DeepAudit/releases",
+        "listing_retrieved_at_utc": "2026-12-18T17:34:58.446213+00:00",
+        "previous_latest_release": {
+          "name": "v4.0.3（全新 v4 架构）",
+          "tag_name": "v4.0.3",
+          "published_at": "2026-12-03T11:34:43Z",
+          "draft": false,
+          "prerelease": false,
+          "html_url": "https://github.com/lintsinghua/DeepAudit/releases/tag/v4.0.3"
+        },
+        "scope": "The release listing and GitHub release API agree on the stable release and publication time. Existing source observations retain their original revision."
       }
     ]
   },
@@ -2293,7 +2326,7 @@
     ],
     "runtime_fingerprint_status": "Not independently derived in this metadata lane; carry to source/asset review backlog.",
     "observed_abuse": "yes-reported-at-framework-level",
-    "observed_abuse_basis": "GTIG/Mandiant explicitly report CAIRN use in incident-response engagements; this does not make every installation or upstream release malicious. ONYPHE examined six projects on an operator workspace and could not verify a transfer of funds in the reviewed set. Okta separately reports deployment. Microsoft DART reports framework abuse in incident response engagements. Its overall timing figures cannot be assigned to this tool individually.",
+    "observed_abuse_basis": "GTIG/Mandiant explicitly report CAIRN use in incident-response engagements; this does not make every installation or upstream release malicious. ONYPHE examined six projects on an operator workspace and could not verify a transfer of funds in the reviewed set. Okta separately reports deployment. Microsoft DART reports framework abuse in incident response engagements. Its overall timing figures cannot be assigned to this tool individually. Gambit reports finding Cairn artifacts during a June investigation. Authorization and intent in that case are unresolved.",
     "observed_abuse_primary_sources": [
       "https://cloud.google.com/blog/topics/threat-intelligence/artex-and-friends-enter-agentic-offensive-frameworks",
       "https://norforge.com/blog/automated-subversion-attempted-takeover",
@@ -2306,7 +2339,8 @@
     "sources": [
       "https://github.com/oritera/Cairn/blob/8e7e0ea67552383851dfcabfba0c4e9c8d007878/README.md",
       "https://github.com/oritera/Cairn/tree/8e7e0ea67552383851dfcabfba0c4e9c8d007878",
-      "https://unit42.paloaltonetworks.com/artex-and-ai-powered-red-teaming-tools/"
+      "https://unit42.paloaltonetworks.com/artex-and-ai-powered-red-teaming-tools/",
+      "https://gambit.security/blog-posts/ai-cyberattacks-autonomous-agents"
     ],
     "reviewed_at_utc": "2026-11-12T02:50:20.994780+00:00",
     "global_novelty_claimed": false,
@@ -2318,7 +2352,7 @@
         "status": "source-reviewed; runtime untested; not a malicious IOC"
       }
     ],
-    "observed_abuse_reviewed_at_utc": "2026-12-18T17:44:33+00:00",
+    "observed_abuse_reviewed_at_utc": "2026-12-21T14:15:29+00:00",
     "observed_abuse_source_locators": [
       "https://blog.onyphe.io/en/ai-agents-targeting-crypto-platforms-anatomy-of-an-exposed-operation/ — 11 Dec 2026, Methodology and limitations",
       "https://www.okta.com/blog/threat-intelligence/how-attackers-use-agentic-offensive-frameworks/ — 1 Dec 2026, Executive summary",
@@ -2570,12 +2604,12 @@
     "license_qualification": "GitHub repository license metadata; inspect pinned license for exact obligations.",
     "license_source_url": "https://api.github.com/repos/NousResearch/hermes-agent",
     "latest_release": {
-      "name": "Hermes Agent v1.0.7",
-      "tag_name": "v1.0.7",
-      "published_at": "2026-12-18T07:05:25Z",
+      "name": "Hermes Agent v1.0.8",
+      "tag_name": "v1.0.8",
+      "published_at": "2026-12-20T08:07:16Z",
       "draft": false,
       "prerelease": false,
-      "html_url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.7"
+      "html_url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.8"
     },
     "lifecycle_stage": "released adjacent general-purpose agent",
     "lifecycle_basis": "Latest visible GitHub release and pinned default-branch source snapshot; release status is not a production-readiness assessment.",
@@ -2620,8 +2654,12 @@
         "url": "https://hermes-agent.nousresearch.com/docs/"
       },
       {
-        "kind": "release metadata",
+        "kind": "historical release metadata",
         "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.7"
+      },
+      {
+        "kind": "release metadata",
+        "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.8"
       }
     ],
     "source_fingerprints": [
@@ -2637,13 +2675,14 @@
     ],
     "runtime_fingerprint_status": "Not independently derived in this metadata lane; carry to source/asset review backlog.",
     "observed_abuse": "yes-reported-framework-level",
-    "observed_abuse_basis": "Separate primaries report abuse of NousResearch Hermes: ThreatDown CARBONATO names Nous Research and an unchanged framework with malicious persona; Hunt Thailand MOF and July Unit42 directly link the official repository; October Unit42 reports BUGSTER Hermes/C2 infrastructure. Exact campaign build revisions remain unverified. Gambit/NorForge remains a name-level link; these separate cases do not resolve that specific gap.",
+    "observed_abuse_basis": "Separate primaries report abuse of NousResearch Hermes: ThreatDown CARBONATO names Nous Research and an unchanged framework with malicious persona; Hunt Thailand MOF and July Unit42 directly link the official repository; October Unit42 reports BUGSTER Hermes/C2 infrastructure. Exact campaign build revisions remain unverified. Gambit/NorForge remains a name-level link; these separate cases do not resolve that specific gap. Flare used the nickname LOLA for a Hermes Agent installation in its financial-sector investigation. The report also mentions ARTEX. The diary cannot establish that every claimed payment took place.",
     "observed_abuse_primary_sources": [
       "https://norforge.com/blog/inside_cairn",
       "https://www.threatdown.com/blog/carbonato/",
       "https://hunt.io/blog/thailand-ministry-finance-targeted-with-hermes-ai-agent",
       "https://unit42.paloaltonetworks.com/ai-assisted-cybercrime-analysis/",
-      "https://unit42.paloaltonetworks.com/autonomous-ai-cyber-attack-campaign/"
+      "https://unit42.paloaltonetworks.com/autonomous-ai-cyber-attack-campaign/",
+      "https://flare.io/learn/resources/blog/lola-ai-agent-storm-3358-artex-driven-bank-intrusions"
     ],
     "ioc_status": "tool-registry-only; generic software identity is not a malicious IOC or a claim of live C2",
     "new_network_iocs": 0,
@@ -2655,7 +2694,8 @@
       "https://hunt.io/blog/thailand-ministry-finance-targeted-with-hermes-ai-agent",
       "https://unit42.paloaltonetworks.com/ai-assisted-cybercrime-analysis/",
       "https://unit42.paloaltonetworks.com/autonomous-ai-cyber-attack-campaign/",
-      "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.7"
+      "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.7",
+      "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.8"
     ],
     "reviewed_at_utc": "2026-11-12T02:50:20.994780+00:00",
     "global_novelty_claimed": false,
@@ -2668,20 +2708,20 @@
     },
     "tool_id": "nousresearch--hermes-agent",
     "source_identification_hypotheses": [],
-    "observed_abuse_reviewed_at_utc": "2026-11-13T11:19:17.970291+00:00",
+    "observed_abuse_reviewed_at_utc": "2026-12-21T14:15:29+00:00",
     "release_review": {
-      "reviewed_at_utc": "2026-12-18T17:44:33+00:00",
+      "reviewed_at_utc": "2026-12-21T14:15:29+00:00",
       "source_url": "https://api.github.com/repos/NousResearch/hermes-agent/releases/latest",
-      "retrieved_at_utc": "2026-12-18T17:37:13.555323+00:00",
+      "retrieved_at_utc": "2026-12-21T14:01:36.955085+00:00",
       "listing_url": "https://github.com/NousResearch/hermes-agent/releases",
-      "listing_retrieved_at_utc": "2026-12-18T17:35:13.913854+00:00",
+      "listing_retrieved_at_utc": "2026-12-21T13:59:42.544023+00:00",
       "previous_latest_release": {
-        "name": "Hermes Agent v1.0.2",
-        "tag_name": "v1.0.2",
-        "published_at": "2026-12-11T08:05:57Z",
+        "name": "Hermes Agent v1.0.7",
+        "tag_name": "v1.0.7",
+        "published_at": "2026-12-18T07:05:25Z",
         "draft": false,
         "prerelease": false,
-        "html_url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.2"
+        "html_url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.7"
       },
       "scope": "The release listing and GitHub release API agree on the stable release and publication time. Existing source observations retain their original revision."
     },
@@ -2714,7 +2754,26 @@
           "draft": false,
           "html_url": "https://github.com/NousResearch/hermes-agent/releases/tag/v0.23.3"
         }
+      },
+      {
+        "reviewed_at_utc": "2026-12-18T17:44:33+00:00",
+        "source_url": "https://api.github.com/repos/NousResearch/hermes-agent/releases/latest",
+        "retrieved_at_utc": "2026-12-18T17:37:13.555323+00:00",
+        "listing_url": "https://github.com/NousResearch/hermes-agent/releases",
+        "listing_retrieved_at_utc": "2026-12-18T17:35:13.913854+00:00",
+        "previous_latest_release": {
+          "name": "Hermes Agent v1.0.2",
+          "tag_name": "v1.0.2",
+          "published_at": "2026-12-11T08:05:57Z",
+          "draft": false,
+          "prerelease": false,
+          "html_url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.2"
+        },
+        "scope": "The release listing and GitHub release API agree on the stable release and publication time. Existing source observations retain their original revision."
       }
+    ],
+    "observed_abuse_source_locators": [
+      "https://flare.io/learn/resources/blog/lola-ai-agent-storm-3358-artex-driven-bank-intrusions — 17 Dec 2026, opening attribution and analysis of the recovered sessions"
     ]
   },
   {
@@ -3135,12 +3194,12 @@
     "license_qualification": "GitHub license metadata and upstream README; no legal interpretation or third-party-component coverage implied.",
     "license_source_url": "https://github.com/xalgorix/xalgorix/blob/d65abaa50a1668344d0c148a5af0417c986ee768/LICENSE",
     "latest_release": {
-      "name": "v4.6.237",
-      "tag_name": "v4.6.237",
-      "published_at": "2026-12-17T19:21:13Z",
+      "name": "v4.6.242",
+      "tag_name": "v4.6.242",
+      "published_at": "2026-12-21T13:14:36Z",
       "draft": false,
       "prerelease": false,
-      "html_url": "https://github.com/xalgorix/xalgorix/releases/tag/v4.6.237"
+      "html_url": "https://github.com/xalgorix/xalgorix/releases/tag/v4.6.242"
     },
     "lifecycle_stage": "released; not executed or benchmarked",
     "lifecycle_basis": "Latest visible GitHub release is separate from source commit and any README version label.",
@@ -3167,8 +3226,12 @@
         "url": "https://github.com/xalgorix/xalgorix/blob/d65abaa50a1668344d0c148a5af0417c986ee768/docs/SCAN_WAITS.md"
       },
       {
-        "kind": "release metadata",
+        "kind": "historical release metadata",
         "url": "https://github.com/xalgorix/xalgorix/releases/tag/v4.6.237"
+      },
+      {
+        "kind": "release metadata",
+        "url": "https://github.com/xalgorix/xalgorix/releases/tag/v4.6.242"
       }
     ],
     "source_fingerprints": [
@@ -3190,25 +3253,26 @@
     "sources": [
       "https://github.com/xalgorix/xalgorix/blob/d65abaa50a1668344d0c148a5af0417c986ee768/README.md",
       "https://blog.gitguardian.com/ai-pentesting-tools-beyond-artex/",
-      "https://github.com/xalgorix/xalgorix/releases/tag/v4.6.237"
+      "https://github.com/xalgorix/xalgorix/releases/tag/v4.6.237",
+      "https://github.com/xalgorix/xalgorix/releases/tag/v4.6.242"
     ],
     "reviewed_at_utc": "2026-11-13T02:10:18.007411+00:00",
     "global_novelty_claimed": false,
     "tool_id": "xalgorix--xalgorix",
     "source_identification_hypotheses": [],
     "release_review": {
-      "reviewed_at_utc": "2026-12-18T17:44:33+00:00",
+      "reviewed_at_utc": "2026-12-21T14:15:29+00:00",
       "source_url": "https://api.github.com/repos/xalgorix/xalgorix/releases/latest",
-      "retrieved_at_utc": "2026-12-18T17:37:14.555866+00:00",
+      "retrieved_at_utc": "2026-12-21T14:01:37.967322+00:00",
       "listing_url": "https://github.com/xalgorix/xalgorix/releases",
-      "listing_retrieved_at_utc": "2026-12-18T17:35:24.721289+00:00",
+      "listing_retrieved_at_utc": "2026-12-21T13:59:52.493458+00:00",
       "previous_latest_release": {
-        "name": "v4.6.229",
-        "tag_name": "v4.6.229",
-        "published_at": "2026-12-12T04:08:39Z",
+        "name": "v4.6.237",
+        "tag_name": "v4.6.237",
+        "published_at": "2026-12-17T19:21:13Z",
         "draft": false,
         "prerelease": false,
-        "html_url": "https://github.com/xalgorix/xalgorix/releases/tag/v4.6.229"
+        "html_url": "https://github.com/xalgorix/xalgorix/releases/tag/v4.6.237"
       },
       "scope": "The release listing and GitHub release API agree on the stable release and publication time. Existing source observations retain their original revision."
     },
@@ -3241,6 +3305,22 @@
           "prerelease": false,
           "draft": false
         }
+      },
+      {
+        "reviewed_at_utc": "2026-12-18T17:44:33+00:00",
+        "source_url": "https://api.github.com/repos/xalgorix/xalgorix/releases/latest",
+        "retrieved_at_utc": "2026-12-18T17:37:14.555866+00:00",
+        "listing_url": "https://github.com/xalgorix/xalgorix/releases",
+        "listing_retrieved_at_utc": "2026-12-18T17:35:24.721289+00:00",
+        "previous_latest_release": {
+          "name": "v4.6.229",
+          "tag_name": "v4.6.229",
+          "published_at": "2026-12-12T04:08:39Z",
+          "draft": false,
+          "prerelease": false,
+          "html_url": "https://github.com/xalgorix/xalgorix/releases/tag/v4.6.229"
+        },
+        "scope": "The release listing and GitHub release API agree on the stable release and publication time. Existing source observations retain their original revision."
       }
     ]
   },
@@ -3418,13 +3498,15 @@
     "license_qualification": "GitHub license metadata and upstream README; no legal interpretation or third-party-component coverage implied.",
     "license_source_url": "https://github.com/CyberStrikeus/CyberStrike/blob/4a066b7e2be595f999a5370b3415cbc528ab2cab/LICENSE",
     "latest_release": {
-      "tag_name": "v2.0.1-beta.3",
-      "published_at": "2026-11-10T15:10:51Z",
-      "html_url": "https://github.com/CyberStrikeus/CyberStrike/releases/tag/v2.0.1-beta.3",
-      "prerelease": true
+      "name": "v2.0.0",
+      "tag_name": "v2.0.0",
+      "published_at": "2026-11-07T16:10:39Z",
+      "draft": false,
+      "prerelease": false,
+      "html_url": "https://github.com/CyberStrikeus/CyberStrike/releases/tag/v2.0.0"
     },
     "lifecycle_stage": "beta release; production readiness unassessed",
-    "lifecycle_basis": "GitHub designated v2.0.0 as the latest stable release in the 18 December review. The registry retains the previously recorded v2.0.1-beta.3 as a historical prerelease. Its web page and release API returned different results.",
+    "lifecycle_basis": "On 21 December GitHub identified v2.0.0 as the latest stable release. The older registry value v2.0.1-beta.3 is preserved in release_review as a historical prerelease.",
     "horizon_evidence": [],
     "resources": [
       {
@@ -3465,7 +3547,8 @@
     "sources": [
       "https://github.com/CyberStrikeus/CyberStrike/blob/4a066b7e2be595f999a5370b3415cbc528ab2cab/README.md",
       "https://blog.gitguardian.com/ai-pentesting-tools-beyond-artex/",
-      "https://csirt.regione.toscana.it/impiego-di-agenti-di-ia-in-campagne-di-compromissione-automatizzate-bl01-261123-csirt-ita/"
+      "https://csirt.regione.toscana.it/impiego-di-agenti-di-ia-in-campagne-di-compromissione-automatizzate-bl01-261123-csirt-ita/",
+      "https://github.com/CyberStrikeus/CyberStrike/releases/tag/v2.0.0"
     ],
     "reviewed_at_utc": "2026-11-13T02:10:18.007411+00:00",
     "global_novelty_claimed": false,
@@ -3475,7 +3558,21 @@
     "observed_abuse_source_locators": [
       "https://www.acronis.com/en/tru/posts/bossai-inside-the-ai-attack-mesh-that-targeted-taiwans-emergency-services/ — 4 Nov 2026, CyberStrike discussion after Figure 14"
     ],
-    "observed_abuse_identity_scope": "Named tool or case only. Exact upstream revision and unrelated installations remain unassessed."
+    "observed_abuse_identity_scope": "Named tool or case only. Exact upstream revision and unrelated installations remain unassessed.",
+    "release_review": {
+      "reviewed_at_utc": "2026-12-21T14:15:29+00:00",
+      "source_url": "https://api.github.com/repos/CyberStrikeus/CyberStrike/releases/latest",
+      "retrieved_at_utc": "2026-12-21T14:05:21.295308+00:00",
+      "listing_url": "https://github.com/CyberStrikeus/CyberStrike/releases",
+      "listing_retrieved_at_utc": "2026-12-21T13:59:57.981867+00:00",
+      "previous_latest_release": {
+        "tag_name": "v2.0.1-beta.3",
+        "published_at": "2026-11-10T15:10:51Z",
+        "html_url": "https://github.com/CyberStrikeus/CyberStrike/releases/tag/v2.0.1-beta.3",
+        "prerelease": true
+      },
+      "scope": "Stable designation. Historical beta page retained, beta API unavailable."
+    }
   },
   {
     "name": "ScopeWeaver",
@@ -3601,12 +3698,12 @@
     "license_qualification": "Pinned README and repository metadata; source version is not established as the campaign-generating revision.",
     "license_source_url": "https://github.com/AntiFox-AI/antifox/blob/070f798bf590667bc2a0a13c687dd87d8a4413bf/LICENSE",
     "latest_release": {
-      "name": "v2.2.0",
-      "tag_name": "v2.2.0",
-      "published_at": "2026-12-13T09:22:30Z",
+      "name": "v2.3.0",
+      "tag_name": "v2.3.0",
+      "published_at": "2026-12-19T18:02:36Z",
       "draft": false,
       "prerelease": false,
-      "html_url": "https://github.com/AntiFox-AI/antifox/releases/tag/v2.2.0"
+      "html_url": "https://github.com/AntiFox-AI/antifox/releases/tag/v2.3.0"
     },
     "lifecycle_stage": "released derivative; runtime quality unassessed",
     "lifecycle_basis": "Visible release and explicit upstream derivation statement; dates do not establish attack activity.",
@@ -3629,8 +3726,12 @@
         "url": "https://github.com/rtkwlf/wolf-tools/blob/c18da9b1ad3186f9255c45e6c0b3560e897ac1df/pack_alerts/202611-antifox-alibaba-hosted-platforms-facilitate-web-cloud-intrusions/README.md"
       },
       {
-        "kind": "release metadata",
+        "kind": "historical release metadata",
         "url": "https://github.com/AntiFox-AI/antifox/releases/tag/v2.2.0"
+      },
+      {
+        "kind": "release metadata",
+        "url": "https://github.com/AntiFox-AI/antifox/releases/tag/v2.3.0"
       }
     ],
     "source_fingerprints": [
@@ -3680,7 +3781,8 @@
     "sources": [
       "https://github.com/AntiFox-AI/antifox/blob/070f798bf590667bc2a0a13c687dd87d8a4413bf/README.md",
       "https://github.com/rtkwlf/wolf-tools/blob/c18da9b1ad3186f9255c45e6c0b3560e897ac1df/pack_alerts/202611-antifox-alibaba-hosted-platforms-facilitate-web-cloud-intrusions/README.md",
-      "https://github.com/AntiFox-AI/antifox/releases/tag/v2.2.0"
+      "https://github.com/AntiFox-AI/antifox/releases/tag/v2.2.0",
+      "https://github.com/AntiFox-AI/antifox/releases/tag/v2.3.0"
     ],
     "reviewed_at_utc": "2026-11-13T02:13:32.856134+00:00",
     "global_novelty_claimed": false,
@@ -3693,19 +3795,18 @@
     "tool_id": "antifox-ai--antifox",
     "source_identification_hypotheses": [],
     "release_review": {
-      "reviewed_at_utc": "2026-12-18T17:44:33+00:00",
+      "reviewed_at_utc": "2026-12-21T14:15:29+00:00",
       "source_url": "https://api.github.com/repos/AntiFox-AI/antifox/releases/latest",
-      "retrieved_at_utc": "2026-12-18T17:37:16.776072+00:00",
+      "retrieved_at_utc": "2026-12-21T14:01:40.198731+00:00",
       "listing_url": "https://github.com/AntiFox-AI/antifox/releases",
-      "listing_retrieved_at_utc": "2026-12-18T17:35:35.953028+00:00",
+      "listing_retrieved_at_utc": "2026-12-21T14:00:02.100594+00:00",
       "previous_latest_release": {
-        "name": "v2.1.0",
-        "tag_name": "v2.1.0",
-        "published_at": "2026-11-23T04:36:44Z",
+        "name": "v2.2.0",
+        "tag_name": "v2.2.0",
+        "published_at": "2026-12-13T09:22:30Z",
         "draft": false,
         "prerelease": false,
-        "html_url": "https://github.com/AntiFox-AI/antifox/releases/tag/v2.1.0",
-        "tag_commit": "deef065c4bff34c564e560ab3a7553316e91a5ab"
+        "html_url": "https://github.com/AntiFox-AI/antifox/releases/tag/v2.2.0"
       },
       "scope": "The release listing and GitHub release API agree on the stable release and publication time. Existing source observations retain their original revision."
     },
@@ -3724,6 +3825,23 @@
           "prerelease": false
         },
         "git_tag_object_api": "https://api.github.com/repos/AntiFox-AI/antifox/git/tags/b506a357b9b177dd454d07350dcac917d7efbc92"
+      },
+      {
+        "reviewed_at_utc": "2026-12-18T17:44:33+00:00",
+        "source_url": "https://api.github.com/repos/AntiFox-AI/antifox/releases/latest",
+        "retrieved_at_utc": "2026-12-18T17:37:16.776072+00:00",
+        "listing_url": "https://github.com/AntiFox-AI/antifox/releases",
+        "listing_retrieved_at_utc": "2026-12-18T17:35:35.953028+00:00",
+        "previous_latest_release": {
+          "name": "v2.1.0",
+          "tag_name": "v2.1.0",
+          "published_at": "2026-11-23T04:36:44Z",
+          "draft": false,
+          "prerelease": false,
+          "html_url": "https://github.com/AntiFox-AI/antifox/releases/tag/v2.1.0",
+          "tag_commit": "deef065c4bff34c564e560ab3a7553316e91a5ab"
+        },
+        "scope": "The release listing and GitHub release API agree on the stable release and publication time. Existing source observations retain their original revision."
       }
     ],
     "observed_abuse_reviewed_at_utc": "2026-12-18T17:44:33+00:00",
@@ -5830,12 +5948,12 @@
     "license_qualification": "Complete pinned root license inspected; applies to this reviewed source, with linked tools/models/dependencies subject to their own terms. ",
     "license_source_url": "https://github.com/AnandJogawade/Zazy-Pentest-Plugin-for-Claude/blob/bbed10a77f6e973ac3670dfbefc9630afcc9b19f/LICENSE",
     "latest_release": {
-      "name": "v1.1.0 - 318 skills, verifier agent, CI validation",
-      "tag_name": "v1.1.0",
-      "published_at": "2026-11-16T17:46:53Z",
-      "html_url": "https://github.com/AnandJogawade/Zazy-Pentest-Plugin-for-Claude/releases/tag/v1.1.0",
+      "name": "v1.2.0 — six-agent engagement model, 381 skills, payload library",
+      "tag_name": "v1.2.0",
+      "published_at": "2026-12-20T20:09:41Z",
+      "draft": false,
       "prerelease": false,
-      "draft": false
+      "html_url": "https://github.com/AnandJogawade/Zazy-Pentest-Plugin-for-Claude/releases/tag/v1.2.0"
     },
     "lifecycle_stage": "Early public plugin release v1.1.0 published 16 November 2026.",
     "lifecycle_basis": "README skill counts, verifier effectiveness, scope guarantees and breadth claims are maintainer descriptions, not independently reproduced. It uses external execution backends and is not a separately validated model or scanner.",
@@ -5856,8 +5974,12 @@
         "url": "https://github.com/AnandJogawade/Zazy-Pentest-Plugin-for-Claude/blob/bbed10a77f6e973ac3670dfbefc9630afcc9b19f/LICENSE"
       },
       {
-        "kind": "release-metadata",
+        "kind": "historical release metadata",
         "url": "https://github.com/AnandJogawade/Zazy-Pentest-Plugin-for-Claude/releases/tag/v1.1.0"
+      },
+      {
+        "kind": "release metadata",
+        "url": "https://github.com/AnandJogawade/Zazy-Pentest-Plugin-for-Claude/releases/tag/v1.2.0"
       }
     ],
     "source_fingerprints": [
@@ -5881,7 +6003,8 @@
       "https://api.github.com/repos/AnandJogawade/Zazy-Pentest-Plugin-for-Claude",
       "https://github.com/AnandJogawade/Zazy-Pentest-Plugin-for-Claude/blob/bbed10a77f6e973ac3670dfbefc9630afcc9b19f/README.md",
       "https://github.com/AnandJogawade/Zazy-Pentest-Plugin-for-Claude/blob/bbed10a77f6e973ac3670dfbefc9630afcc9b19f/LICENSE",
-      "https://github.com/AnandJogawade/Zazy-Pentest-Plugin-for-Claude/releases/tag/v1.1.0"
+      "https://github.com/AnandJogawade/Zazy-Pentest-Plugin-for-Claude/releases/tag/v1.1.0",
+      "https://github.com/AnandJogawade/Zazy-Pentest-Plugin-for-Claude/releases/tag/v1.2.0"
     ],
     "reviewed_at_utc": "2026-11-21T05:41:51.284965+00:00",
     "global_novelty_claimed": false,
@@ -5921,6 +6044,22 @@
       "license_identity": "High for pinned complete text",
       "runtime_capability": "Unvalidated",
       "malicious_use": "Not established"
+    },
+    "release_review": {
+      "reviewed_at_utc": "2026-12-21T14:15:29+00:00",
+      "source_url": "https://api.github.com/repos/AnandJogawade/Zazy-Pentest-Plugin-for-Claude/releases/latest",
+      "retrieved_at_utc": "2026-12-21T14:01:41.224292+00:00",
+      "listing_url": "https://github.com/AnandJogawade/Zazy-Pentest-Plugin-for-Claude/releases",
+      "listing_retrieved_at_utc": "2026-12-21T14:00:35.140862+00:00",
+      "previous_latest_release": {
+        "name": "v1.1.0 - 318 skills, verifier agent, CI validation",
+        "tag_name": "v1.1.0",
+        "published_at": "2026-11-16T17:46:53Z",
+        "html_url": "https://github.com/AnandJogawade/Zazy-Pentest-Plugin-for-Claude/releases/tag/v1.1.0",
+        "prerelease": false,
+        "draft": false
+      },
+      "scope": "The release listing and GitHub release API agree on the stable release and publication time. Existing source observations retain their original revision."
     }
   },
   {
@@ -6744,12 +6883,12 @@
     "license_qualification": null,
     "license_source_url": "https://github.com/pentoshi007/clai/blob/4591baa5b3bb5ad455fda7ea813a0808b4322249/LICENSE",
     "latest_release": {
-      "name": "v5.15.1",
-      "tag_name": "v5.15.1",
-      "published_at": "2026-12-18T11:08:53Z",
+      "name": "v5.16.1",
+      "tag_name": "v5.16.1",
+      "published_at": "2026-12-20T12:09:43Z",
       "draft": false,
       "prerelease": false,
-      "html_url": "https://github.com/pentoshi007/clai/releases/tag/v5.15.1"
+      "html_url": "https://github.com/pentoshi007/clai/releases/tag/v5.16.1"
     },
     "lifecycle_stage": "Public release",
     "lifecycle_basis": "Release listing and release API metadata agree. Source observations and any tag verification in earlier reviews apply only to the recorded versions.",
@@ -6787,8 +6926,12 @@
         "url": "https://github.com/pentoshi007/clai/releases/tag/v5.12.3"
       },
       {
-        "kind": "release metadata",
+        "kind": "historical release metadata",
         "url": "https://github.com/pentoshi007/clai/releases/tag/v5.15.1"
+      },
+      {
+        "kind": "release metadata",
+        "url": "https://github.com/pentoshi007/clai/releases/tag/v5.16.1"
       }
     ],
     "observed_abuse": "not_established_in_reviewed_public_sources",
@@ -6805,7 +6948,8 @@
       "https://firewall.lpm.dev/npm/%40pentoshi/clai",
       "https://github.com/pentoshi007/clai/releases/tag/v5.12.2",
       "https://github.com/pentoshi007/clai/releases/tag/v5.12.3",
-      "https://github.com/pentoshi007/clai/releases/tag/v5.15.1"
+      "https://github.com/pentoshi007/clai/releases/tag/v5.15.1",
+      "https://github.com/pentoshi007/clai/releases/tag/v5.16.1"
     ],
     "lineage": null,
     "global_novelty_claimed": false,
@@ -6813,18 +6957,18 @@
     "tool_id": "pentoshi007--clai",
     "reviewed_at_utc": "2026-12-10T23:39:09.701297+00:00",
     "release_review": {
-      "reviewed_at_utc": "2026-12-18T17:44:33+00:00",
+      "reviewed_at_utc": "2026-12-21T14:15:29+00:00",
       "source_url": "https://api.github.com/repos/pentoshi007/clai/releases/latest",
-      "retrieved_at_utc": "2026-12-18T17:37:20.118916+00:00",
+      "retrieved_at_utc": "2026-12-21T14:01:43.267350+00:00",
       "listing_url": "https://github.com/pentoshi007/clai/releases",
-      "listing_retrieved_at_utc": "2026-12-18T17:36:25.857549+00:00",
+      "listing_retrieved_at_utc": "2026-12-21T14:00:49.888342+00:00",
       "previous_latest_release": {
-        "name": "v5.12.3",
-        "tag_name": "v5.12.3",
-        "published_at": "2026-12-11T10:12:48Z",
+        "name": "v5.15.1",
+        "tag_name": "v5.15.1",
+        "published_at": "2026-12-18T11:08:53Z",
         "draft": false,
         "prerelease": false,
-        "html_url": "https://github.com/pentoshi007/clai/releases/tag/v5.12.3"
+        "html_url": "https://github.com/pentoshi007/clai/releases/tag/v5.15.1"
       },
       "scope": "The release listing and GitHub release API agree on the stable release and publication time. Existing source observations retain their original revision."
     },
@@ -6867,6 +7011,22 @@
           "prerelease": false,
           "draft": false
         }
+      },
+      {
+        "reviewed_at_utc": "2026-12-18T17:44:33+00:00",
+        "source_url": "https://api.github.com/repos/pentoshi007/clai/releases/latest",
+        "retrieved_at_utc": "2026-12-18T17:37:20.118916+00:00",
+        "listing_url": "https://github.com/pentoshi007/clai/releases",
+        "listing_retrieved_at_utc": "2026-12-18T17:36:25.857549+00:00",
+        "previous_latest_release": {
+          "name": "v5.12.3",
+          "tag_name": "v5.12.3",
+          "published_at": "2026-12-11T10:12:48Z",
+          "draft": false,
+          "prerelease": false,
+          "html_url": "https://github.com/pentoshi007/clai/releases/tag/v5.12.3"
+        },
+        "scope": "The release listing and GitHub release API agree on the stable release and publication time. Existing source observations retain their original revision."
       }
     ]
   },
@@ -6891,12 +7051,12 @@
     "license_qualification": null,
     "license_source_url": "https://github.com/martian56/redcell/blob/8f5bc49eab32659125983195c60b58d46901493b/LICENSE",
     "latest_release": {
-      "name": "v0.14.0",
-      "tag_name": "v0.14.0",
-      "published_at": "2026-12-18T16:09:48Z",
+      "name": "v0.20.0",
+      "tag_name": "v0.20.0",
+      "published_at": "2026-12-21T09:30:01Z",
       "draft": false,
       "prerelease": false,
-      "html_url": "https://github.com/martian56/redcell/releases/tag/v0.14.0"
+      "html_url": "https://github.com/martian56/redcell/releases/tag/v0.20.0"
     },
     "lifecycle_stage": "Public release",
     "lifecycle_basis": "Release listing and release API metadata agree. Source observations and any tag verification in earlier reviews apply only to the recorded versions.",
@@ -6926,8 +7086,12 @@
         "url": "https://github.com/martian56/redcell/releases/tag/v0.13.3"
       },
       {
-        "kind": "release metadata",
+        "kind": "historical release metadata",
         "url": "https://github.com/martian56/redcell/releases/tag/v0.14.0"
+      },
+      {
+        "kind": "release metadata",
+        "url": "https://github.com/martian56/redcell/releases/tag/v0.20.0"
       }
     ],
     "observed_abuse": "not_established_in_reviewed_public_sources",
@@ -6942,7 +7106,8 @@
       "https://github.com/martian56/redcell/commit/8f5bc49eab32659125983195c60b58d46901493b",
       "https://redcell.sh/blogs/best-ai-pentesting-tools",
       "https://github.com/martian56/redcell/releases/tag/v0.13.3",
-      "https://github.com/martian56/redcell/releases/tag/v0.14.0"
+      "https://github.com/martian56/redcell/releases/tag/v0.14.0",
+      "https://github.com/martian56/redcell/releases/tag/v0.20.0"
     ],
     "lineage": "The company behind redcell.sh explicitly disclaims affiliation with martian56/redcell.",
     "global_novelty_claimed": false,
@@ -6950,19 +7115,18 @@
     "tool_id": "martian56--redcell",
     "reviewed_at_utc": "2026-12-10T23:39:09.701297+00:00",
     "release_review": {
-      "reviewed_at_utc": "2026-12-18T17:44:33+00:00",
+      "reviewed_at_utc": "2026-12-21T14:15:29+00:00",
       "source_url": "https://api.github.com/repos/martian56/redcell/releases/latest",
-      "retrieved_at_utc": "2026-12-18T17:37:21.157603+00:00",
+      "retrieved_at_utc": "2026-12-21T14:01:44.252831+00:00",
       "listing_url": "https://github.com/martian56/redcell/releases",
-      "listing_retrieved_at_utc": "2026-12-18T17:36:28.085124+00:00",
+      "listing_retrieved_at_utc": "2026-12-21T14:00:51.934493+00:00",
       "previous_latest_release": {
-        "name": "v0.13.3",
-        "tag_name": "v0.13.3",
-        "published_at": "2026-12-02T06:48:32Z",
-        "html_url": "https://github.com/martian56/redcell/releases/tag/v0.13.3",
-        "tag_commit": "10e6e6696e984993e11515664454ca1c75347062",
+        "name": "v0.14.0",
+        "tag_name": "v0.14.0",
+        "published_at": "2026-12-18T16:09:48Z",
+        "draft": false,
         "prerelease": false,
-        "draft": false
+        "html_url": "https://github.com/martian56/redcell/releases/tag/v0.14.0"
       },
       "scope": "The release listing and GitHub release API agree on the stable release and publication time. Existing source observations retain their original revision."
     },
@@ -6990,6 +7154,23 @@
         },
         "latest_prerelease": null,
         "collection_url": "https://api.github.com/repos/martian56/redcell/releases"
+      },
+      {
+        "reviewed_at_utc": "2026-12-18T17:44:33+00:00",
+        "source_url": "https://api.github.com/repos/martian56/redcell/releases/latest",
+        "retrieved_at_utc": "2026-12-18T17:37:21.157603+00:00",
+        "listing_url": "https://github.com/martian56/redcell/releases",
+        "listing_retrieved_at_utc": "2026-12-18T17:36:28.085124+00:00",
+        "previous_latest_release": {
+          "name": "v0.13.3",
+          "tag_name": "v0.13.3",
+          "published_at": "2026-12-02T06:48:32Z",
+          "html_url": "https://github.com/martian56/redcell/releases/tag/v0.13.3",
+          "tag_commit": "10e6e6696e984993e11515664454ca1c75347062",
+          "prerelease": false,
+          "draft": false
+        },
+        "scope": "The release listing and GitHub release API agree on the stable release and publication time. Existing source observations retain their original revision."
       }
     ]
   },

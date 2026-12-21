@@ -1,8 +1,8 @@
 {
   "prepared_at_utc": "2026-11-10T16:41:21.558809+00:00",
-  "date_user_timezone": "2026-12-18 Asia/Calcutta",
+  "date_user_timezone": "2026-12-21 Asia/Calcutta",
   "categorized_records": 9053,
-  "master_distinct_type_value": 24132,
+  "master_distinct_type_value": 24168,
   "new_native_patterns": 10,
   "analyst_derived_records": 342,
   "main_artex_records": 18,
@@ -21,29 +21,29 @@
   "supplementary_india_analyst_derived_records": 5,
   "supplementary_india_report_artifact_records": 32,
   "supplementary_india_context_records": 6,
-  "all_categorized_records_including_supplement": 22876,
+  "all_categorized_records_including_supplement": 22927,
   "framework_report_folders": 20,
-  "supplementary_report_folders": 70,
-  "report_folders_total": 90,
+  "supplementary_report_folders": 71,
+  "report_folders_total": 91,
   "india_exact_public_IOCs_scope": "Original ARTEX/CyberStrikeAI framework-linked collection; additional India AI campaigns have campaign-scope associations in a separate supplement.",
   "independent_public_artifact_records": 16,
   "independent_public_artifact_derived_facts": 6,
   "independent_public_artifact_software_fingerprints": 2,
   "independent_public_artifact_unverified_siblings": 2,
   "independent_public_artifact_shared_contexts": 6,
-  "latest_review_date": "2026-12-18",
+  "latest_review_date": "2026-12-21",
   "first_party_seed_observations": 2,
   "first_party_http_requests": 2,
-  "compact_catalog_records": 22646,
-  "daily_global_records": 13593,
+  "compact_catalog_records": 22697,
+  "daily_global_records": 13644,
   "daily_global_own_source_fingerprints": 9,
   "daily_global_source_campaign_observables": 259,
   "daily_global_record_classes": {
-    "sourced-iocs": 787,
+    "sourced-iocs": 803,
     "software-fingerprints": 425,
     "deployment-leads": 11116,
     "supporting-context": 45,
-    "report-host-network-artifacts": 93,
+    "report-host-network-artifacts": 128,
     "shared-services-and-generic-markers": 97,
     "supporting-tools": 31,
     "report-artifact-observables": 397,
@@ -114,12 +114,12 @@
     }
   },
   "source_review": {
-    "canonical_records": 22876,
-    "master_values": 24132,
+    "canonical_records": 22927,
+    "master_values": 24168,
     "new_values": 0,
     "new_ips": 0,
     "review_states": {
-      "source_supported": 6046,
+      "source_supported": 6097,
       "historical_provider": 16218,
       "artifact_supported": 577,
       "unverified": 35
@@ -135,9 +135,9 @@
       "unverified-findings": 35,
       "report-artifact-observables": 399,
       "sample-derived-observables": 140,
-      "sourced-iocs": 960,
+      "sourced-iocs": 976,
       "analyst-derived": 15,
-      "report-host-network-artifacts": 125,
+      "report-host-network-artifacts": 160,
       "legitimate-service-context": 7,
       "analyst-software-fingerprint": 4,
       "artifact-derived-observables": 15
@@ -1950,6 +1950,36 @@
       "new_tool_identities": 0,
       "newly_selected_literal_IPs": 11,
       "scope": "Eleven public sources contribute 28 file hashes, 11 historical traffic sources and 53 contextual records. No new command server or deployment inventory."
+    },
+    "latest_dec21_daily_hunt": {
+      "report_date": "2026-12-21",
+      "reviewed_at_utc": "2026-12-21T14:15:31.097364+00:00",
+      "new_canonical_memberships": 51,
+      "new_master_values": 36,
+      "additional_memberships": 15,
+      "classes": {
+        "sourced-iocs": 16,
+        "report-host-network-artifacts": 35
+      },
+      "canonical_records": 22927,
+      "compact_records": 22697,
+      "master_values": 24168,
+      "master_only_values": 3728,
+      "review_states": {
+        "source_supported": 6097,
+        "historical_provider": 16218,
+        "artifact_supported": 577,
+        "unverified": 35
+      },
+      "remaining_unverified": 35,
+      "new_independently_verified_malicious_C2_IPs": 0,
+      "new_primary_source_historical_C2_memberships": 0,
+      "own_memberships": 0,
+      "external_memberships": 51,
+      "unchanged_prior_unverified": 35,
+      "new_tool_identities": 0,
+      "newly_selected_literal_IPs": 7,
+      "scope": "Five publishers contribute 16 incident records and 35 contextual artifacts. Seven addresses are new to the map. No newly confirmed command servers."
     }
   },
   "latest_resolution_review": {
@@ -2062,7 +2092,7 @@
     "new_independently_derived_malicious_iocs": 0,
     "scope": "Append-only source/software/artifact evidence; no current-operation or blanket maliciousness claim."
   },
-  "indexed_supplementary_report_folders": 69,
+  "indexed_supplementary_report_folders": 70,
   "report_folder_count_scope": "Physical dated report directories, including review snapshots; 20 original framework report folders remain a separate historical cohort.",
   "latest_deeper_additions": 19,
   "latest_deeper_new_master_values": 12,
@@ -3753,5 +3783,35 @@
     "new_tool_identities": 0,
     "newly_selected_literal_IPs": 11,
     "scope": "Eleven public sources contribute 28 file hashes, 11 historical traffic sources and 53 contextual records. No new command server or deployment inventory."
+  },
+  "latest_dec21_daily_hunt": {
+    "report_date": "2026-12-21",
+    "reviewed_at_utc": "2026-12-21T14:15:31.097364+00:00",
+    "new_canonical_memberships": 51,
+    "new_master_values": 36,
+    "additional_memberships": 15,
+    "classes": {
+      "sourced-iocs": 16,
+      "report-host-network-artifacts": 35
+    },
+    "canonical_records": 22927,
+    "compact_records": 22697,
+    "master_values": 24168,
+    "master_only_values": 3728,
+    "review_states": {
+      "source_supported": 6097,
+      "historical_provider": 16218,
+      "artifact_supported": 577,
+      "unverified": 35
+    },
+    "remaining_unverified": 35,
+    "new_independently_verified_malicious_C2_IPs": 0,
+    "new_primary_source_historical_C2_memberships": 0,
+    "own_memberships": 0,
+    "external_memberships": 51,
+    "unchanged_prior_unverified": 35,
+    "new_tool_identities": 0,
+    "newly_selected_literal_IPs": 7,
+    "scope": "Five publishers contribute 16 incident records and 35 contextual artifacts. Seven addresses are new to the map. No newly confirmed command servers."
   }
 }

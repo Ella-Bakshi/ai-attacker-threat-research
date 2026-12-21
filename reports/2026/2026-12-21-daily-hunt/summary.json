@@ -1,0 +1,30 @@
+{
+  "report_date": "2026-12-21",
+  "reviewed_at_utc": "2026-12-21T14:15:31.097364+00:00",
+  "new_canonical_memberships": 51,
+  "new_master_values": 36,
+  "additional_memberships": 15,
+  "classes": {
+    "sourced-iocs": 16,
+    "report-host-network-artifacts": 35
+  },
+  "canonical_records": 22927,
+  "compact_records": 22697,
+  "master_values": 24168,
+  "master_only_values": 3728,
+  "review_states": {
+    "source_supported": 6097,
+    "historical_provider": 16218,
+    "artifact_supported": 577,
+    "unverified": 35
+  },
+  "remaining_unverified": 35,
+  "new_independently_verified_malicious_C2_IPs": 0,
+  "new_primary_source_historical_C2_memberships": 0,
+  "own_memberships": 0,
+  "external_memberships": 51,
+  "unchanged_prior_unverified": 35,
+  "new_tool_identities": 0,
+  "newly_selected_literal_IPs": 7,
+  "scope": "Five publishers contribute 16 incident records and 35 contextual artifacts. Seven addresses are new to the map. No newly confirmed command servers."
+}
