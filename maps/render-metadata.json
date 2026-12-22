@@ -1,9 +1,9 @@
 {
   "schema_version": "1.0",
   "renderer": "scripts/render_ip_map.py",
-  "rendered_at_utc": "2026-12-21T14:55:06.254024+00:00",
+  "rendered_at_utc": "2026-12-22T09:05:33.708526+00:00",
   "input": "data/ip-overview.json",
-  "input_sha256": "5629f616aac4933277d5d3573ec76623f49206529085cda4298c79caf827f98c",
+  "input_sha256": "b58c29f346cbbc585d05fe758ab44637d20c661e12ab1df5b7f7f5afba698159",
   "geometry_source": "Natural Earth public-domain data via AshKyd/geojson-regions India POV; see maps/assets geometry provenance",
   "geometry_asset": "maps/assets/world-india-view.geojson",
   "geometry_sha256": "f16fb034333f7c07f0821cc63eeb7dd3f0818f656f0ba31ed0adcfae2c6240c8",
@@ -25,25 +25,16 @@
   "ui_reference": "https://github.com/Ella-Bakshi/cctv-scanner-result/tree/b234b7533d7d10933c43727e4f858500c88d587b",
   "embedded_font_sha256": "3100e775e8616cd2611beecfa23a4263d7037586789b43f035236a2e6fbd4c62",
   "overview": {
-    "evidence_records": 22927,
-    "distinct_master_values": 24168
+    "evidence_records": 22947,
+    "distinct_master_values": 24188
   },
   "latest_changes": {
-    "date": "2026-12-21",
-    "report_url": "https://github.com/Ella-Bakshi/ai-attacker-threat-research/blob/main/reports/2026/2026-12-21-daily-hunt/README.md",
-    "new_evidence_records": 51,
-    "new_distinct_values": 36,
-    "new_map_ips": 7,
-    "dated_ips": 1,
-    "observations": [
-      {
-        "ip": "179.43.140.215",
-        "display_ip": "179[.]43[.]140[.]215",
-        "first_seen": "2026-12-14",
-        "last_seen": "2026-12-14",
-        "description": "SecurityScorecard recorded a request from this address on 14 December. Its separate 3 December observation associated the host with ARTEX.",
-        "source_url": "https://securityscorecard.com/resources/research/nemesiis-cve-2026-142748-what-attackers-did-after-the-exploit-worked/"
-      }
-    ]
+    "date": "2026-12-22",
+    "report_url": "https://github.com/Ella-Bakshi/ai-attacker-threat-research/blob/main/reports/2026/2026-12-22-daily-hunt/README.md",
+    "new_evidence_records": 20,
+    "new_distinct_values": 20,
+    "new_map_ips": 0,
+    "dated_ips": 0,
+    "observations": []
   }
 }
