@@ -1,10 +1,14 @@
 # AI security tooling index
 
-Updated **21 December 2026**. This registry covers **70 project identities**, including fourteen added on 21 November, one on 16 November, nine on 15 November and ten on 13 November. Earlier pinned source revisions remain historical inspected references. It includes dedicated security agents, AI-assisted auditing, conventional reconnaissance and adjacent general agents. A project's presence here does not establish maliciousness or a hostile deployment. Capabilities are upstream descriptions, not executed or independently benchmarked results.
+Incident evidence updated **22 December 2026**. Release listings last reviewed on 21 December. This registry covers **70 project identities**, including fourteen added on 21 November, one on 16 November, nine on 15 November and ten on 13 November. Earlier pinned source revisions remain historical inspected references. It includes dedicated security agents, AI-assisted auditing, conventional reconnaissance and adjacent general agents. A project's presence here does not establish maliciousness or a hostile deployment. Capabilities are upstream descriptions, not executed or independently benchmarked results.
 
 [Full JSON](tool-registry.json) · [Importable CSV](tool-registry.csv) · [Our source identification hypotheses](source-identification-hypotheses.json)
 
 Each entry records its owner, aliases, pinned revision, documentation/resources, latest visible release, activity date and meaning, license qualifications, AI-feature assessment, lifecycle evidence and narrowly scoped abuse reporting. Documentation byte hashes identify the inspected source; they are not malware hashes or runtime deployment detectors. This registry is separate from IOC totals and does not add map locations.
+
+## Reviewed on 22 December 2026
+
+The [framework review](2026-12-22-evidence-review.md) compares Microsoft’s two accounts of a CyberStrikeAI investigation, checks the evidence behind three ARTEX activity counts and explains how the December Cairn series relates to earlier research. The [daily report](../reports/2026/2026-12-22-daily-hunt/README.md) adds 20 contextual host artifacts.
 
 ## Reviewed on 21 December 2026
 

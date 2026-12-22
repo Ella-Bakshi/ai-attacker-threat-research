@@ -1,0 +1,29 @@
+{
+  "report_date": "2026-12-22",
+  "reviewed_at_utc": "2026-12-22T09:02:57.152020+00:00",
+  "new_canonical_memberships": 20,
+  "new_master_values": 20,
+  "additional_memberships": 0,
+  "classes": {
+    "report-host-network-artifacts": 20
+  },
+  "canonical_records": 22947,
+  "compact_records": 22717,
+  "master_values": 24188,
+  "master_only_values": 3728,
+  "review_states": {
+    "source_supported": 6117,
+    "historical_provider": 16218,
+    "artifact_supported": 577,
+    "unverified": 35
+  },
+  "remaining_unverified": 35,
+  "new_independently_verified_malicious_C2_IPs": 0,
+  "new_primary_source_historical_C2_memberships": 0,
+  "own_memberships": 0,
+  "external_memberships": 20,
+  "unchanged_prior_unverified": 35,
+  "new_tool_identities": 0,
+  "newly_selected_literal_IPs": 0,
+  "scope": "Twenty case-specific host artifacts from Lupovis. No new IPs or confirmed command servers."
+}
