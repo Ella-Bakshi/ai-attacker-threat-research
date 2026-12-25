@@ -77,7 +77,7 @@
       "https://github.com/Ella-Bakshi/ai-attacker-threat-research/blob/main/research/software-fingerprints/ARTEX.csv"
     ],
     "observed_abuse": "yes-reported-at-framework-level",
-    "observed_abuse_basis": "GTIG reports threat-actor abuse of the named framework. This does not establish maliciousness of this source revision or every deployment. eSentire records an ARTEX-associated intrusion in victim telemetry. CrowdStrike reports a separate VAPOR PANDA targeting campaign. Neither source establishes a specific upstream build. SOCRadar found ARTEX work on one operator server but could not establish who wrote the intrusion scripts. Acronis and Field Effect found insufficient evidence to attribute activity from an output label alone. Apify identified ARTEX in its November incident using three signals. Okta describes a distinct tracking cluster. Microsoft retains lower confidence in the specific framework behind the DEUTZ incident. Microsoft described an enterprise incident in early December. In separate research Hex reported traffic markers and AWS CIRT documented resource names. Marker matches do not prove installation or identify an operator. Dosu reports an incident with customer impact. Ferentin reports failed authentication attempts. Jarvi reports no administrator rights gained. The basebox names are markers only. TSV Group describes varying attribution strength across three cases. These reports do not establish shared control or a service role for a request source. Lupovis reports an attempted launch in an operator workspace associated with ARTEX. Victim-side encryption remains unconfirmed. The VPN decoy was a separate observation. Rapid7 and SpyCloud distinguish workspace findings from counts of confirmed victims or deployments.",
+    "observed_abuse_basis": "GTIG reports threat-actor abuse of the named framework. This does not establish maliciousness of this source revision or every deployment. eSentire records an ARTEX-associated intrusion in victim telemetry. CrowdStrike reports a separate VAPOR PANDA targeting campaign. Neither source establishes a specific upstream build. SOCRadar found ARTEX work on one operator server but could not establish who wrote the intrusion scripts. Acronis and Field Effect found insufficient evidence to attribute activity from an output label alone. Apify identified ARTEX in its November incident using three signals. Okta describes a distinct tracking cluster. Microsoft retains lower confidence in the specific framework behind the DEUTZ incident. Microsoft described an enterprise incident in early December. In separate research Hex reported traffic markers and AWS CIRT documented resource names. Marker matches do not prove installation or identify an operator. Dosu reports an incident with customer impact. Ferentin reports failed authentication attempts. Jarvi reports no administrator rights gained. The basebox names are markers only. TSV Group describes varying attribution strength across three cases. These reports do not establish shared control or a service role for a request source. Lupovis reports an attempted launch in an operator workspace associated with ARTEX. Victim-side encryption remains unconfirmed. The VPN decoy was a separate observation. Rapid7 and SpyCloud distinguish workspace findings from counts of confirmed victims or deployments. Microsoft confirms categories of exposed financial data but attributes the row total and elapsed time to a task summary. Lupovis separately identifies a travel investigation workspace. Reco reports header observations with mixed authorization context.",
     "observed_abuse_primary_sources": [
       "https://cloud.google.com/blog/topics/threat-intelligence/artex-and-friends-enter-agentic-offensive-frameworks",
       "https://www.esentire.com/blog/iis-it-over-yet-tracking-nemesiis-exploitation-and-post-compromise-activity",
@@ -103,7 +103,11 @@
       "https://www.lupovis.io/blog/ai-agent-lost-foothold-ransomware-cron",
       "https://www.lupovis.io/blog/artex-ai-console-vpn-gateway-19-hours-137-products",
       "https://www.rapid7.com/blog/post/inside-an-artex-operator-workflow-how-automation-scales-credential-theft-and-follow-on-access/",
-      "https://spycloud.com/blog/artex-analysis-ai-driven-intrusion-and-targeting/"
+      "https://spycloud.com/blog/artex-analysis-ai-driven-intrusion-and-targeting/",
+      "https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/",
+      "https://www.lupovis.io/blog/ai-agent-hong-kong-travellers-unflown-call-list",
+      "https://www.reco.ai/blog/hunting-artex-what-reco-found",
+      "https://socradar.io/research/artex-agents-us-government-networks/"
     ],
     "ioc_status": "tool-registry-only; generic software identity is not a malicious IOC or a claim of live C2",
     "new_network_iocs": 0,
@@ -259,7 +263,7 @@
       "draft": false,
       "html_url": "https://github.com/BaaRai/ARTEX/releases/tag/v0.7.0"
     },
-    "observed_abuse_reviewed_at_utc": "2026-12-22T09:02:52+00:00",
+    "observed_abuse_reviewed_at_utc": "2026-12-25T17:33:07+00:00",
     "observed_abuse_source_locators": [
       "https://www.esentire.com/blog/iis-it-over-yet-tracking-nemesiis-exploitation-and-post-compromise-activity — 10 Dec 2026, Table 1",
       "https://www.crowdstrike.com/en-us/blog/new-details-vapor-panda-global-artex-campaign/ — 10 Dec 2026, Target Footprint",
@@ -284,7 +288,11 @@
       "https://www.lupovis.io/blog/ai-agent-lost-foothold-ransomware-cron — 19 Dec 2026, Figure 3 and Indicators",
       "https://www.lupovis.io/blog/artex-ai-console-vpn-gateway-19-hours-137-products — 19 Dec 2026, one gateway on 10 Nov",
       "https://www.rapid7.com/blog/post/inside-an-artex-operator-workflow-how-automation-scales-credential-theft-and-follow-on-access/ — 21 Dec 2026, Table 1",
-      "https://spycloud.com/blog/artex-analysis-ai-driven-intrusion-and-targeting/ — 3 Dec 2026, Figure 2"
+      "https://spycloud.com/blog/artex-analysis-ai-driven-intrusion-and-targeting/ — 3 Dec 2026, Figure 2",
+      "https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/ — 23 Dec 2026, Figure 1",
+      "https://www.lupovis.io/blog/ai-agent-hong-kong-travellers-unflown-call-list — 23 Dec 2026, Figures 3 and 4 and Indicators",
+      "https://www.reco.ai/blog/hunting-artex-what-reco-found — 22 Dec 2026, sections 3 and 4",
+      "https://socradar.io/research/artex-agents-us-government-networks/ — 23 Dec 2026, Key Takeaways"
     ],
     "observed_abuse_identity_scope": "Named tool or case only. Exact upstream revision and unrelated installations remain unassessed.",
     "release_review_history": [
@@ -405,7 +413,7 @@
       "https://github.com/Ella-Bakshi/ai-attacker-threat-research/blob/main/research/software-fingerprints/CyberStrikeAI.csv"
     ],
     "observed_abuse": "yes-reported-at-framework-level",
-    "observed_abuse_basis": "Microsoft links one ISP intrusion to infrastructure hosting a CyberStrikeAI console. Its two December reports describe one investigation. They leave seven other intrusions unattributed to a framework. Okta reports framework deployment separately. GTIG describes experimentation in its November tracker. TrendAI found 44 specialist roles in one modified package and tentatively calls it NetScope. Those roles do not measure deployments or identify the version used in other cases. Modat identifies CyberStrikeAI in evidence from an operator workspace. CERT.PT corroborated specific outcomes in Portugal. Symantec ties a shared marker to two cases without identifying a shared operator. TrendAI explicitly links its December package study to October Case A. At least 19 organizations faced attempts, including at least 16 in Japan. The 44 specialist roles describe that package. The two publications cover one case. TrendAI withheld the incident indicators. The 21 December follow-up cannot establish which actions used the console or the degree of autonomy. Kaspersky’s time estimate for the education incident covers the final phase only.",
+    "observed_abuse_basis": "Microsoft links one ISP intrusion to infrastructure hosting a CyberStrikeAI console. Its 1 and 21 December reports describe one ISP investigation. Seven similar intrusions lack a confirmed framework. Okta reports framework deployment separately. GTIG describes experimentation in its November tracker. TrendAI found 44 specialist roles in one modified package and tentatively calls it NetScope. Those roles do not measure deployments or identify the version used in other cases. Modat identifies CyberStrikeAI in evidence from an operator workspace. CERT.PT corroborated specific outcomes in Portugal. Symantec ties a shared marker to two cases without identifying a shared operator. TrendAI explicitly links its December package study to October Case A. At least 19 organizations faced attempts, including at least 16 in Japan. The 44 specialist roles describe that package. The two publications cover one case. TrendAI withheld the incident indicators. The 21 December follow-up cannot establish which actions used the console or the degree of autonomy. Kaspersky’s time estimate for the education incident covers the final phase only. Microsoft separately reports 25 financial-sector hostnames targeted over five days. Delhi Police cites a CSIRT-Fin infrastructure association in its NBFC review without attributing all seven cases or individual transfers to the framework.",
     "observed_abuse_primary_sources": [
       "https://securelist.com/tr/cyberstrikeai-attacks/121715/",
       "https://www.team-cymru.com/post/tracking-cyberstrikeai-usage",
@@ -417,7 +425,11 @@
       "https://www.security.com/threat-intelligence/ai-assisted-attacks-machine-speed",
       "https://www.trendaisecurity.com/en-us/resources-insights/research/not-only-artex-the-different-levels-ai-is-used-in-attacks-targeting-japan",
       "https://www.microsoft.com/en-us/security/blog/2026/12/21/beyond-artex-what-cyberstrikeai-teaches-defenders-about-agentic-offensive-frameworks/",
-      "https://latam.kaspersky.com/about/press-releases/ciberdelincuentes-usan-ia-para-robar-datos-de-instituciones-educativas-en-menos-de-una-hora-alerta-kaspersky"
+      "https://latam.kaspersky.com/about/press-releases/ciberdelincuentes-usan-ia-para-robar-datos-de-instituciones-educativas-en-menos-de-una-hora-alerta-kaspersky",
+      "https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/",
+      "https://delhipolice.gov.in/Images/newpressrelease/29927_13%2012%2026%20IFSO%20NBFC%20%20CYBER%20FRAUDSTERS.pdf",
+      "https://www.group-ib.com/blog/cybersuperman-ai-agent/",
+      "https://www.kaspersky.com/about/press-releases/kaspersky-uncovers-ai-driven-attacks-on-educational-organizations-in-latin-america-and-africa"
     ],
     "ioc_status": "tool-registry-only; generic software identity is not a malicious IOC or a claim of live C2",
     "new_network_iocs": 0,
@@ -476,7 +488,7 @@
         }
       }
     ],
-    "observed_abuse_reviewed_at_utc": "2026-12-22T09:02:52+00:00",
+    "observed_abuse_reviewed_at_utc": "2026-12-25T17:33:07+00:00",
     "observed_abuse_source_locators": [
       "https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/ — 1 Dec 2026, Similar operating patterns in seven other intrusions",
       "https://www.okta.com/blog/threat-intelligence/how-attackers-use-agentic-offensive-frameworks/ — 1 Dec 2026, Executive summary",
@@ -487,7 +499,11 @@
       "https://www.trendaisecurity.com/en-us/resources-insights/research/not-only-artex-the-different-levels-ai-is-used-in-attacks-targeting-japan — 27 Oct 2026, sections 2–4, Case A scope, organizations targeted and disclosure limits",
       "https://www.microsoft.com/en-us/security/blog/2026/12/21/beyond-artex-what-cyberstrikeai-teaches-defenders-about-agentic-offensive-frameworks/ — 21 Dec 2026, CyberStrikeAI in the wild and ATT&CK mappings",
       "https://latam.kaspersky.com/about/press-releases/ciberdelincuentes-usan-ia-para-robar-datos-de-instituciones-educativas-en-menos-de-una-hora-alerta-kaspersky — 5 Nov 2026, education incident, final phase",
-      "https://securelist.com/tr/cyberstrikeai-attacks/121715/ — 2 Nov 2026, Timeline of the attack"
+      "https://securelist.com/tr/cyberstrikeai-attacks/121715/ — 2 Nov 2026, Timeline of the attack",
+      "https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/ — 23 Dec 2026, Estimating the inference cost",
+      "https://delhipolice.gov.in/Images/newpressrelease/29927_13%2012%2026%20IFSO%20NBFC%20%20CYBER%20FRAUDSTERS.pdf — December 2026, pp. 1 and 6. Dateline and footer differ.",
+      "https://www.group-ib.com/blog/cybersuperman-ai-agent/ — 10 Dec 2026, incident timeline",
+      "https://www.kaspersky.com/about/press-releases/kaspersky-uncovers-ai-driven-attacks-on-educational-organizations-in-latin-america-and-africa — 2 Nov 2026, education incident timeline"
     ],
     "observed_abuse_identity_scope": "Named tool or case only. Exact upstream revision and unrelated installations remain unassessed."
   },
@@ -2358,7 +2374,7 @@
     ],
     "runtime_fingerprint_status": "Not independently derived in this metadata lane; carry to source/asset review backlog.",
     "observed_abuse": "yes-reported-at-framework-level",
-    "observed_abuse_basis": "GTIG/Mandiant explicitly report CAIRN use in incident-response engagements; this does not make every installation or upstream release malicious. ONYPHE examined six projects on an operator workspace and could not verify a transfer of funds in the reviewed set. Okta separately reports deployment. Microsoft DART reports framework abuse in incident response engagements. Its overall timing figures cannot be assigned to this tool individually. Gambit reports finding Cairn artifacts during a June investigation. Authorization and intent in that case are unresolved. NorForge’s December series revisits the October material. Publication installments cannot establish distinct incident dates or a victim count.",
+    "observed_abuse_basis": "GTIG/Mandiant explicitly report CAIRN use in incident-response engagements; this does not make every installation or upstream release malicious. ONYPHE examined six projects on an operator workspace and could not verify a transfer of funds in the reviewed set. Okta separately reports deployment. Microsoft DART reports framework abuse in incident response engagements. Its overall timing figures cannot be assigned to this tool individually. Gambit reports finding Cairn artifacts during a June investigation. Authorization and intent in that case are unresolved. NorForge’s December series revisits the October material. Publication installments cannot establish distinct incident dates or a victim count. Unit 42 distinguishes 25 operations from confirmed access or data retrieval at 10 organizations. NorForge completed 24 publication entries on 24 December. Its final entry describes two cases.",
     "observed_abuse_primary_sources": [
       "https://cloud.google.com/blog/topics/threat-intelligence/artex-and-friends-enter-agentic-offensive-frameworks",
       "https://norforge.com/blog/automated-subversion-attempted-takeover",
@@ -2366,7 +2382,8 @@
       "https://www.okta.com/blog/threat-intelligence/how-attackers-use-agentic-offensive-frameworks/",
       "https://techcommunity.microsoft.com/blog/microsoft-defender-experts/containment-and-recovery-operation-guidance-in-the-fight-against-agentic-intrusi/4582026",
       "https://norforge.com/blog/advent-of-breaches",
-      "https://norforge.com/blog/inside_cairn"
+      "https://norforge.com/blog/inside_cairn",
+      "https://unit42.paloaltonetworks.com/cairn-framework-ai-autonomous-attacks/"
     ],
     "ioc_status": "tool-registry-only; generic software identity is not a malicious IOC or a claim of live C2",
     "new_network_iocs": 0,
@@ -2386,13 +2403,15 @@
         "status": "source-reviewed; runtime untested; not a malicious IOC"
       }
     ],
-    "observed_abuse_reviewed_at_utc": "2026-12-22T09:02:52+00:00",
+    "observed_abuse_reviewed_at_utc": "2026-12-25T17:33:07+00:00",
     "observed_abuse_source_locators": [
       "https://blog.onyphe.io/en/ai-agents-targeting-crypto-platforms-anatomy-of-an-exposed-operation/ — 11 Dec 2026, Methodology and limitations",
       "https://www.okta.com/blog/threat-intelligence/how-attackers-use-agentic-offensive-frameworks/ — 1 Dec 2026, Executive summary",
       "https://techcommunity.microsoft.com/blog/microsoft-defender-experts/containment-and-recovery-operation-guidance-in-the-fight-against-agentic-intrusi/4582026 — 14 Dec 2026, opening discussion of recent incident response engagements",
       "https://norforge.com/blog/advent-of-breaches — 22 Dec 2026 edition, Keeping busy in December",
-      "https://norforge.com/blog/inside_cairn — 19 Oct 2026, scope and authorized use"
+      "https://norforge.com/blog/inside_cairn — 19 Oct 2026, scope and authorized use",
+      "https://unit42.paloaltonetworks.com/cairn-framework-ai-autonomous-attacks/ — 12 Nov 2026, Confirmed Outcomes",
+      "https://norforge.com/blog/advent-of-breaches — 24 Dec 2026, final installment"
     ],
     "observed_abuse_identity_scope": "Named tool or case only. Exact upstream revision and unrelated installations remain unassessed."
   },
@@ -3682,8 +3701,10 @@
     ],
     "runtime_fingerprint_status": "Not derived or runtime-tested in this bounded metadata lane.",
     "observed_abuse": "unknown",
-    "observed_abuse_basis": "Inclusion in a public tooling catalog and exposed-console counts do not establish malicious use of this project/revision.",
-    "observed_abuse_primary_sources": [],
+    "observed_abuse_basis": "Inclusion in a public tooling catalog and exposed-console counts do not establish malicious use of this project/revision. Reco recorded three ScopeWeaver header variants in anonymous public-site requests. The researchers consider an authorized test plausible. The strings cannot identify the client build or intent.",
+    "observed_abuse_primary_sources": [
+      "https://www.reco.ai/blog/hunting-artex-what-reco-found"
+    ],
     "ioc_status": "tool-registry-only; no new IP/domain/C2 or malicious-operator claim",
     "new_network_iocs": 0,
     "sources": [
@@ -3710,7 +3731,11 @@
         "html_url": "https://github.com/cskwork/scopeweaver/releases/tag/v0.9.1",
         "prerelease": false
       }
-    }
+    },
+    "observed_abuse_reviewed_at_utc": "2026-12-25T17:33:07+00:00",
+    "observed_abuse_source_locators": [
+      "https://www.reco.ai/blog/hunting-artex-what-reco-found — 22 Dec 2026, sections 3.3 and 4.2"
+    ]
   },
   {
     "name": "AntiFox",

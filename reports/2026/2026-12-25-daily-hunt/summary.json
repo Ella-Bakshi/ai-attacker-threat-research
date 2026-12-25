@@ -1,0 +1,29 @@
+{
+  "report_date": "2026-12-25",
+  "reviewed_at_utc": "2026-12-25T17:33:12.088218+00:00",
+  "new_canonical_memberships": 22,
+  "new_master_values": 22,
+  "additional_memberships": 0,
+  "classes": {
+    "report-host-network-artifacts": 22
+  },
+  "canonical_records": 22969,
+  "compact_records": 22739,
+  "master_values": 24210,
+  "master_only_values": 3728,
+  "review_states": {
+    "source_supported": 6139,
+    "historical_provider": 16218,
+    "artifact_supported": 577,
+    "unverified": 35
+  },
+  "remaining_unverified": 35,
+  "new_independently_verified_malicious_C2_IPs": 0,
+  "new_primary_source_historical_C2_memberships": 0,
+  "own_memberships": 0,
+  "external_memberships": 22,
+  "unchanged_prior_unverified": 35,
+  "new_tool_identities": 0,
+  "newly_selected_literal_IPs": 0,
+  "scope": "Fifteen filenames from Lupovis and seven User-Agent strings from Reco. No new IPs or confirmed command servers."
+}

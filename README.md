@@ -1,6 +1,6 @@
 # AI Attacker Threat Research
 
-Research into the abuse of AI offensive frameworks and AI-assisted malware development, with sources, dates, scoped confidence and reproducible static evidence. Snapshot updated **22 December 2026**.
+Research into the abuse of AI offensive frameworks and AI-assisted malware development, with sources, dates, scoped confidence and reproducible static evidence. Snapshot updated **25 December 2026**.
 
 ## IP overview and map
 
@@ -12,13 +12,15 @@ The main CSV contains IP, source-observation timestamp, ASN, hosting/network org
 
 **This is a research inventory, not an automatic block list.** Review the [evidence classes and reliability limits](docs/indicator-reliability.md) before enforcement.
 
-The inventory total counts unique IP addresses across evidence classes. It does not count active AI agents, successful attacks or systems targeting a particular country. The current catalog has **22,947 canonical source records**. The master has **24,188 distinct type/value pairs**, including **3,728 master-only historical values**. These counts include hashes, domains, paths, patterns and multiple source memberships for one IP. They differ from the map's selected unique-IP count.
+The inventory total counts unique IP addresses across evidence classes. It does not count active AI agents, successful attacks or systems targeting a particular country. The current catalog has **22,969 canonical source records**. The master has **24,210 distinct type/value pairs**, including **3,728 master-only historical values**. These counts include hashes, domains, paths, patterns and multiple source memberships for one IP. They differ from the map's selected unique-IP count.
 
 ## Tool index
 
-[**70 project identities and resources**](tools/README.md) · [22 December framework review](tools/2026-12-22-evidence-review.md). The registry separates release history, observed use and unresolved attribution. [Source identification hypotheses](tools/source-identification-hypotheses.json) remain separate from the incident catalog.
+[**70 project identities and resources**](tools/README.md) · [25 December framework review](tools/2026-12-25-evidence-review.md). The registry separates release history, observed use and unresolved attribution. [Source identification hypotheses](tools/source-identification-hypotheses.json) remain separate from the incident catalog.
 
 ## Our findings
+
+Our [25 December review](tools/2026-12-25-evidence-review.md) reconciles Microsoft’s ARTEX chart with the operator’s approximate total and checks the timing of a separate CyberStrikeAI case. In the travel investigation, two agency contacts accounted for 27 of the 111 reported rows.
 
 Our [22 December comparison](tools/2026-12-22-evidence-review.md) found that Microsoft’s two CyberStrikeAI reports describe one ISP incident. Of the 30 entries in its 21 December technique mapping, 17 concern linked activity and 13 describe capabilities. Microsoft could not determine which actions went through the framework.
 
@@ -82,6 +84,8 @@ We also performed [two first-party endpoint observations](research/first-party/R
 
 ## Sourced IOCs
 
+The [25 December report](reports/2026/2026-12-25-daily-hunt/README.md) adds 15 filenames from Lupovis and seven User-Agent strings from Reco. The 22 values are contextual. One observation may reflect authorized testing. The review adds no map addresses.
+
 The [22 December report](reports/2026/2026-12-22-daily-hunt/README.md) adds **20 contextual host artifacts** from [Lupovis](https://www.lupovis.io/blog/ai-agent-lost-foothold-ransomware-cron). These names and paths require corroboration. No new addresses or confirmed command servers were added.
 
 The [21 December review](reports/2026/2026-12-21-daily-hunt/README.md) adds **16 incident indicators** and **35 contextual artifacts** from five publishers. Seven addresses are new to the map and two gain additional evidence. The map now covers **12,080 unique IPs**. None of these additions establishes a new command server.
@@ -97,9 +101,11 @@ The original main-record cohorts contain **18 ARTEX-associated** and **9 CyberSt
 - [ARTEX incident indicators](frameworks/ARTEX/README.md)
 - [CyberStrikeAI incident indicators](frameworks/CyberStrikeAI/README.md)
 - [Research appendices](research/README.md)
-- [Compact research catalog](data/catalog.csv) and [master union](data/ALL-FOUND-master.csv): 24,188 distinct type/value records across evidence classes, not a count of malicious systems
+- [Compact research catalog](data/catalog.csv) and [master union](data/ALL-FOUND-master.csv): 24,210 distinct type/value records across evidence classes, not a count of malicious systems
 
 ## India-related evidence
+
+[Delhi Police](https://delhipolice.gov.in/Images/newpressrelease/29927_13%2012%2026%20IFSO%20NBFC%20%20CYBER%20FRAUDSTERS.pdf) cites a CSIRT-Fin link between attacker infrastructure and CyberStrikeAI. The [25 December assessment](india/README.md) explains why the reported association cannot be extended to every case or payment.
 
 [CERT-In’s 20 November advisory](https://www.cert-in.org.in/s2cMainServlet?VLCODE=CIAD-2026-0062&pageid=PUBVLNOTES02) separates payment fraud from agentic intrusions across sectors. Our [22 December assessment](india/README.md) keeps campaign attribution limited to the cases the agency describes.
 
@@ -126,6 +132,10 @@ The separate [India AI campaign supplement](india/additional-ai-campaigns/README
 The [catalog](data/catalog.csv) links each record to its evidence source. Account-only exports and review notes stay private. [Attribution and reuse notice](NOTICE.md)
 
 ## Browse dated reports
+
+### 2026-12-25
+
+- [ARTEX travel artifacts, SaaS telemetry and CyberStrikeAI case timelines](reports/2026/2026-12-25-daily-hunt/README.md) adds 22 contextual records.
 
 ### 2026-12-22
 
