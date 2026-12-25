@@ -33,6 +33,27 @@ $('preset-all').textContent=number(DATA.length);$('preset-reported').textContent
 $('snapshot').textContent='Snapshot '+META.rendered_at_utc.slice(0,10)+' UTC';
 $('provenance').textContent=`Input SHA-256: ${META.input_sha256}. Boundary SHA-256: ${META.geometry_sha256}. ${META.geometry_source}. Additional display simplification: ${META.geometry_display.simplification_degrees}°. Rendered ${META.rendered_at_utc}. Provider dataset and evidence dates remain separately documented.`;
 renderResearchOverview();
+renderObservationAge();
+
+function renderObservationAge() {
+  const age = META.observation_age;
+  if (!age || !DATA.length) return;
+  const date = day => new Date(day + 'T00:00:00Z').toLocaleDateString('en-GB',
+    {day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC'});
+  $('age-caption').textContent = 'All ' + number(DATA.length) + ' IPs · ' + date(age.as_of);
+  for (const [key, label] of [['recent', 'Last 30 days'], ['earlier', '30+ days ago'], ['undated', 'No last-seen date']]) {
+    const segment = document.createElement('span');
+    segment.className = 'age-' + key;
+    segment.style.flexGrow = age[key];
+    if (age[key]) $('age-track').append(segment);
+    const field = document.createElement('div');
+    field.append(text('dt',label,'age-' + key), text('dd',number(age[key])));
+    $('age-counts').append(field);
+  }
+  $('age-window').textContent = 'The 30-day window runs from ' + date(age.start) + ' through ' +
+    date(age.as_of) + '.' + (age.latest ? ' Latest reported day was ' + date(age.latest) + '.' : '');
+  $('observation-age').hidden = false;
+}
 
 function renderResearchOverview() {
   for (const [id, value] of [['catalog-records', META.overview?.evidence_records], ['master-values', META.overview?.distinct_master_values]]) {

@@ -8,6 +8,12 @@ The [live map](https://ella-bakshi.github.io/ai-attacker-threat-research/) and [
 
 The map counts selected **unique IP addresses**. Canonical records count source memberships and observations, including hashes, domains, paths and patterns; several records can describe one IP. The master deduplicates exact type/value pairs and also retains separately labeled master-only historical values. These totals measure different things. A review can resolve a hash identity or change an address's evidence classification without changing the map's IP total.
 
+## Last observations
+
+This panel covers the whole snapshot, even when a map filter is active. Each IP contributes once, using its latest valid calendar day in `last_seen_values`. The 30-day window includes the UTC build date and the preceding 29 days. A source may omit its timezone, so the panel keeps the calendar date as printed. Earlier observations and addresses without a usable date have separate counts. Malformed and future dates are excluded.
+
+This is a measure of evidence age. A report may describe a historical event, a host or a specific service. The latest date for an IP cannot establish that every associated service was present that day. Silence from a source cannot establish a shutdown. Publication dates, enrichment times and build times never substitute for missing evidence.
+
 ## Automatic service
 
 The [refresh workflow](../.github/workflows/refresh-ip-map.yml) runs when the IP CSV or its configured source/rendering inputs change on `main`, or through **Actions → Refresh IP overview and publish map → Run workflow**. A build job with read-only repository access downloads open snapshots, fills ASN and location fields, and renders HTML/SVG. A separate job commits only the generated inventory and map files; the deployment job publishes the map to GitHub Pages. No Censys, Shodan or IPinfo key is required. Indicator IPs are not contacted.

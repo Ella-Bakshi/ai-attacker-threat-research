@@ -155,6 +155,38 @@ def observation_date(value):
         return None
 
 
+def observation_age(records, as_of):
+    """Count each IP once by its latest reported calendar day, across sources."""
+    start = as_of - dt.timedelta(days=29)
+    recent = earlier = 0
+    latest = None
+    for row in records:
+        values = row.get('last_seen_values')
+        if not isinstance(values, list):
+            continue
+        last = None
+        for value in values:
+            if not isinstance(value, str) or not re.match(r'^\d{4}-\d{2}-\d{2}(?:[ T]|$)', value):
+                continue
+            try:
+                day = dt.datetime.fromisoformat(value.replace('Z', '+00:00')).date()
+            except ValueError:
+                continue
+            if day <= as_of and (last is None or day > last):
+                last = day
+        if last is None:
+            continue
+        if latest is None or last > latest:
+            latest = last
+        if last >= start:
+            recent += 1
+        else:
+            earlier += 1
+    return dict(as_of=as_of.isoformat(), start=start.isoformat(),
+                latest=latest.isoformat() if latest else None,
+                recent=recent, earlier=earlier, undated=len(records) - recent - earlier)
+
+
 def latest_changes(root, records):
     index_path = root / 'data/index.json'
     if not index_path.is_file():
@@ -321,6 +353,7 @@ def main():
     metadata['overview'] = dict(evidence_records=count(summary.get('all_categorized_records_including_supplement')),
                                 distinct_master_values=count(summary.get('master_distinct_type_value')))
     metadata['latest_changes'] = latest_changes(root, records)
+    metadata['observation_age'] = observation_age(records, parsed_at.astimezone(dt.timezone.utc).date())
     substitutions = dict(STYLE=STYLE.replace('__FONT_DATA__',font_data), WORLD=world, SCRIPT=SCRIPT, DATA=safe_json(records), META=safe_json(metadata))
     rendered = re.sub(r'__(STYLE|WORLD|SCRIPT|DATA|META)__', lambda match: substitutions[match.group(1)], BODY)
     out = root / 'maps'

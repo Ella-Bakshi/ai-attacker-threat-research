@@ -2,6 +2,20 @@
 
 Reviewed **21 November 2026**. This directory records useful reporting, discovery collections and collection-design references from the extended hunt. It is a reading and monitoring resource, separate from the indicator catalog. A linked page can be useful without supplying an admissible IOC. Dates below are publication or update dates, not automatically attack dates. This is a finite reviewed selection, with additional source windows and unresolved candidates retained privately.
 
+## Comparing geographic coverage · 25 December 2026
+
+The [25 December inventory](https://github.com/Ella-Bakshi/ai-attacker-threat-research/blob/e69d4646626fc370e890cd9ea654d7336f114bb3/data/ip-overview.csv) contains 12,080 unique IPs across all evidence classes. [DB-IP City Lite](https://db-ip.com/db/download/ip-to-city-lite) estimates 1,851 in mainland China (15.3%) and 1,981 in Hong Kong (16.4%). The map groups these separately by `country_code`. Of the 1,851, 1,822 have only the deployment-lead category and 619 have no last-seen date. The two groups can overlap.
+
+[IPtoASN](https://iptoasn.com/) supplies a separate country field. In this snapshot 3,273 addresses have `asn_country_code` equal to CN, including 1,842 that DB-IP also places there. Switching fields would reclassify existing observations. Neither field identifies an operator or victim.
+
+| Comparison | What the source measured |
+|---|---|
+| [Censys ARC overview](https://aof.censys.com/#overview) · 25 December, 15:52 UTC build | The all-framework country chart displayed 593 for China and 1,242 for Hong Kong. Censys distinguishes an IP from a console. Its chart of arrivals and departures flags short gaps as provisional. Its daily observations and this cumulative inventory cover different populations. |
+| [Recorded Future](https://www.recordedfuture.com/blog/ai-assisted-attack-infrastructure) · 1–28 November | Mainland China accounted for 16.1% of its validated hosts and Hong Kong for 13.9%. The study also documents turnover within the month. |
+| [AhnLab, Table 1](https://asec.ahnlab.com/en/95845/) · October DB-IP Country Lite edition | A sample of 600 ARTEX-related IPs included 119 in China and 67 in Hong Kong. The [Chinese-language summary](https://www.ahnlab.com/cn/contents/content-center/36374) describes the research population. |
+
+These comparisons cannot establish a count of missing addresses. A valid coverage comparison requires the same observation period, frameworks, geographic labels and unit of measurement. The [map methodology](enrichment-and-map.md#last-observations) explains how we handle missing dates.
+
 ## Original incident reports and advisories
 
 | Source | Date | What it contributes and how to use it |
