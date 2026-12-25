@@ -353,6 +353,15 @@ def main():
     metadata['overview'] = dict(evidence_records=count(summary.get('all_categorized_records_including_supplement')),
                                 distinct_master_values=count(summary.get('master_distinct_type_value')))
     metadata['latest_changes'] = latest_changes(root, records)
+    metadata['incident_context'] = summary.get('incident_context', [])
+    review = summary.get('latest_evidence_review', {})
+    review_day = observation_date(review.get('report_date'))
+    report = review.get('report', '')
+    if (review_day and re.fullmatch(r'tools/[a-z0-9-]+\.md', report)
+            and (root / report).is_file()):
+        metadata['evidence_review'] = dict(
+            date=review_day, label=review['label'],
+            url='https://github.com/Ella-Bakshi/ai-attacker-threat-research/blob/main/' + report)
     metadata['observation_age'] = observation_age(records, parsed_at.astimezone(dt.timezone.utc).date())
     substitutions = dict(STYLE=STYLE.replace('__FONT_DATA__',font_data), WORLD=world, SCRIPT=SCRIPT, DATA=safe_json(records), META=safe_json(metadata))
     rendered = re.sub(r'__(STYLE|WORLD|SCRIPT|DATA|META)__', lambda match: substitutions[match.group(1)], BODY)

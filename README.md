@@ -1,6 +1,6 @@
 # AI Attacker Threat Research
 
-Research into the abuse of AI offensive frameworks and AI-assisted malware development, with sources, dates, scoped confidence and reproducible static evidence. Snapshot updated **25 December 2026**.
+Research into the abuse of AI offensive frameworks and AI-assisted malware development, with sources, dates, scoped confidence and reproducible static evidence. Evidence reviewed **26 December 2026**.
 
 ## IP overview and map
 
@@ -15,6 +15,8 @@ The main CSV contains IP, source-observation timestamp, ASN, hosting/network org
 The inventory total counts unique IP addresses across evidence classes. It does not count active AI agents, successful attacks or systems targeting a particular country. The current catalog has **22,988 canonical source records**. The master has **24,229 distinct type/value pairs**, including **3,728 master-only historical values**. These counts include hashes, domains, paths, patterns and multiple source memberships for one IP. They differ from the map's selected unique-IP count.
 
 ## Tool index
+
+The [26 December follow-up](tools/2026-12-26-chinese-language-followup.md) distinguishes assessments from confirmed data loss in a payment investigation and traces two Chinese-language incident reports to their original cases. The map includes new case notes for two existing entries.
 
 [Chinese-language review](tools/2026-12-25-chinese-language-review.md) covers 32 public labels. Ten project identities were added. The [hospital case](reports/2026/2026-12-25-chinese-language-review/README.md) contributes one historical IP, eight file digests and ten contextual filenames. The map now covers **12,081 unique IPs**.
 
@@ -134,6 +136,9 @@ The separate [India AI campaign supplement](india/additional-ai-campaigns/README
 The [catalog](data/catalog.csv) links each record to its evidence source. Account-only exports and review notes stay private. [Attribution and reuse notice](NOTICE.md)
 
 ## Browse dated reports
+
+### 2026-12-26
+- [Chinese-language incident follow-up and publisher attribution](tools/2026-12-26-chinese-language-followup.md) updates four registry entries. No new indicators were admitted.
 
 ### 2026-12-25
 - [Chinese-language coverage and the DesRedTeam hospital investigation](reports/2026/2026-12-25-chinese-language-review/README.md) adds 19 source-attributed records.

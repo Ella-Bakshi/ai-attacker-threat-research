@@ -31,7 +31,7 @@
   "independent_public_artifact_software_fingerprints": 2,
   "independent_public_artifact_unverified_siblings": 2,
   "independent_public_artifact_shared_contexts": 6,
-  "latest_review_date": "2026-12-25",
+  "latest_review_date": "2026-12-26",
   "first_party_seed_observations": 2,
   "first_party_http_requests": 2,
   "compact_catalog_records": 22758,
@@ -3989,5 +3989,38 @@
     "new_tool_identities": 10,
     "newly_selected_literal_IPs": 1,
     "scope": "QiAnXin hospital case. One direct historical callback, eight file hashes and ten contextual filenames. Registry provenance review and Chinese-language reporting."
-  }
+  },
+  "latest_evidence_review": {
+    "report_date": "2026-12-26",
+    "reviewed_at_utc": "2026-12-25T19:00:40+00:00",
+    "report": "tools/2026-12-26-chinese-language-followup.md",
+    "label": "Chinese-language review",
+    "scope": "Case attribution and publisher identities",
+    "labels_reviewed": 32,
+    "updated_registry_entries": [
+      "ARTEX",
+      "CyberStrikeAI",
+      "Strix",
+      "Cairn"
+    ],
+    "new_canonical_memberships": 0,
+    "new_master_values": 0,
+    "newly_selected_literal_IPs": 0
+  },
+  "incident_context": [
+    {
+      "title": "Payment provider investigation",
+      "source_url": "https://socradar.io/blog/ai-agents-compromised-payment-processors-737793-cards/",
+      "record_ids": [
+        "DEC06-A62C306DD101303B",
+        "DEC06-DD79BA0E4DB8BF44"
+      ],
+      "reviewed_on": "2026-12-26",
+      "notes": {
+        "Strix": "SOCRadar logged 28 assessments across 26 providers from 17 to 25 November 2026. The count does not establish 26 breaches.",
+        "Cairn": "SOCRadar attributed bulk card theft to Cairn with medium confidence based on worker artifacts. Controller logs were unavailable.",
+        "Scope": "This is a case timeline. It gives no observation date or separate theft attribution for this IP."
+      }
+    }
+  ]
 }

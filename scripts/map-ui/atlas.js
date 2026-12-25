@@ -105,6 +105,16 @@ function renderResearchOverview() {
   const report = $('latest-report');
   report.hidden = !latest.report_url;
   if (latest.report_url) report.href = latest.report_url;
+  const followup = META.evidence_review;
+  if (followup && followup.date > latest.date) {
+    const line = text('div', '');
+    const link = text('a', `${dateLabel(followup.date)} · ${followup.label} ↗`, 'text-link');
+    link.href = followup.url;
+    link.target = '_blank';
+    link.rel = 'noopener noreferrer';
+    line.append(link);
+    $('latest-changes').append(line);
+  }
   $('latest-changes').hidden = false;
 }
 
@@ -220,6 +230,12 @@ function renderRecord(row){const body=$('detail-body');body.replaceChildren();if
   const score=text('div','','score-block'),line=text('div','','score-line'),num=text('span',row.confidence_score==null?'—':row.confidence_score,'score-number');num.append(text('small',' / 100'));line.append(num,text('span',tier(row),'score-tier'));score.append(line,text('p',row.confidence_basis||'No scoring basis supplied.','basis'),text('p','Evidence rubric · not a probability of maliciousness.','legend-note'));body.append(score);
   body.append(facts([['Source review',arr(row,'source_review_states').map(v=>reviewLabels[v]||label(v))],['Review scope',row.source_review_scope],['Latest source review UTC',row.source_review_latest_at_utc]]),detailListSection('Unresolved source memberships',arr(row,'source_review_unresolved_details')));
   body.append(facts([['Framework',arr(row,'frameworks')],['Network role',arr(row,'network_roles')],['Campaign',arr(row,'campaigns')],['ASN',row.asn],['Network',row.hosting],['India scope',arr(row,'india_targeting_scopes')],['India C2',row.india_campaign_c2_supported===true?'Supported in the same source record':'Not established by same-record evidence'],['Our analysis',row.self_derived?'Yes · independent derivation or verification':'No']]));
+  for (const context of META.incident_context || []) {
+    if (arr(row, 'source_urls').includes(context.source_url)
+        && context.record_ids.some(id => arr(row, 'record_ids').includes(id))) {
+      body.append(detailSection(context.title, [...Object.entries(context.notes), ['Reviewed', context.reviewed_on]]));
+    }
+  }
   body.append(text('div','Source references','section-label'));const list=text('ol','','source-list');let count=0;
   for(const source of arr(row,'source_urls')){try{const url=new URL(source);if(!['http:','https:'].includes(url.protocol)||/^\d{1,3}(\.\d{1,3}){3}$/.test(url.hostname)||url.hostname.includes(':'))continue;const item=text('li',''),a=text('a',url.hostname.replace(/^www\./,'')+' ↗');a.href=url.href;a.target='_blank';a.rel='noopener noreferrer';item.append(a,text('small',url.pathname.length>65?url.pathname.slice(0,65)+'…':url.pathname));list.append(item);count++;}catch{}}
   if(count)body.append(list);else body.append(text('p','Use the source record IDs below to trace this observation.','basis'));
