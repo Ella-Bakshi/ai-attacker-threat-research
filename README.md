@@ -12,11 +12,13 @@ The main CSV contains IP, source-observation timestamp, ASN, hosting/network org
 
 **This is a research inventory, not an automatic block list.** Review the [evidence classes and reliability limits](docs/indicator-reliability.md) before enforcement.
 
-The inventory total counts unique IP addresses across evidence classes. It does not count active AI agents, successful attacks or systems targeting a particular country. The current catalog has **22,969 canonical source records**. The master has **24,210 distinct type/value pairs**, including **3,728 master-only historical values**. These counts include hashes, domains, paths, patterns and multiple source memberships for one IP. They differ from the map's selected unique-IP count.
+The inventory total counts unique IP addresses across evidence classes. It does not count active AI agents, successful attacks or systems targeting a particular country. The current catalog has **22,988 canonical source records**. The master has **24,229 distinct type/value pairs**, including **3,728 master-only historical values**. These counts include hashes, domains, paths, patterns and multiple source memberships for one IP. They differ from the map's selected unique-IP count.
 
 ## Tool index
 
-[**70 project identities and resources**](tools/README.md) · [25 December framework review](tools/2026-12-25-evidence-review.md). The registry separates release history, observed use and unresolved attribution. [Source identification hypotheses](tools/source-identification-hypotheses.json) remain separate from the incident catalog.
+[Chinese-language review](tools/2026-12-25-chinese-language-review.md) covers 32 public labels. Ten project identities were added. The [hospital case](reports/2026/2026-12-25-chinese-language-review/README.md) contributes one historical IP, eight file digests and ten contextual filenames. The map now covers **12,081 unique IPs**.
+
+[**80 project identities and resources**](tools/README.md) · [25 December framework review](tools/2026-12-25-evidence-review.md). The registry separates release history, observed use and unresolved attribution. [Source identification hypotheses](tools/source-identification-hypotheses.json) remain separate from the incident catalog.
 
 ## Our findings
 
@@ -88,7 +90,7 @@ The [25 December report](reports/2026/2026-12-25-daily-hunt/README.md) adds 15 f
 
 The [22 December report](reports/2026/2026-12-22-daily-hunt/README.md) adds **20 contextual host artifacts** from [Lupovis](https://www.lupovis.io/blog/ai-agent-lost-foothold-ransomware-cron). These names and paths require corroboration. No new addresses or confirmed command servers were added.
 
-The [21 December review](reports/2026/2026-12-21-daily-hunt/README.md) adds **16 incident indicators** and **35 contextual artifacts** from five publishers. Seven addresses are new to the map and two gain additional evidence. The map now covers **12,080 unique IPs**. None of these additions establishes a new command server.
+The [21 December review](reports/2026/2026-12-21-daily-hunt/README.md) adds **16 incident indicators** and **35 contextual artifacts** from five publishers. Seven addresses are new to the map and two gain additional evidence. That review brought the map to **12,080 unique IPs**. None of these additions establishes a new command server.
 
 The [18 December review](reports/2026/2026-12-18-daily-hunt/README.md) adds **28 file hashes**, **11 historical traffic sources** confirmed by Apify and **53 contextual records**. The map then covered **12,073 unique IPs**. Apify cautions that traffic may have passed through proxies or compromised hosts. We identified no new command servers.
 
@@ -101,7 +103,7 @@ The original main-record cohorts contain **18 ARTEX-associated** and **9 CyberSt
 - [ARTEX incident indicators](frameworks/ARTEX/README.md)
 - [CyberStrikeAI incident indicators](frameworks/CyberStrikeAI/README.md)
 - [Research appendices](research/README.md)
-- [Compact research catalog](data/catalog.csv) and [master union](data/ALL-FOUND-master.csv): 24,210 distinct type/value records across evidence classes, not a count of malicious systems
+- [Compact research catalog](data/catalog.csv) and [master union](data/ALL-FOUND-master.csv): 24,229 distinct type/value records across evidence classes, not a count of malicious systems
 
 ## India-related evidence
 
@@ -134,6 +136,7 @@ The [catalog](data/catalog.csv) links each record to its evidence source. Accoun
 ## Browse dated reports
 
 ### 2026-12-25
+- [Chinese-language coverage and the DesRedTeam hospital investigation](reports/2026/2026-12-25-chinese-language-review/README.md) adds 19 source-attributed records.
 
 - [ARTEX travel artifacts, SaaS telemetry and CyberStrikeAI case timelines](reports/2026/2026-12-25-daily-hunt/README.md) adds 22 contextual records.
 

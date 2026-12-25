@@ -7979,5 +7979,445 @@
     "baseline_entry": false,
     "tool_id": "netw0rknoob--vulnclaw",
     "reviewed_at_utc": "2026-12-10T23:53:35.612853+00:00"
+  },
+  {
+    "name": "Z3r0",
+    "aliases": [],
+    "category": "Security assessment workbench",
+    "what_it_does_reported": "The maintainer describes project and evidence management for security assessments.",
+    "capability_validation": "Publisher documentation reviewed for project identity only. No functional testing.",
+    "ai_feature_assessment": "Maintainer description only. No independent assessment of autonomy.",
+    "official_repository": "https://github.com/yv1ing/Z3r0",
+    "repository_full_name": "yv1ing/Z3r0",
+    "repository_id": 1222133394,
+    "upstream_identity_qualification": "GitHub resolves Aethena-Lab/Z3r0 and yv1ing/Z3r0 to repository ID 1222133394. Counted once. This is a project identity. A matching dashboard label alone cannot identify an installed build.",
+    "pinned_revision": "659be6359c821db0953eab0da8a7c5168c48f421",
+    "documentation_language": "en",
+    "license": "MIT",
+    "license_qualification": "GitHub repository metadata only. No independent license or redistribution assessment.",
+    "license_source_url": "https://api.github.com/repos/yv1ing/Z3r0",
+    "latest_release": null,
+    "archived": true,
+    "lifecycle_stage": "Archived at review",
+    "lifecycle_basis": "Default branch revision pinned for documentation review. Release history outside this review.",
+    "resources": [
+      {
+        "kind": "Project identity in pinned documentation",
+        "url": "https://github.com/yv1ing/Z3r0/blob/659be6359c821db0953eab0da8a7c5168c48f421/README.md#L34-L36"
+      }
+    ],
+    "observed_abuse": "unestablished",
+    "observed_abuse_basis": "No independently attributable case was established in this language review.",
+    "observed_abuse_primary_sources": [],
+    "observed_abuse_identity_scope": "Identity only.",
+    "exact_incident_repository_link_verified": false,
+    "ioc_status": "No indicators admitted for this project in this review.",
+    "new_network_iocs": 0,
+    "sources": [
+      "https://github.com/yv1ing/Z3r0/blob/659be6359c821db0953eab0da8a7c5168c48f421/README.md#L34-L36"
+    ],
+    "global_novelty_claimed": false,
+    "baseline_entry": false,
+    "tool_id": "yv1ing--z3r0",
+    "reviewed_at_utc": "2026-12-25T18:23:55+00:00",
+    "retrieved_at_utc": "2026-12-25T18:17:13+00:00",
+    "confidence": "High for documented project identity only."
+  },
+  {
+    "name": "Muteki",
+    "aliases": [
+      "無敵"
+    ],
+    "category": "Agent coordination",
+    "what_it_does_reported": "The project describes a workspace for coordinating coding agents.",
+    "capability_validation": "Publisher documentation reviewed for project identity only. No functional testing.",
+    "ai_feature_assessment": "Maintainer description only. No independent assessment of autonomy.",
+    "official_repository": "https://github.com/FishCodeTech/muteki",
+    "repository_full_name": "FishCodeTech/muteki",
+    "repository_id": 1279489980,
+    "upstream_identity_qualification": "The heading identifies Project Muteki and the name 無敵. A benchmark result cannot identify any deployment. This is a project identity. A matching dashboard label alone cannot identify an installed build.",
+    "pinned_revision": "e5aee53cd49bae5a40281fe0374021afe56351d9",
+    "documentation_language": "en",
+    "license": "AGPL-3.0",
+    "license_qualification": "GitHub repository metadata only. No independent license or redistribution assessment.",
+    "license_source_url": "https://api.github.com/repos/FishCodeTech/muteki",
+    "latest_release": null,
+    "archived": false,
+    "lifecycle_stage": "Public repository at review",
+    "lifecycle_basis": "Default branch revision pinned for documentation review. Release history outside this review.",
+    "resources": [
+      {
+        "kind": "Project identity in pinned documentation",
+        "url": "https://github.com/FishCodeTech/muteki/blob/e5aee53cd49bae5a40281fe0374021afe56351d9/README.md#L9-L34"
+      }
+    ],
+    "observed_abuse": "unestablished",
+    "observed_abuse_basis": "No independently attributable case was established in this language review.",
+    "observed_abuse_primary_sources": [],
+    "observed_abuse_identity_scope": "Identity only.",
+    "exact_incident_repository_link_verified": false,
+    "ioc_status": "No indicators admitted for this project in this review.",
+    "new_network_iocs": 0,
+    "sources": [
+      "https://github.com/FishCodeTech/muteki/blob/e5aee53cd49bae5a40281fe0374021afe56351d9/README.md#L9-L34"
+    ],
+    "global_novelty_claimed": false,
+    "baseline_entry": false,
+    "tool_id": "fishcodetech--muteki",
+    "reviewed_at_utc": "2026-12-25T18:23:55+00:00",
+    "retrieved_at_utc": "2026-12-25T18:17:00+00:00",
+    "confidence": "High for documented project identity only."
+  },
+  {
+    "name": "Pojun",
+    "aliases": [
+      "破军"
+    ],
+    "category": "Security assessment reporting",
+    "what_it_does_reported": "The project describes agent-assisted security assessments and reporting.",
+    "capability_validation": "Publisher documentation reviewed for project identity only. No functional testing.",
+    "ai_feature_assessment": "Maintainer description only. No independent assessment of autonomy.",
+    "official_repository": "https://github.com/chu0119/Pojun",
+    "repository_full_name": "chu0119/Pojun",
+    "repository_id": 1412274511,
+    "upstream_identity_qualification": "The repository identifies the project as 破军 Pojun. A similarly named fork has a different repository ID. Vendor lineage claims apply to the investigated copy. This is a project identity. A matching dashboard label alone cannot identify an installed build.",
+    "pinned_revision": "7bd23d7e9cc6fba6bd605b42ff235ec947772c1d",
+    "documentation_language": "zh",
+    "license": "AGPL-3.0",
+    "license_qualification": "GitHub repository metadata only. No independent license or redistribution assessment.",
+    "license_source_url": "https://api.github.com/repos/chu0119/Pojun",
+    "latest_release": null,
+    "archived": false,
+    "lifecycle_stage": "Public repository at review",
+    "lifecycle_basis": "Default branch revision pinned for documentation review. Release history outside this review.",
+    "resources": [
+      {
+        "kind": "Project identity in pinned documentation",
+        "url": "https://github.com/chu0119/Pojun/blob/7bd23d7e9cc6fba6bd605b42ff235ec947772c1d/README.md#L7-L11"
+      }
+    ],
+    "observed_abuse": "reported",
+    "observed_abuse_basis": "TrendAI reports activity under the POJUN name in Case 2. The precise revision and authorship of the observed variant remain unknown.",
+    "observed_abuse_primary_sources": [
+      "https://www.trendaisecurity.com/zh-tw/resources-insights/research/tracking-artex-targeting-japan"
+    ],
+    "observed_abuse_identity_scope": "Published family name only. The exact repository and revision of the observed software are unknown.",
+    "exact_incident_repository_link_verified": false,
+    "ioc_status": "No indicators admitted for this project in this review.",
+    "new_network_iocs": 0,
+    "sources": [
+      "https://github.com/chu0119/Pojun/blob/7bd23d7e9cc6fba6bd605b42ff235ec947772c1d/README.md#L7-L11",
+      "https://www.trendaisecurity.com/zh-tw/resources-insights/research/tracking-artex-targeting-japan"
+    ],
+    "global_novelty_claimed": false,
+    "baseline_entry": false,
+    "tool_id": "chu0119--pojun",
+    "reviewed_at_utc": "2026-12-25T18:23:55+00:00",
+    "retrieved_at_utc": "2026-12-25T18:16:57+00:00",
+    "confidence": "High for documented project identity only."
+  },
+  {
+    "name": "Sophon",
+    "aliases": [],
+    "category": "Security assessment workbench",
+    "what_it_does_reported": "The author describes a workbench for authorized security testing.",
+    "capability_validation": "Publisher documentation reviewed for project identity only. No functional testing.",
+    "ai_feature_assessment": "Maintainer description only. No independent assessment of autonomy.",
+    "official_repository": "https://github.com/i11us0ry/Sophon",
+    "repository_full_name": "i11us0ry/Sophon",
+    "repository_id": 1453799368,
+    "upstream_identity_qualification": "The Chinese introduction distinguishes this project from unrelated data platforms and assistants. This is a project identity. A matching dashboard label alone cannot identify an installed build.",
+    "pinned_revision": "c745f88e2660ac64a3251728cbd6cbc719785a6d",
+    "documentation_language": "zh",
+    "license": null,
+    "license_qualification": "License unresolved in repository metadata. No redistribution rights inferred.",
+    "license_source_url": "",
+    "latest_release": null,
+    "archived": false,
+    "lifecycle_stage": "Public repository at review",
+    "lifecycle_basis": "Default branch revision pinned for documentation review. Release history outside this review.",
+    "resources": [
+      {
+        "kind": "Project identity in pinned documentation",
+        "url": "https://github.com/i11us0ry/Sophon/blob/c745f88e2660ac64a3251728cbd6cbc719785a6d/README.md#L2-L4"
+      }
+    ],
+    "observed_abuse": "unestablished",
+    "observed_abuse_basis": "No independently attributable case was established in this language review.",
+    "observed_abuse_primary_sources": [],
+    "observed_abuse_identity_scope": "Identity only.",
+    "exact_incident_repository_link_verified": false,
+    "ioc_status": "No indicators admitted for this project in this review.",
+    "new_network_iocs": 0,
+    "sources": [
+      "https://github.com/i11us0ry/Sophon/blob/c745f88e2660ac64a3251728cbd6cbc719785a6d/README.md#L2-L4"
+    ],
+    "global_novelty_claimed": false,
+    "baseline_entry": false,
+    "tool_id": "i11us0ry--sophon",
+    "reviewed_at_utc": "2026-12-25T18:23:55+00:00",
+    "retrieved_at_utc": "2026-12-25T18:18:59+00:00",
+    "confidence": "High for documented project identity only."
+  },
+  {
+    "name": "Ars0n Framework v2",
+    "aliases": [],
+    "category": "Security research software",
+    "what_it_does_reported": "The maintainer presents the second generation of a security research project.",
+    "capability_validation": "Publisher documentation reviewed for project identity only. No functional testing.",
+    "ai_feature_assessment": "Maintainer description only. No independent assessment of autonomy.",
+    "official_repository": "https://github.com/R-s0n/ars0n-framework-v2",
+    "repository_full_name": "R-s0n/ars0n-framework-v2",
+    "repository_id": 909883429,
+    "upstream_identity_qualification": "The README names version 2. Earlier generations and related data repositories have different identities. This is a project identity. A matching dashboard label alone cannot identify an installed build.",
+    "pinned_revision": "863291983fb1e52c47c99cbffdb27759ce196ccf",
+    "documentation_language": "en",
+    "license": "GPL-3.0",
+    "license_qualification": "GitHub repository metadata only. No independent license or redistribution assessment.",
+    "license_source_url": "https://api.github.com/repos/R-s0n/ars0n-framework-v2",
+    "latest_release": null,
+    "archived": false,
+    "lifecycle_stage": "Public repository at review",
+    "lifecycle_basis": "Default branch revision pinned for documentation review. Release history outside this review.",
+    "resources": [
+      {
+        "kind": "Project identity in pinned documentation",
+        "url": "https://github.com/R-s0n/ars0n-framework-v2/blob/863291983fb1e52c47c99cbffdb27759ce196ccf/README.md#L1-L4"
+      }
+    ],
+    "observed_abuse": "unestablished",
+    "observed_abuse_basis": "No independently attributable case was established in this language review.",
+    "observed_abuse_primary_sources": [],
+    "observed_abuse_identity_scope": "Identity only.",
+    "exact_incident_repository_link_verified": false,
+    "ioc_status": "No indicators admitted for this project in this review.",
+    "new_network_iocs": 0,
+    "sources": [
+      "https://github.com/R-s0n/ars0n-framework-v2/blob/863291983fb1e52c47c99cbffdb27759ce196ccf/README.md#L1-L4"
+    ],
+    "global_novelty_claimed": false,
+    "baseline_entry": false,
+    "tool_id": "r-s0n--ars0n-framework-v2",
+    "reviewed_at_utc": "2026-12-25T18:23:55+00:00",
+    "retrieved_at_utc": "2026-12-25T18:17:04+00:00",
+    "confidence": "High for documented project identity only."
+  },
+  {
+    "name": "DesRedTeam",
+    "aliases": [],
+    "category": "Security assessment platform",
+    "what_it_does_reported": "The maintainer describes a platform for authorized assessments.",
+    "capability_validation": "Publisher documentation reviewed for project identity only. No functional testing.",
+    "ai_feature_assessment": "Maintainer description only. No independent assessment of autonomy.",
+    "official_repository": "https://github.com/Desred7eam/DesRedTeam",
+    "repository_full_name": "Desred7eam/DesRedTeam",
+    "repository_id": 1332247470,
+    "upstream_identity_qualification": "The documentation heading names version 3.0. This does not establish the version in the October investigation. This is a project identity. A matching dashboard label alone cannot identify an installed build.",
+    "pinned_revision": "0f7a3b8df2ba45b46c8112aefce3ef35c02fb33a",
+    "documentation_language": "zh",
+    "license": null,
+    "license_qualification": "License unresolved in repository metadata. No redistribution rights inferred.",
+    "license_source_url": "",
+    "latest_release": null,
+    "archived": false,
+    "lifecycle_stage": "Public repository at review",
+    "lifecycle_basis": "Default branch revision pinned for documentation review. Release history outside this review.",
+    "resources": [
+      {
+        "kind": "Project identity in pinned documentation",
+        "url": "https://github.com/Desred7eam/DesRedTeam/blob/0f7a3b8df2ba45b46c8112aefce3ef35c02fb33a/README.md#L1-L18"
+      }
+    ],
+    "observed_abuse": "reported",
+    "observed_abuse_basis": "QiAnXin linked the product name to an October hospital investigation. The authors assessed AI participation with high confidence and left the model and degree of autonomy open.",
+    "observed_abuse_primary_sources": [
+      "https://ti.qianxin.com/blog/articles/in-depth-forensics-of-a-four-hour-attack-chain-and-two-independent-nodes-cn"
+    ],
+    "observed_abuse_identity_scope": "Published family name only. The exact repository and revision of the observed software are unknown.",
+    "exact_incident_repository_link_verified": false,
+    "ioc_status": "Historical incident records at family level.",
+    "new_network_iocs": 1,
+    "sources": [
+      "https://github.com/Desred7eam/DesRedTeam/blob/0f7a3b8df2ba45b46c8112aefce3ef35c02fb33a/README.md#L1-L18",
+      "https://ti.qianxin.com/blog/articles/in-depth-forensics-of-a-four-hour-attack-chain-and-two-independent-nodes-cn"
+    ],
+    "global_novelty_claimed": false,
+    "baseline_entry": false,
+    "tool_id": "desred7eam--desredteam",
+    "reviewed_at_utc": "2026-12-25T18:23:55+00:00",
+    "retrieved_at_utc": "2026-12-25T18:16:59+00:00",
+    "confidence": "High for documented project identity only."
+  },
+  {
+    "name": "RedWitness",
+    "aliases": [],
+    "category": "AI application assessment",
+    "what_it_does_reported": "The project describes authorized security checks for AI applications.",
+    "capability_validation": "Publisher documentation reviewed for project identity only. No functional testing.",
+    "ai_feature_assessment": "Maintainer description only. No independent assessment of autonomy.",
+    "official_repository": "https://github.com/capture0x/redwitness",
+    "repository_full_name": "capture0x/redwitness",
+    "repository_id": 1474993291,
+    "upstream_identity_qualification": "The named project is distinct from incident evidence and from forks with the same repository name. This is a project identity. A matching dashboard label alone cannot identify an installed build.",
+    "pinned_revision": "9e88b326545d993e1de51023dd2ddfca53519fa4",
+    "documentation_language": "en",
+    "license": "AGPL-3.0",
+    "license_qualification": "GitHub repository metadata only. No independent license or redistribution assessment.",
+    "license_source_url": "https://api.github.com/repos/capture0x/redwitness",
+    "latest_release": null,
+    "archived": false,
+    "lifecycle_stage": "Public repository at review",
+    "lifecycle_basis": "Default branch revision pinned for documentation review. Release history outside this review.",
+    "resources": [
+      {
+        "kind": "Project identity in pinned documentation",
+        "url": "https://github.com/capture0x/redwitness/blob/9e88b326545d993e1de51023dd2ddfca53519fa4/README.md#L47"
+      }
+    ],
+    "observed_abuse": "unestablished",
+    "observed_abuse_basis": "No independently attributable case was established in this language review.",
+    "observed_abuse_primary_sources": [],
+    "observed_abuse_identity_scope": "Identity only.",
+    "exact_incident_repository_link_verified": false,
+    "ioc_status": "No indicators admitted for this project in this review.",
+    "new_network_iocs": 0,
+    "sources": [
+      "https://github.com/capture0x/redwitness/blob/9e88b326545d993e1de51023dd2ddfca53519fa4/README.md#L47"
+    ],
+    "global_novelty_claimed": false,
+    "baseline_entry": false,
+    "tool_id": "capture0x--redwitness",
+    "reviewed_at_utc": "2026-12-25T18:23:55+00:00",
+    "retrieved_at_utc": "2026-12-25T18:16:56+00:00",
+    "confidence": "High for documented project identity only."
+  },
+  {
+    "name": "Vulnerator AI",
+    "aliases": [],
+    "category": "Security assessment agent",
+    "what_it_does_reported": "The maintainer describes an agent for security assessments.",
+    "capability_validation": "Publisher documentation reviewed for project identity only. No functional testing.",
+    "ai_feature_assessment": "Maintainer description only. No independent assessment of autonomy.",
+    "official_repository": "https://github.com/irraz/vulnerator-ai",
+    "repository_full_name": "irraz/vulnerator-ai",
+    "repository_id": 1420920398,
+    "upstream_identity_qualification": "The project uses the name Vulnerator AI. Older similarly named reporting utilities remain separate. This is a project identity. A matching dashboard label alone cannot identify an installed build.",
+    "pinned_revision": "c904ded6b47eb6a65467339604f5dcdcf7f0311c",
+    "documentation_language": "en",
+    "license": "MIT",
+    "license_qualification": "GitHub repository metadata only. No independent license or redistribution assessment.",
+    "license_source_url": "https://api.github.com/repos/irraz/vulnerator-ai",
+    "latest_release": null,
+    "archived": false,
+    "lifecycle_stage": "Public repository at review",
+    "lifecycle_basis": "Default branch revision pinned for documentation review. Release history outside this review.",
+    "resources": [
+      {
+        "kind": "Project identity in pinned documentation",
+        "url": "https://github.com/irraz/vulnerator-ai/blob/c904ded6b47eb6a65467339604f5dcdcf7f0311c/README.md#L86"
+      }
+    ],
+    "observed_abuse": "unestablished",
+    "observed_abuse_basis": "No independently attributable case was established in this language review.",
+    "observed_abuse_primary_sources": [],
+    "observed_abuse_identity_scope": "Identity only.",
+    "exact_incident_repository_link_verified": false,
+    "ioc_status": "No indicators admitted for this project in this review.",
+    "new_network_iocs": 0,
+    "sources": [
+      "https://github.com/irraz/vulnerator-ai/blob/c904ded6b47eb6a65467339604f5dcdcf7f0311c/README.md#L86"
+    ],
+    "global_novelty_claimed": false,
+    "baseline_entry": false,
+    "tool_id": "irraz--vulnerator-ai",
+    "reviewed_at_utc": "2026-12-25T18:23:55+00:00",
+    "retrieved_at_utc": "2026-12-25T18:17:03+00:00",
+    "confidence": "High for documented project identity only."
+  },
+  {
+    "name": "Vigolium",
+    "aliases": [],
+    "category": "Security review software",
+    "what_it_does_reported": "The project describes conventional and AI-assisted software review.",
+    "capability_validation": "Publisher documentation reviewed for project identity only. No functional testing.",
+    "ai_feature_assessment": "Maintainer description only. No independent assessment of autonomy.",
+    "official_repository": "https://github.com/vigolium/vigolium",
+    "repository_full_name": "vigolium/vigolium",
+    "repository_id": 1176032914,
+    "upstream_identity_qualification": "This entry identifies the main project and excludes its separately maintained integrations. This is a project identity. A matching dashboard label alone cannot identify an installed build.",
+    "pinned_revision": "ef97262bb49d5604f9c96ca36ae1a5e632e49903",
+    "documentation_language": "en",
+    "license": null,
+    "license_qualification": "License unresolved in repository metadata. No redistribution rights inferred.",
+    "license_source_url": "",
+    "latest_release": null,
+    "archived": false,
+    "lifecycle_stage": "Public repository at review",
+    "lifecycle_basis": "Default branch revision pinned for documentation review. Release history outside this review.",
+    "resources": [
+      {
+        "kind": "Project identity in pinned documentation",
+        "url": "https://github.com/vigolium/vigolium/blob/ef97262bb49d5604f9c96ca36ae1a5e632e49903/README.md#L4-L18"
+      }
+    ],
+    "observed_abuse": "unestablished",
+    "observed_abuse_basis": "No independently attributable case was established in this language review.",
+    "observed_abuse_primary_sources": [],
+    "observed_abuse_identity_scope": "Identity only.",
+    "exact_incident_repository_link_verified": false,
+    "ioc_status": "No indicators admitted for this project in this review.",
+    "new_network_iocs": 0,
+    "sources": [
+      "https://github.com/vigolium/vigolium/blob/ef97262bb49d5604f9c96ca36ae1a5e632e49903/README.md#L4-L18"
+    ],
+    "global_novelty_claimed": false,
+    "baseline_entry": false,
+    "tool_id": "vigolium--vigolium",
+    "reviewed_at_utc": "2026-12-25T18:23:55+00:00",
+    "retrieved_at_utc": "2026-12-25T18:17:07+00:00",
+    "confidence": "High for documented project identity only."
+  },
+  {
+    "name": "Zen-AI-Pentest",
+    "aliases": [],
+    "category": "Security assessment software",
+    "what_it_does_reported": "The project describes AI-assisted assessments and compliance reporting.",
+    "capability_validation": "Publisher documentation reviewed for project identity only. No functional testing.",
+    "ai_feature_assessment": "Maintainer description only. No independent assessment of autonomy.",
+    "official_repository": "https://github.com/SHAdd0WTAka/Zen-Ai-Pentest",
+    "repository_full_name": "SHAdd0WTAka/Zen-Ai-Pentest",
+    "repository_id": 1145350046,
+    "upstream_identity_qualification": "Registry spelling follows the project overview. Separately published assistants and packages do not establish project ownership. This is a project identity. A matching dashboard label alone cannot identify an installed build.",
+    "pinned_revision": "a32344d8e4c094113c630beeaff131fe06171e12",
+    "documentation_language": "en",
+    "license": "MIT",
+    "license_qualification": "GitHub repository metadata only. No independent license or redistribution assessment.",
+    "license_source_url": "https://api.github.com/repos/SHAdd0WTAka/Zen-Ai-Pentest",
+    "latest_release": null,
+    "archived": false,
+    "lifecycle_stage": "Public repository at review",
+    "lifecycle_basis": "Default branch revision pinned for documentation review. Release history outside this review.",
+    "resources": [
+      {
+        "kind": "Project identity in pinned documentation",
+        "url": "https://github.com/SHAdd0WTAka/Zen-Ai-Pentest/blob/a32344d8e4c094113c630beeaff131fe06171e12/README.md#L33-L35"
+      }
+    ],
+    "observed_abuse": "unestablished",
+    "observed_abuse_basis": "No independently attributable case was established in this language review.",
+    "observed_abuse_primary_sources": [],
+    "observed_abuse_identity_scope": "Identity only.",
+    "exact_incident_repository_link_verified": false,
+    "ioc_status": "No indicators admitted for this project in this review.",
+    "new_network_iocs": 0,
+    "sources": [
+      "https://github.com/SHAdd0WTAka/Zen-Ai-Pentest/blob/a32344d8e4c094113c630beeaff131fe06171e12/README.md#L33-L35"
+    ],
+    "global_novelty_claimed": false,
+    "baseline_entry": false,
+    "tool_id": "shadd0wtaka--zen-ai-pentest",
+    "reviewed_at_utc": "2026-12-25T18:23:55+00:00",
+    "retrieved_at_utc": "2026-12-25T18:17:06+00:00",
+    "confidence": "High for documented project identity only."
   }
 ]

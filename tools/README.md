@@ -1,12 +1,14 @@
 # AI security tooling index
 
-Incident evidence updated **25 December 2026**. Release listings last reviewed on 21 December. This registry covers **70 project identities**, including fourteen added on 21 November, one on 16 November, nine on 15 November and ten on 13 November. Earlier pinned source revisions remain historical inspected references. It includes dedicated security agents, AI-assisted auditing, conventional reconnaissance and adjacent general agents. A project's presence here does not establish maliciousness or a hostile deployment. Capabilities are upstream descriptions, not executed or independently benchmarked results.
+Incident evidence updated **25 December 2026**. Release listings last reviewed on 21 December. This registry covers **80 project identities**, including fourteen added on 21 November, one on 16 November, nine on 15 November and ten on 13 November. Earlier pinned source revisions remain historical inspected references. It includes dedicated security agents, AI-assisted auditing, conventional reconnaissance and adjacent general agents. A project's presence here does not establish maliciousness or a hostile deployment. Capabilities are upstream descriptions, not executed or independently benchmarked results.
 
 [Full JSON](tool-registry.json) · [Importable CSV](tool-registry.csv) · [Our source identification hypotheses](source-identification-hypotheses.json)
 
 Each entry records its owner, aliases, pinned revision, documentation/resources, latest visible release, activity date and meaning, license qualifications, AI-feature assessment, lifecycle evidence and narrowly scoped abuse reporting. Documentation byte hashes identify the inspected source; they are not malware hashes or runtime deployment detectors. This registry is separate from IOC totals and does not add map locations.
 
 ## Reviewed on 25 December 2026
+
+The [Chinese-language review](2026-12-25-chinese-language-review.md) checked 32 labels, added ten documented project identities and preserved unresolved edition and case distinctions. See the [historical hospital case](../reports/2026/2026-12-25-chinese-language-review/README.md) for the evidence behind the DesRedTeam association.
 
 The [25 December framework review](2026-12-25-evidence-review.md) distinguishes Microsoft’s financial cases, checks three reported timelines and separates Cairn operations from victim counts. The [daily report](../reports/2026/2026-12-25-daily-hunt/README.md) documents 15 filenames and seven User-Agent strings.
 
