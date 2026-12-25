@@ -1,9 +1,9 @@
 {
   "schema_version": "1.0",
   "renderer": "scripts/render_ip_map.py",
-  "rendered_at_utc": "2026-12-25T17:49:57.609806+00:00",
+  "rendered_at_utc": "2026-12-25T18:28:53.640360+00:00",
   "input": "data/ip-overview.json",
-  "input_sha256": "40eea441d5092c07415794b58ccabdd1be953ec65160c22b930bc82ad3365ee4",
+  "input_sha256": "e878e428ac4e46443c8687d1bfc5af97acf33f810fa97dbbfc9e9b3cbcd128ae",
   "geometry_source": "Natural Earth public-domain data via AshKyd/geojson-regions India POV; see maps/assets geometry provenance",
   "geometry_asset": "maps/assets/world-india-view.geojson",
   "geometry_sha256": "f16fb034333f7c07f0821cc63eeb7dd3f0818f656f0ba31ed0adcfae2c6240c8",
@@ -14,8 +14,8 @@
     "displayed_vertices": 51270,
     "simplification_degrees": 0
   },
-  "input_unique_ips": 12080,
-  "mapped_unique_ips": 12080,
+  "input_unique_ips": 12081,
+  "mapped_unique_ips": 12081,
   "unmapped_unique_ips": 0,
   "all_categories_default": true,
   "external_runtime_requests_required": false,
@@ -25,15 +25,15 @@
   "ui_reference": "https://github.com/Ella-Bakshi/cctv-scanner-result/tree/b234b7533d7d10933c43727e4f858500c88d587b",
   "embedded_font_sha256": "3100e775e8616cd2611beecfa23a4263d7037586789b43f035236a2e6fbd4c62",
   "overview": {
-    "evidence_records": 22969,
-    "distinct_master_values": 24210
+    "evidence_records": 22988,
+    "distinct_master_values": 24229
   },
   "latest_changes": {
     "date": "2026-12-25",
-    "report_url": "https://github.com/Ella-Bakshi/ai-attacker-threat-research/blob/main/reports/2026/2026-12-25-daily-hunt/README.md",
-    "new_evidence_records": 22,
-    "new_distinct_values": 22,
-    "new_map_ips": 0,
+    "report_url": "https://github.com/Ella-Bakshi/ai-attacker-threat-research/blob/main/reports/2026/2026-12-25-chinese-language-review/README.md",
+    "new_evidence_records": 19,
+    "new_distinct_values": 19,
+    "new_map_ips": 1,
     "dated_ips": 0,
     "observations": []
   },
@@ -42,7 +42,7 @@
     "start": "2026-11-26",
     "latest": "2026-12-14",
     "recent": 1367,
-    "earlier": 5587,
+    "earlier": 5588,
     "undated": 5126
   }
 }
