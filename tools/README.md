@@ -8,7 +8,7 @@ Each entry records its owner, aliases, pinned revision, documentation/resources,
 
 ## Reviewed on 26 December 2026
 
-The [Chinese-language follow-up](2026-12-26-chinese-language-followup.md) adds evidence for ARTEX, CyberStrikeAI, Strix and Cairn. It also documents one publisher’s use of a shared family name across editions. The registry still contains 80 project identities.
+The [Chinese-language follow-up](2026-12-26-chinese-language-followup.md) adds evidence for ARTEX, CyberStrikeAI, Strix, Cairn, Pojun and DesRedTeam. It also checks two numbered repository records against the publisher bylines. The registry still contains 80 project identities.
 
 ## Reviewed on 25 December 2026
 

@@ -16,7 +16,7 @@ The inventory total counts unique IP addresses across evidence classes. It does 
 
 ## Tool index
 
-The [26 December follow-up](tools/2026-12-26-chinese-language-followup.md) distinguishes assessments from confirmed data loss in a payment investigation and traces two Chinese-language incident reports to their original cases. The map includes new case notes for two existing entries.
+The [26 December follow-up](tools/2026-12-26-chinese-language-followup.md) covers a mainland Chinese honeypot observation, Taiwanese incident reports and two distinct clinical investigations. The map adds case notes to nine existing entries across three investigations.
 
 [Chinese-language review](tools/2026-12-25-chinese-language-review.md) covers 32 public labels. Ten project identities were added. The [hospital case](reports/2026/2026-12-25-chinese-language-review/README.md) contributes one historical IP, eight file digests and ten contextual filenames. The map now covers **12,081 unique IPs**.
 
@@ -138,7 +138,7 @@ The [catalog](data/catalog.csv) links each record to its evidence source. Accoun
 ## Browse dated reports
 
 ### 2026-12-26
-- [Chinese-language incident follow-up and publisher attribution](tools/2026-12-26-chinese-language-followup.md) updates four registry entries. No new indicators were admitted.
+- [Chinese-language incident follow-up and publisher attribution](tools/2026-12-26-chinese-language-followup.md) updates six registry entries. No new indicators were admitted.
 
 ### 2026-12-25
 - [Chinese-language coverage and the DesRedTeam hospital investigation](reports/2026/2026-12-25-chinese-language-review/README.md) adds 19 source-attributed records.
