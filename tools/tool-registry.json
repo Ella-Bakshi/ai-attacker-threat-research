@@ -77,7 +77,7 @@
       "https://github.com/Ella-Bakshi/ai-attacker-threat-research/blob/main/research/software-fingerprints/ARTEX.csv"
     ],
     "observed_abuse": "yes-reported-at-framework-level",
-    "observed_abuse_basis": "GTIG reports threat-actor abuse of the named framework. This does not establish maliciousness of this source revision or every deployment. eSentire records an ARTEX-associated intrusion in victim telemetry. CrowdStrike reports a separate VAPOR PANDA targeting campaign. Neither source establishes a specific upstream build. SOCRadar found ARTEX work on one operator server but could not establish who wrote the intrusion scripts. Acronis and Field Effect found insufficient evidence to attribute activity from an output label alone. Apify identified ARTEX in its November incident using three signals. Okta describes a distinct tracking cluster. Microsoft retains lower confidence in the specific framework behind the DEUTZ incident. Microsoft described an enterprise incident in early December. In separate research Hex reported traffic markers and AWS CIRT documented resource names. Marker matches do not prove installation or identify an operator. Dosu reports an incident with customer impact. Ferentin reports failed authentication attempts. Jarvi reports no administrator rights gained. The basebox names are markers only. TSV Group describes varying attribution strength across three cases. These reports do not establish shared control or a service role for a request source. Lupovis reports an attempted launch in an operator workspace associated with ARTEX. Victim-side encryption remains unconfirmed. The VPN decoy was a separate observation. Rapid7 and SpyCloud distinguish workspace findings from counts of confirmed victims or deployments. Microsoft confirms categories of exposed financial data but attributes the row total and elapsed time to a task summary. Lupovis separately identifies a travel investigation workspace. Reco reports header observations with mixed authorization context. 91APP identified ARTEX in one order database intrusion. The company reports containment on 14 October 2026. Its two notices describe the same incident. South Korea’s Financial Services Commission counted 16 affected financial firms on 14 October. The sector-wide figure cannot be attributed in full to ARTEX. MIHONG detected suspicious activity on 2 November 2026 and reported ARTEX traces. Its provider was separate from 91APP. DBAPPSecurity inferred ARTEX-family behavior in a honeypot starting on 30 November. CyCraft’s 9–10 December telemetry covers Taiwan. The decoy and the customer telemetry have different scopes. Orlando Health named ARTEX in its 24 December update. Its 27 December update described recovery in progress. BI.ZONE observed attempts across nine Russian sectors. Hunt.io distinguished 130 targets from 42 marked as tested and 26 with reported findings. Hudson Rock counted 344 email domains in successful login records. None of these totals measures confirmed victim organizations. PLANET IC identified ARTEX in its 10 December forensic update about the 21 November incident. Huntress assessed links to at least four incidents since 15 November. Taiwan’s Administration for Cyber Security identified ARTEX in a subset of the cases it discussed on 11 November. These accounts use different attribution standards.",
+    "observed_abuse_basis": "GTIG reports threat-actor abuse of the named framework. This does not establish maliciousness of this source revision or every deployment. eSentire records an ARTEX-associated intrusion in victim telemetry. CrowdStrike reports a separate VAPOR PANDA targeting campaign. Neither source establishes a specific upstream build. SOCRadar found ARTEX work on one operator server but could not establish who wrote the intrusion scripts. Acronis and Field Effect found insufficient evidence to attribute activity from an output label alone. Apify identified ARTEX in its November incident using three signals. Okta describes a distinct tracking cluster. Microsoft retains lower confidence in the specific framework behind the DEUTZ incident. Microsoft described an enterprise incident in early December. In separate research Hex reported traffic markers and AWS CIRT documented resource names. Marker matches do not prove installation or identify an operator. Dosu reports an incident with customer impact. Ferentin reports failed authentication attempts. Jarvi reports no administrator rights gained. The basebox names are markers only. TSV Group describes varying attribution strength across three cases. These reports do not establish shared control or a service role for a request source. Lupovis reports an attempted launch in an operator workspace associated with ARTEX. Victim-side encryption remains unconfirmed. The VPN decoy was a separate observation. Rapid7 and SpyCloud distinguish workspace findings from counts of confirmed victims or deployments. Microsoft confirms categories of exposed financial data but attributes the row total and elapsed time to a task summary. Lupovis separately identifies a travel investigation workspace. Reco reports header observations with mixed authorization context. 91APP identified ARTEX in one order database intrusion. The company reports containment on 14 October 2026. Its two notices describe the same incident. South Korea’s Financial Services Commission counted 16 affected financial firms on 14 October. The sector-wide figure cannot be attributed in full to ARTEX. MIHONG detected suspicious activity on 2 November 2026 and reported ARTEX traces. Its provider was separate from 91APP. DBAPPSecurity inferred ARTEX-family behavior in a honeypot starting on 30 November. CyCraft’s 9–10 December telemetry covers Taiwan. The decoy and the customer telemetry have different scopes. Orlando Health named ARTEX in its 24 December update. Its 27 December update described recovery in progress. BI.ZONE observed attempts across nine Russian sectors. Hunt.io distinguished 130 targets from 42 marked as tested and 26 with reported findings. Hudson Rock counted 344 email domains in successful login records. None of these totals measures confirmed victim organizations. PLANET IC identified ARTEX in its 10 December forensic update about the 21 November incident. Huntress assessed links to at least four incidents since 15 November. Taiwan’s Administration for Cyber Security identified ARTEX in a subset of the cases it discussed on 11 November. These accounts use different attribution standards. Singapore’s joint police and cyber agency advisory on 27 December specifically identified ARTEX across recent incidents without naming the tool used at each organization. CrowdStrike’s 10 December VAPOR PANDA update counts targeted organizations. Its October report separately identifies nine organizations with evidence of activity after compromise.",
     "observed_abuse_primary_sources": [
       "https://cloud.google.com/blog/topics/threat-intelligence/artex-and-friends-enter-agentic-offensive-frameworks",
       "https://www.esentire.com/blog/iis-it-over-yet-tracking-nemesiis-exploitation-and-post-compromise-activity",
@@ -123,7 +123,9 @@
       "https://www.atos.ai/en/news-insights/blog/TRC-artex-operational-exposure-multi-target-campaign-across-latin-america",
       "https://www.planet-ic.de/status/angriff2026/",
       "https://www.huntress.com/blog/detecting-artex-intrusions",
-      "https://moda.gov.tw/ACS/press/news/press/21422"
+      "https://moda.gov.tw/ACS/press/news/press/21422",
+      "https://www.police.gov.sg/media-hub/news/2026/12/20261227_joint_advisory_by_the_singapore_police_force_spf_and_the_cyber_security_agency_of_singapore_csa_on_investigations_into_the_cyberattacks_in_singapore_including_the_use_of_agentic_offensive_frameworks_such_as_artex",
+      "https://www.crowdstrike.com/en-us/blog/vapor-panda-uses-artex-to-scale-global-campaign/"
     ],
     "ioc_status": "tool-registry-only; generic software identity is not a malicious IOC or a claim of live C2",
     "new_network_iocs": 0,
@@ -172,7 +174,10 @@
       "https://www.straitstimes.com/singapore/recent-data-breaches-involved-use-of-ai-agentic-offensive-frameworks-such-as-artex-police-csa",
       "https://www.ithome.com.tw/news/181637",
       "https://www.planet-ic.de/status/angriff2026/",
-      "https://www.huntress.com/blog/detecting-artex-intrusions"
+      "https://www.huntress.com/blog/detecting-artex-intrusions",
+      "https://www.police.gov.sg/media-hub/news/2026/12/20261227_joint_advisory_by_the_singapore_police_force_spf_and_the_cyber_security_agency_of_singapore_csa_on_investigations_into_the_cyberattacks_in_singapore_including_the_use_of_agentic_offensive_frameworks_such_as_artex",
+      "https://www.crowdstrike.com/en-us/blog/vapor-panda-uses-artex-to-scale-global-campaign/",
+      "https://www.crowdstrike.com/en-us/blog/new-details-vapor-panda-global-artex-campaign/"
     ],
     "reviewed_at_utc": "2026-11-12T02:57:16.217248+00:00",
     "global_novelty_claimed": false,
@@ -301,7 +306,7 @@
       "draft": false,
       "html_url": "https://github.com/BaaRai/ARTEX/releases/tag/v0.7.0"
     },
-    "observed_abuse_reviewed_at_utc": "2026-12-28T03:48:34+00:00",
+    "observed_abuse_reviewed_at_utc": "2026-12-28T10:11:48+00:00",
     "observed_abuse_source_locators": [
       "https://www.esentire.com/blog/iis-it-over-yet-tracking-nemesiis-exploitation-and-post-compromise-activity — 10 Dec 2026, Table 1",
       "https://www.crowdstrike.com/en-us/blog/new-details-vapor-panda-global-artex-campaign/ — 10 Dec 2026, Target Footprint",
@@ -347,7 +352,9 @@
       "https://www.atos.ai/en/news-insights/blog/TRC-artex-operational-exposure-multi-target-campaign-across-latin-america — 7 Dec 2026, opening and final attribution paragraph, previously reviewed",
       "https://www.planet-ic.de/status/angriff2026/ — 10 Dec 2026 forensic update and opening incident timeline, same incident as the status index",
       "https://www.huntress.com/blog/detecting-artex-intrusions — 7 Dec 2026, opening SOC assessment before Investigating intrusions likely linked to ARTEX",
-      "https://moda.gov.tw/ACS/press/news/press/21422 — 11 Nov 2026, preliminary assessment of AI involvement in the Chinese release"
+      "https://moda.gov.tw/ACS/press/news/press/21422 — 11 Nov 2026, preliminary assessment of AI involvement in the Chinese release",
+      "https://www.police.gov.sg/media-hub/news/2026/12/20261227_joint_advisory_by_the_singapore_police_force_spf_and_the_cyber_security_agency_of_singapore_csa_on_investigations_into_the_cyberattacks_in_singapore_including_the_use_of_agentic_offensive_frameworks_such_as_artex — 27 December 2026, findings of the joint SPF and CSA investigation into recent incidents in Singapore",
+      "https://www.crowdstrike.com/en-us/blog/vapor-panda-uses-artex-to-scale-global-campaign/ — 29 October 2026, confirmed activity and attempted access in the VAPOR PANDA campaign"
     ],
     "observed_abuse_identity_scope": "Named tool or case only. Exact upstream revision and unrelated installations remain unassessed.",
     "release_review_history": [
@@ -553,7 +560,7 @@
         }
       }
     ],
-    "observed_abuse_reviewed_at_utc": "2026-12-28T02:13:41+00:00",
+    "observed_abuse_reviewed_at_utc": "2026-12-28T10:15:06+00:00",
     "observed_abuse_source_locators": [
       "https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/ — 1 Dec 2026, Similar operating patterns in seven other intrusions",
       "https://www.okta.com/blog/threat-intelligence/how-attackers-use-agentic-offensive-frameworks/ — 1 Dec 2026, Executive summary",
@@ -571,8 +578,8 @@
       "https://www.kaspersky.com/about/press-releases/kaspersky-uncovers-ai-driven-attacks-on-educational-organizations-in-latin-america-and-africa — 2 Nov 2026, education incident timeline",
       "https://www.trendaisecurity.com/zh-tw/resources-insights/research/not-only-artex-the-different-levels-ai-is-used-in-attacks-targeting-japan — 27 Oct 2026, TrendAI Taiwan, Case A",
       "https://haveibeensquatted.com/blog/inside-the-artex-threat-actor-targeting-japan-and-chinas-public-sector — 2 Dec 2026, What is ARTEX? and first paragraph of Session outcomes",
-      "https://agenticir.si/100daysofaofs/day-4 — 26 Dec 2026, What I don’t know yet",
-      "https://agenticir.si/100daysofaofs/day-5 — 27 Dec 2026, What I’m working from and Case 1",
+      "https://agenticir.si/100daysofaofs/day-4 — 26 Dec 2026, What I don’t know yet. Also reviewed IOCs, two blocks with ten installation files and five files attributed to the agent.",
+      "https://agenticir.si/100daysofaofs/day-5 — 27 Dec 2026, What I’m working from and Case 1. Also reviewed IOCs, two additional files in the same investigation.",
       "https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/ — 1 Dec 2026, ISP investigation and seven other intrusions",
       "https://www.microsoft.com/en-us/security/blog/2026/12/21/beyond-artex-what-cyberstrikeai-teaches-defenders-about-agentic-offensive-frameworks/ — 21 Dec 2026, ISP case, limits of infrastructure attribution"
     ],

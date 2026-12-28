@@ -12,13 +12,13 @@ The main CSV contains IP, source-observation timestamp, ASN, hosting/network org
 
 **This is a research inventory, not an automatic block list.** Review the [evidence classes and reliability limits](docs/indicator-reliability.md) before enforcement.
 
-The map counts unique IP addresses across evidence classes. The current catalog has **22,994 canonical source records**. The master has **24,235 distinct type/value pairs**, including **3,728 master-only historical values**. These counts include hashes, domains, paths, patterns and multiple source memberships for one IP. They cannot establish how many agents are active or how many attacks succeeded.
+The map counts unique IP addresses across evidence classes. The current catalog has **23,015 canonical source records**. The master has **24,256 distinct type/value pairs**, including **3,728 master-only historical values**. These counts include hashes, domains, paths, patterns and multiple source memberships for one IP. They cannot establish how many agents are active or how many attacks succeeded.
 
-On 28 December we added [six ESET file hashes](reports/2026/2026-12-28-eset-ngate/README.md) for an existing NGate investigation. The map still contains **12,081 unique IPs**.
+On 28 December we added **27 published file hashes** across three reviews. They cover [17 files in a CyberStrikeAI investigation](reports/2026/2026-12-28-cyberstrikeai/README.md), [four archives in Group-IB’s investigation](reports/2026/2026-12-28-group-ib/README.md) and [six NGate hashes from ESET](reports/2026/2026-12-28-eset-ngate/README.md). The map still contains **12,081 unique IPs**.
 
 ## Tool index
 
-The [28 December incident review](tools/2026-12-28-evidence-review.md) covers Orlando Health’s disclosure, a CyberStrikeAI investigation and the limits of reporting on payment incidents in China. We added notes to **46 existing map IPs** across two reviews. The map counts each address once, even when several reports discuss it.
+The [28 December incident review](tools/2026-12-28-evidence-review.md) covers Orlando Health’s disclosure, a CyberStrikeAI investigation and the limits of reporting on payment incidents in China. We added notes to **51 existing map IPs** across three reviews. The map counts each address once, even when several reports discuss it.
 
 The [26 December follow-up](tools/2026-12-26-chinese-language-followup.md) covers a mainland Chinese honeypot observation, Taiwanese incident reports and two distinct clinical investigations. The map adds case notes to nine existing entries across three investigations.
 
@@ -109,7 +109,7 @@ The original main-record cohorts contain **18 ARTEX-associated** and **9 CyberSt
 - [ARTEX incident indicators](frameworks/ARTEX/README.md)
 - [CyberStrikeAI incident indicators](frameworks/CyberStrikeAI/README.md)
 - [Research appendices](research/README.md)
-- The [compact research catalog](data/catalog.csv) tracks source records. The [master union](data/ALL-FOUND-master.csv) contains 24,235 distinct type/value pairs across evidence classes.
+- The [compact research catalog](data/catalog.csv) tracks source records. The [master union](data/ALL-FOUND-master.csv) contains 24,256 distinct type/value pairs across evidence classes.
 
 ## India-related evidence
 
@@ -142,8 +142,11 @@ The [catalog](data/catalog.csv) links each record to its evidence source. Accoun
 ## Browse dated reports
 
 ### 2026-12-28
+
+- [Renzon Cruz’s CyberStrikeAI investigation](reports/2026/2026-12-28-cyberstrikeai/README.md) adds ten installation file hashes and seven file hashes attributed to agent activity.
+- [Group-IB’s CyberSuperMan investigation](reports/2026/2026-12-28-group-ib/README.md) adds four SHA-256 values for prepared archives.
 - [ESET’s April NGate file hashes](reports/2026/2026-12-28-eset-ngate/README.md) adds three SHA-256 and three MD5 values from a single publisher update.
-- [Victim updates, campaign counts and attribution limits](tools/2026-12-28-evidence-review.md) updates four tool entries and explains 13 investigations and surveys on the map.
+- [Victim updates, campaign counts and attribution limits](tools/2026-12-28-evidence-review.md) updates four tool entries and explains 15 investigations and surveys on the map.
 
 ### 2026-12-26
 - [Chinese-language incident follow-up and publisher attribution](tools/2026-12-26-chinese-language-followup.md) updates six registry entries. No new indicators were admitted.

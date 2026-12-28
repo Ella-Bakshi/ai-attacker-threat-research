@@ -1,0 +1,32 @@
+{
+  "report_date": "2026-12-28",
+  "reviewed_at_utc": "2026-12-28T10:08:07+00:00",
+  "new_canonical_memberships": 4,
+  "new_master_values": 4,
+  "additional_memberships": 0,
+  "classes": {
+    "report-artifact-observables": 4
+  },
+  "indicator_types": {
+    "sha256": 4
+  },
+  "canonical_records": 22998,
+  "compact_records": 22768,
+  "master_values": 24239,
+  "master_only_values": 3728,
+  "review_states": {
+    "source_supported": 6168,
+    "historical_provider": 16218,
+    "artifact_supported": 577,
+    "unverified": 35
+  },
+  "remaining_unverified": 35,
+  "new_independently_verified_malicious_C2_IPs": 0,
+  "new_primary_source_historical_C2_memberships": 0,
+  "own_memberships": 0,
+  "external_memberships": 4,
+  "unchanged_prior_unverified": 35,
+  "new_tool_identities": 0,
+  "newly_selected_literal_IPs": 0,
+  "scope": "Four additional Group-IB archive digests from a mixed-framework investigation. No new victim, direct framework attribution or network observation."
+}

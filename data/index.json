@@ -99,7 +99,9 @@
     "reports/2026/2026-12-22-daily-hunt/records.json",
     "reports/2026/2026-12-25-daily-hunt/records.json",
     "reports/2026/2026-12-25-chinese-language-review/records.json",
-    "reports/2026/2026-12-28-eset-ngate/records.json"
+    "reports/2026/2026-12-28-eset-ngate/records.json",
+    "reports/2026/2026-12-28-group-ib/records.json",
+    "reports/2026/2026-12-28-cyberstrikeai/records.json"
   ],
   "supplementary_scope": "Separate India AI-campaign, independent public-artifact, and dated global AI-tool/campaign research; evidence classes and attribution remain distinct."
 }

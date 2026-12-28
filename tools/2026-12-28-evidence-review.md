@@ -2,11 +2,11 @@
 
 [Tool registry](tool-registry.json) · [Map](https://ella-bakshi.github.io/ai-attacker-threat-research/) · [Previous review](2026-12-26-chinese-language-followup.md)
 
-**The map still contains 12,081 unique IPs.** On 28 December we added notes to 29 existing addresses, then to another 17 in a follow-up. Our archive review added [six ESET file hashes](../reports/2026/2026-12-28-eset-ngate/README.md) to the catalog. The most recent new map IP came from the 25 December hospital investigation. All evidence scores remain unchanged.
+**The map still contains 12,081 unique IPs.** On 28 December we annotated **51 existing addresses** in three reviews covering 29, 17 and five addresses. We also added [17 CyberStrikeAI file hashes](../reports/2026/2026-12-28-cyberstrikeai/README.md), [six ESET file hashes](../reports/2026/2026-12-28-eset-ngate/README.md) and [four Group-IB archive hashes](../reports/2026/2026-12-28-group-ib/README.md) to the catalog. The most recent new map IP came from the 25 December hospital investigation. All evidence scores remain unchanged.
 
 ## China’s ERP and payment incidents
 
-Three different measurements appear in the reporting. They cannot be added together.
+The reports count tasks, domains and payment providers. Their figures overlap and cannot be added together.
 
 | Source | What it establishes | Limit |
 | --- | --- | --- |
@@ -15,6 +15,14 @@ Three different measurements appear in the reporting. They cannot be added toget
 | [Caixin, 26 December](https://finance.caixin.com/2026-12-26/102519369.html), public opening, and [National Business Daily, 27 December](https://www.nbd.com.cn/articles/2026-12-27/4688388.html), provider interviews | Caixin’s industry sources described settlement accounts connected to more than 50 payment providers. Several providers separately confirmed attacks to National Business Daily. One said its safeguards protected funds and information. | The interviews confirm attacks without independently validating the total. The available evidence does not establish which tool caused particular losses. |
 
 [Yicai, 28 December](https://www.yicai.com/news/103509435.html) and its [syndicated edition](https://finance.eastmoney.com/a/202612283965512731.html) report that about 67% of the tasks had a cash-out objective. That percentage describes intent. It cannot tell us how many transfers succeeded. We count the two editions once.
+
+### What independent sources add
+
+The [Bank of Hangzhou customer notice](https://www.hzbank.com.cn/hzyh/2026-12/27/article_2026122711095292126.html) of 27 December describes unauthorized withdrawals from business accounts in China. Point 3 recommends a manual check of payees and amounts for direct payment orders. The bank does not name a framework, identify the operator or link those withdrawals to the task list.
+
+On 28 December, [Jiemian](https://m.jiemian.com/article/15495588.html) quoted a payment professional who estimated around ten providers in this wave. Its reference to more than 50 comes from Caixin. The two accounts use different descriptions of exposure and provide no common list of victims. [Caijing magazine’s reporting](https://finance.eastmoney.com/a/202612283965491044.html) also records a provider’s denial of involvement and losses. We cannot establish a total from these interviews.
+
+[Yicai](https://www.yicai.com/news/103509435.html) attributes the description of a modified ARTEX platform to 360. The [Sina-hosted announcement](https://finance.sina.com.cn/tech/roll/2026-12-28/doc-inkfrzym5229638.shtml) carries a disclosure identifying it as corporate promotional material. Multiple copies of that account give us no independent evidence of a link between a tool and a specific payment. We verified the listing and these secondary accounts, but could not review the full original 360 report.
 
 We have no verified basis for joining the payment accounts to individual tasks or map entries. We assigned no framework, victim count or new IP to this reporting.
 
@@ -27,9 +35,13 @@ We have no verified basis for joining the payment accounts to individual tasks o
 | [BI.ZONE, 25 December](https://bi.zone/news/eksperty-raskryli-osobennosti-kiberatak-s-primeneniem-ii-na-rossiyskie-kompanii/), opening and SOC account | The Russian provider reports December attempts across nine sectors and identifies ARTEX in the activity it observed. | High confidence in the reported attempts. Nine is a sector count. The report does not establish nine breaches. |
 | [Hudson Rock, 25 December](https://www.hudsonrock.com/blog/how-infostealer-credentials-fuel-artex-attacks), *Successful logins across hundreds of email domains* | The researchers counted **344 distinct email domains** in results that showed successful authentication. They excluded common providers and counted each remaining domain once. | High confidence in the published counting method. This figure cannot be used as a count of breached organizations, individual accounts or mailboxes read. |
 
+### CyberStrikeAI file evidence
+
+The *IOCs* sections of [Cruz’s first article](https://www.agenticir.si/100daysofaofs/day-4) and [follow-up](https://www.agenticir.si/100daysofaofs/day-5) identify [17 files](../reports/2026/2026-12-28-cyberstrikeai/README.md). Ten describe the modified installation, five appear in the first article’s second block and two more appear in the follow-up. Cruz attributes those last seven to the agent. We verified the publisher’s filename and SHA-256 pairs. The hashes do not establish that the files ran or that money moved. We added no address from this case.
+
 ### Singapore
 
-[Channel NewsAsia](https://www.channelnewsasia.com/singapore/data-breaches-singapore-involved-ai-enabled-tools-including-aofs-spf-csa-6738081) and [The Straits Times](https://www.straitstimes.com/singapore/recent-data-breaches-involved-use-of-ai-agentic-offensive-frameworks-such-as-artex-police-csa) reported the same 27 December statement from the Singapore Police Force and Cyber Security Agency. The authorities named ARTEX in connection with a group of incidents. They also gave examples of other frameworks. We found no basis in that statement to assign a particular framework to an individual organization. Confidence is moderate because the account rests on reporting of one statement. The two articles count once.
+The [joint advisory from Singapore’s police and cybersecurity agency](https://www.police.gov.sg/media-hub/news/2026/12/20261227_joint_advisory_by_the_singapore_police_force_spf_and_the_cyber_security_agency_of_singapore_csa_on_investigations_into_the_cyberattacks_in_singapore_including_the_use_of_agentic_offensive_frameworks_such_as_artex) of 27 December specifically names ARTEX in its discussion of recent incidents. Confidence is high in the authorities’ statement at that level. It does not assign a tool to each affected organization or provide case-specific indicators. [Channel NewsAsia](https://www.channelnewsasia.com/singapore/data-breaches-singapore-involved-ai-enabled-tools-including-aofs-spf-csa-6738081) and [The Straits Times](https://www.straitstimes.com/singapore/recent-data-breaches-involved-use-of-ai-agentic-offensive-frameworks-such-as-artex-police-csa) cover that same advisory.
 
 ## What the earlier reports actually counted
 
@@ -85,6 +97,15 @@ The table has 18 address mentions across nine sources. One shared web-hosting ad
 | 1 | [Spectrum, 18 November](https://www.spectrum.security/blog/offensive-ai-tools-in-the-wild), census and caveats | The survey counted 2,335 services across 2,022 addresses. Legitimate installations and decoys can appear in those totals. |
 | 2 | [ESET, 21 April](https://www.welivesecurity.com/en/eset-research/new-ngate-variant-hides-in-a-trojanized-nfc-payment-app/), distribution and analysis | The altered app circulated outside Google Play. ESET inferred possible AI coding assistance. The delivery site and control server have distinct roles. |
 | 3 | [ESET, 19 February](https://www.welivesecurity.com/en/eset-research/promptspy-ushers-in-era-android-threats-using-genai/), key points and sample history | ESET had samples and possible distribution evidence. It had yet to see the dropper or payload in its own telemetry at publication. |
+
+### Five additional addresses with case notes
+
+| Existing addresses | Sources | Meaning |
+| ---: | --- | --- |
+| 3 | [CrowdStrike, 29 October](https://www.crowdstrike.com/en-us/blog/vapor-panda-uses-artex-to-scale-global-campaign/) and [10 December](https://www.crowdstrike.com/en-us/blog/new-details-vapor-panda-global-artex-campaign/) | The first VAPOR PANDA report confirmed activity after compromise at nine organizations and attempts against at least 12 others. The later ARTEX report counted roughly 290 targets across nearly 60 countries and territories. It gives no basis for counting 290 breaches. |
+| 2 | [Kaspersky, 2 November](https://securelist.com/tr/cyberstrikeai-attacks/121715/), campaign overview, education case and indicator list | Kaspersky linked CyberStrikeAI to attacks affecting education in Africa and Latin America. It described one incident in detail. A sample build date cannot determine the length of an intrusion. |
+
+The three file digests in CrowdStrike’s October article and all seven MD5 values in Kaspersky’s report were already present. We kept those records and their original dates. The [four additional archive hashes](../reports/2026/2026-12-28-group-ib/README.md) belong to Group-IB’s separate investigation. We have no evidence connecting those files to a particular mapped address.
 
 ## Reviewing the two replacement archives
 

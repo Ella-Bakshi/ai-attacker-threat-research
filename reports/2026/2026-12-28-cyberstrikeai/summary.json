@@ -1,0 +1,32 @@
+{
+  "report_date": "2026-12-28",
+  "reviewed_at_utc": "2026-12-28T10:13:55+00:00",
+  "new_canonical_memberships": 17,
+  "new_master_values": 17,
+  "additional_memberships": 0,
+  "classes": {
+    "report-artifact-observables": 17
+  },
+  "indicator_types": {
+    "sha256": 17
+  },
+  "canonical_records": 23015,
+  "compact_records": 22785,
+  "master_values": 24256,
+  "master_only_values": 3728,
+  "review_states": {
+    "source_supported": 6185,
+    "historical_provider": 16218,
+    "artifact_supported": 577,
+    "unverified": 35
+  },
+  "remaining_unverified": 35,
+  "new_independently_verified_malicious_C2_IPs": 0,
+  "new_primary_source_historical_C2_memberships": 0,
+  "own_memberships": 0,
+  "external_memberships": 17,
+  "unchanged_prior_unverified": 35,
+  "new_tool_identities": 0,
+  "newly_selected_literal_IPs": 0,
+  "scope": "Seventeen file identities reported by Renzon Cruz. Ten describe a modified CyberStrikeAI installation and seven describe files attributed to its activity. No new addresses."
+}

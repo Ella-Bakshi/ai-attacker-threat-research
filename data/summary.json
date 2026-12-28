@@ -2,7 +2,7 @@
   "prepared_at_utc": "2026-11-10T16:41:21.558809+00:00",
   "date_user_timezone": "2026-12-28 Asia/Kolkata",
   "categorized_records": 9053,
-  "master_distinct_type_value": 24235,
+  "master_distinct_type_value": 24256,
   "new_native_patterns": 10,
   "analyst_derived_records": 342,
   "main_artex_records": 18,
@@ -21,10 +21,10 @@
   "supplementary_india_analyst_derived_records": 5,
   "supplementary_india_report_artifact_records": 32,
   "supplementary_india_context_records": 6,
-  "all_categorized_records_including_supplement": 22994,
+  "all_categorized_records_including_supplement": 23015,
   "framework_report_folders": 20,
-  "supplementary_report_folders": 75,
-  "report_folders_total": 95,
+  "supplementary_report_folders": 77,
+  "report_folders_total": 97,
   "india_exact_public_IOCs_scope": "Original ARTEX/CyberStrikeAI framework-linked collection; additional India AI campaigns have campaign-scope associations in a separate supplement.",
   "independent_public_artifact_records": 16,
   "independent_public_artifact_derived_facts": 6,
@@ -34,8 +34,8 @@
   "latest_review_date": "2026-12-28",
   "first_party_seed_observations": 2,
   "first_party_http_requests": 2,
-  "compact_catalog_records": 22764,
-  "daily_global_records": 13711,
+  "compact_catalog_records": 22785,
+  "daily_global_records": 13732,
   "daily_global_own_source_fingerprints": 9,
   "daily_global_source_campaign_observables": 259,
   "daily_global_record_classes": {
@@ -46,7 +46,7 @@
     "report-host-network-artifacts": 180,
     "shared-services-and-generic-markers": 97,
     "supporting-tools": 31,
-    "report-artifact-observables": 397,
+    "report-artifact-observables": 418,
     "artifact-derived-observables": 15,
     "sample-derived-observables": 128,
     "unverified-findings": 1,
@@ -114,12 +114,12 @@
     }
   },
   "source_review": {
-    "canonical_records": 22994,
-    "master_values": 24235,
+    "canonical_records": 23015,
+    "master_values": 24256,
     "new_values": 0,
     "new_ips": 0,
     "review_states": {
-      "source_supported": 6164,
+      "source_supported": 6185,
       "historical_provider": 16218,
       "artifact_supported": 577,
       "unverified": 35
@@ -133,7 +133,7 @@
       "supporting-tools": 92,
       "supporting-context": 58,
       "unverified-findings": 35,
-      "report-artifact-observables": 399,
+      "report-artifact-observables": 420,
       "sample-derived-observables": 140,
       "sourced-iocs": 991,
       "analyst-derived": 15,
@@ -2101,6 +2101,70 @@
       "new_tool_identities": 0,
       "newly_selected_literal_IPs": 0,
       "scope": "Historical ESET NGate file digests from the April update. These six values do not represent six new infections or establish use of ARTEX or CyberStrikeAI."
+    },
+    "latest_dec28_group_ib_review": {
+      "report_date": "2026-12-28",
+      "reviewed_at_utc": "2026-12-28T10:08:07+00:00",
+      "new_canonical_memberships": 4,
+      "new_master_values": 4,
+      "additional_memberships": 0,
+      "classes": {
+        "report-artifact-observables": 4
+      },
+      "indicator_types": {
+        "sha256": 4
+      },
+      "canonical_records": 22998,
+      "compact_records": 22768,
+      "master_values": 24239,
+      "master_only_values": 3728,
+      "review_states": {
+        "source_supported": 6168,
+        "historical_provider": 16218,
+        "artifact_supported": 577,
+        "unverified": 35
+      },
+      "remaining_unverified": 35,
+      "new_independently_verified_malicious_C2_IPs": 0,
+      "new_primary_source_historical_C2_memberships": 0,
+      "own_memberships": 0,
+      "external_memberships": 4,
+      "unchanged_prior_unverified": 35,
+      "new_tool_identities": 0,
+      "newly_selected_literal_IPs": 0,
+      "scope": "Four additional Group-IB archive digests from a mixed-framework investigation. No new victim, direct framework attribution or network observation."
+    },
+    "latest_dec28_cyberstrikeai_review": {
+      "report_date": "2026-12-28",
+      "reviewed_at_utc": "2026-12-28T10:13:55+00:00",
+      "new_canonical_memberships": 17,
+      "new_master_values": 17,
+      "additional_memberships": 0,
+      "classes": {
+        "report-artifact-observables": 17
+      },
+      "indicator_types": {
+        "sha256": 17
+      },
+      "canonical_records": 23015,
+      "compact_records": 22785,
+      "master_values": 24256,
+      "master_only_values": 3728,
+      "review_states": {
+        "source_supported": 6185,
+        "historical_provider": 16218,
+        "artifact_supported": 577,
+        "unverified": 35
+      },
+      "remaining_unverified": 35,
+      "new_independently_verified_malicious_C2_IPs": 0,
+      "new_primary_source_historical_C2_memberships": 0,
+      "own_memberships": 0,
+      "external_memberships": 17,
+      "unchanged_prior_unverified": 35,
+      "new_tool_identities": 0,
+      "newly_selected_literal_IPs": 0,
+      "scope": "Seventeen file identities reported by Renzon Cruz. Ten describe a modified CyberStrikeAI installation and seven describe files attributed to its activity. No new addresses."
     }
   },
   "latest_resolution_review": {
@@ -2213,7 +2277,7 @@
     "new_independently_derived_malicious_iocs": 0,
     "scope": "Append-only source/software/artifact evidence; no current-operation or blanket maliciousness claim."
   },
-  "indexed_supplementary_report_folders": 74,
+  "indexed_supplementary_report_folders": 76,
   "report_folder_count_scope": "Physical dated report directories, including review snapshots; 20 original framework report folders remain a separate historical cohort.",
   "latest_deeper_additions": 19,
   "latest_deeper_new_master_values": 12,
@@ -4025,7 +4089,7 @@
   },
   "latest_evidence_review": {
     "report_date": "2026-12-28",
-    "reviewed_at_utc": "2026-12-28T09:08:49+00:00",
+    "reviewed_at_utc": "2026-12-28T10:13:55+00:00",
     "report": "tools/2026-12-28-evidence-review.md",
     "label": "Incident review",
     "scope": "Victim disclosures, campaign counts, attribution and historical source corrections",
@@ -4039,7 +4103,7 @@
     "new_canonical_memberships": 0,
     "new_master_values": 0,
     "newly_selected_literal_IPs": 0,
-    "existing_map_entries_annotated": 46
+    "existing_map_entries_annotated": 51
   },
   "incident_context": [
     {
@@ -4119,7 +4183,8 @@
       "notes": {
         "Scope": "Group-IB found evidence spanning six countries and confirmed compromise at one organization.",
         "Attribution": "The investigation covered multiple frameworks. A deployment observation alone does not connect this address to the confirmed compromise.",
-        "Source": "Group-IB, 10 December 2026, Victimology."
+        "Source": "Group-IB, 10 December 2026, Victimology.",
+        "Archives": "Group-IB described six archived files prepared for a Central Asian lender. The report does not connect this address to delivery or execution of those files."
       }
     },
     {
@@ -4288,6 +4353,35 @@
         "Scope": "A configured destination and a site host have different roles. A shared hosting address cannot establish a connection to another campaign."
       },
       "publisher_url": "https://www.eset.com/blog/en/research/promptspy-ushers-in-era-android-threats-using-genai/"
+    },
+    {
+      "title": "VAPOR PANDA investigation",
+      "source_url": "https://www.crowdstrike.com/en-us/blog/vapor-panda-uses-artex-to-scale-global-campaign/",
+      "record_ids": [
+        "AR-B7AEB84B866E",
+        "AR-D037365EC8EB",
+        "AR-420F12A8115E"
+      ],
+      "reviewed_on": "2026-12-28",
+      "notes": {
+        "Scope": "CrowdStrike identified activity after compromise at nine organizations and attempts against at least 12 others in October.",
+        "Limit": "The December update counted about 290 targeted organizations. It does not establish 290 compromises or assign a victim to this address.",
+        "Source": "CrowdStrike, 29 October and 10 December 2026. The address comes from the October report."
+      }
+    },
+    {
+      "title": "CyberStrikeAI in education",
+      "source_url": "https://securelist.com/tr/cyberstrikeai-attacks/121715/",
+      "record_ids": [
+        "CS-146AE3B1C475",
+        "CS-699FD1D77E87"
+      ],
+      "reviewed_on": "2026-12-28",
+      "notes": {
+        "Scope": "Kaspersky confirmed cases at educational institutions in Africa and Latin America and described one incident in detail.",
+        "Limit": "A build date cannot establish how long a victim was affected. The regional description applies to the campaign as a whole.",
+        "Source": "Kaspersky, 2 November 2026, campaign overview and indicators of compromise."
+      }
     }
   ],
   "latest_dec28_eset_review": {
@@ -4322,5 +4416,69 @@
     "new_tool_identities": 0,
     "newly_selected_literal_IPs": 0,
     "scope": "Historical ESET NGate file digests from the April update. These six values do not represent six new infections or establish use of ARTEX or CyberStrikeAI."
+  },
+  "latest_dec28_group_ib_review": {
+    "report_date": "2026-12-28",
+    "reviewed_at_utc": "2026-12-28T10:08:07+00:00",
+    "new_canonical_memberships": 4,
+    "new_master_values": 4,
+    "additional_memberships": 0,
+    "classes": {
+      "report-artifact-observables": 4
+    },
+    "indicator_types": {
+      "sha256": 4
+    },
+    "canonical_records": 22998,
+    "compact_records": 22768,
+    "master_values": 24239,
+    "master_only_values": 3728,
+    "review_states": {
+      "source_supported": 6168,
+      "historical_provider": 16218,
+      "artifact_supported": 577,
+      "unverified": 35
+    },
+    "remaining_unverified": 35,
+    "new_independently_verified_malicious_C2_IPs": 0,
+    "new_primary_source_historical_C2_memberships": 0,
+    "own_memberships": 0,
+    "external_memberships": 4,
+    "unchanged_prior_unverified": 35,
+    "new_tool_identities": 0,
+    "newly_selected_literal_IPs": 0,
+    "scope": "Four additional Group-IB archive digests from a mixed-framework investigation. No new victim, direct framework attribution or network observation."
+  },
+  "latest_dec28_cyberstrikeai_review": {
+    "report_date": "2026-12-28",
+    "reviewed_at_utc": "2026-12-28T10:13:55+00:00",
+    "new_canonical_memberships": 17,
+    "new_master_values": 17,
+    "additional_memberships": 0,
+    "classes": {
+      "report-artifact-observables": 17
+    },
+    "indicator_types": {
+      "sha256": 17
+    },
+    "canonical_records": 23015,
+    "compact_records": 22785,
+    "master_values": 24256,
+    "master_only_values": 3728,
+    "review_states": {
+      "source_supported": 6185,
+      "historical_provider": 16218,
+      "artifact_supported": 577,
+      "unverified": 35
+    },
+    "remaining_unverified": 35,
+    "new_independently_verified_malicious_C2_IPs": 0,
+    "new_primary_source_historical_C2_memberships": 0,
+    "own_memberships": 0,
+    "external_memberships": 17,
+    "unchanged_prior_unverified": 35,
+    "new_tool_identities": 0,
+    "newly_selected_literal_IPs": 0,
+    "scope": "Seventeen file identities reported by Renzon Cruz. Ten describe a modified CyberStrikeAI installation and seven describe files attributed to its activity. No new addresses."
   }
 }
