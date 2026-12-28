@@ -1,10 +1,14 @@
 # AI security tooling index
 
-Incident evidence updated **26 December 2026**. Release listings last reviewed on 21 December. This registry covers **80 project identities**, including fourteen added on 21 November, one on 16 November, nine on 15 November and ten on 13 November. Earlier pinned source revisions remain historical inspected references. It includes dedicated security agents, AI-assisted auditing, conventional reconnaissance and adjacent general agents. A project's presence here does not establish maliciousness or a hostile deployment. Capabilities are upstream descriptions, not executed or independently benchmarked results.
+Incident evidence updated **28 December 2026**. Release listings last reviewed on 21 December. This registry covers **80 project identities**, including fourteen added on 21 November, one on 16 November, nine on 15 November and ten on 13 November. Earlier pinned source revisions remain historical inspected references. It includes dedicated security agents, AI-assisted auditing, conventional reconnaissance and adjacent general agents. A project's presence here does not establish maliciousness or a hostile deployment. Capabilities are upstream descriptions, not executed or independently benchmarked results.
 
 [Full JSON](tool-registry.json) · [Importable CSV](tool-registry.csv) · [Our source identification hypotheses](source-identification-hypotheses.json)
 
 Each entry records its owner, aliases, pinned revision, documentation/resources, latest visible release, activity date and meaning, license qualifications, AI-feature assessment, lifecycle evidence and narrowly scoped abuse reporting. Documentation byte hashes identify the inspected source; they are not malware hashes or runtime deployment detectors. This registry is separate from IOC totals and does not add map locations.
+
+## Reviewed on 28 December 2026
+
+The [incident review](2026-12-28-evidence-review.md) adds sources for ARTEX, CyberStrikeAI and Strix. It distinguishes targets, recorded attempts and confirmed consequences across the publications.
 
 ## Reviewed on 26 December 2026
 

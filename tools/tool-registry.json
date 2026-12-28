@@ -77,7 +77,7 @@
       "https://github.com/Ella-Bakshi/ai-attacker-threat-research/blob/main/research/software-fingerprints/ARTEX.csv"
     ],
     "observed_abuse": "yes-reported-at-framework-level",
-    "observed_abuse_basis": "GTIG reports threat-actor abuse of the named framework. This does not establish maliciousness of this source revision or every deployment. eSentire records an ARTEX-associated intrusion in victim telemetry. CrowdStrike reports a separate VAPOR PANDA targeting campaign. Neither source establishes a specific upstream build. SOCRadar found ARTEX work on one operator server but could not establish who wrote the intrusion scripts. Acronis and Field Effect found insufficient evidence to attribute activity from an output label alone. Apify identified ARTEX in its November incident using three signals. Okta describes a distinct tracking cluster. Microsoft retains lower confidence in the specific framework behind the DEUTZ incident. Microsoft described an enterprise incident in early December. In separate research Hex reported traffic markers and AWS CIRT documented resource names. Marker matches do not prove installation or identify an operator. Dosu reports an incident with customer impact. Ferentin reports failed authentication attempts. Jarvi reports no administrator rights gained. The basebox names are markers only. TSV Group describes varying attribution strength across three cases. These reports do not establish shared control or a service role for a request source. Lupovis reports an attempted launch in an operator workspace associated with ARTEX. Victim-side encryption remains unconfirmed. The VPN decoy was a separate observation. Rapid7 and SpyCloud distinguish workspace findings from counts of confirmed victims or deployments. Microsoft confirms categories of exposed financial data but attributes the row total and elapsed time to a task summary. Lupovis separately identifies a travel investigation workspace. Reco reports header observations with mixed authorization context. 91APP identified ARTEX in one order database intrusion. The company reports containment on 14 October 2026. Its two notices describe the same incident. South Korea’s Financial Services Commission counted 16 affected financial firms on 14 October. The sector-wide figure cannot be attributed in full to ARTEX. MIHONG detected suspicious activity on 2 November 2026 and reported ARTEX traces. Its provider was separate from 91APP. DBAPPSecurity inferred ARTEX-family behavior in a honeypot starting on 30 November. CyCraft’s 9–10 December telemetry covers Taiwan. The decoy and the customer telemetry have different scopes.",
+    "observed_abuse_basis": "GTIG reports threat-actor abuse of the named framework. This does not establish maliciousness of this source revision or every deployment. eSentire records an ARTEX-associated intrusion in victim telemetry. CrowdStrike reports a separate VAPOR PANDA targeting campaign. Neither source establishes a specific upstream build. SOCRadar found ARTEX work on one operator server but could not establish who wrote the intrusion scripts. Acronis and Field Effect found insufficient evidence to attribute activity from an output label alone. Apify identified ARTEX in its November incident using three signals. Okta describes a distinct tracking cluster. Microsoft retains lower confidence in the specific framework behind the DEUTZ incident. Microsoft described an enterprise incident in early December. In separate research Hex reported traffic markers and AWS CIRT documented resource names. Marker matches do not prove installation or identify an operator. Dosu reports an incident with customer impact. Ferentin reports failed authentication attempts. Jarvi reports no administrator rights gained. The basebox names are markers only. TSV Group describes varying attribution strength across three cases. These reports do not establish shared control or a service role for a request source. Lupovis reports an attempted launch in an operator workspace associated with ARTEX. Victim-side encryption remains unconfirmed. The VPN decoy was a separate observation. Rapid7 and SpyCloud distinguish workspace findings from counts of confirmed victims or deployments. Microsoft confirms categories of exposed financial data but attributes the row total and elapsed time to a task summary. Lupovis separately identifies a travel investigation workspace. Reco reports header observations with mixed authorization context. 91APP identified ARTEX in one order database intrusion. The company reports containment on 14 October 2026. Its two notices describe the same incident. South Korea’s Financial Services Commission counted 16 affected financial firms on 14 October. The sector-wide figure cannot be attributed in full to ARTEX. MIHONG detected suspicious activity on 2 November 2026 and reported ARTEX traces. Its provider was separate from 91APP. DBAPPSecurity inferred ARTEX-family behavior in a honeypot starting on 30 November. CyCraft’s 9–10 December telemetry covers Taiwan. The decoy and the customer telemetry have different scopes. Orlando Health named ARTEX in its 24 December update. Its 27 December update described recovery in progress. BI.ZONE observed attempts across nine Russian sectors. Hunt.io distinguished 130 targets from 42 marked as tested and 26 with reported findings. Hudson Rock counted 344 email domains in successful login records. None of these totals measures confirmed victim organizations.",
     "observed_abuse_primary_sources": [
       "https://cloud.google.com/blog/topics/threat-intelligence/artex-and-friends-enter-agentic-offensive-frameworks",
       "https://www.esentire.com/blog/iis-it-over-yet-tracking-nemesiis-exploitation-and-post-compromise-activity",
@@ -114,7 +114,13 @@
       "https://www.mihong.com.tw/zt/mihong/webpage/securityinfo/",
       "https://www.dbappsecurity.com.cn/content/details6004_228763.html",
       "https://www.cycraft.com/ja/news/nemesiis-20261214",
-      "https://haveibeensquatted.com/blog/inside-the-artex-threat-actor-targeting-japan-and-chinas-public-sector"
+      "https://haveibeensquatted.com/blog/inside-the-artex-threat-actor-targeting-japan-and-chinas-public-sector",
+      "https://www.orlandohealth.com/updates",
+      "https://bi.zone/news/eksperty-raskryli-osobennosti-kiberatak-s-primeneniem-ii-na-rossiyskie-kompanii/",
+      "https://hunt.io/blog/ai-agents-targeting-aerospace-defense-suppliers",
+      "https://www.hudsonrock.com/blog/how-infostealer-credentials-fuel-artex-attacks",
+      "https://www.group-ib.com/blog/cybersuperman-ai-agent/",
+      "https://www.atos.ai/en/news-insights/blog/TRC-artex-operational-exposure-multi-target-campaign-across-latin-america"
     ],
     "ioc_status": "tool-registry-only; generic software identity is not a malicious IOC or a claim of live C2",
     "new_network_iocs": 0,
@@ -152,7 +158,16 @@
       "https://www.dbappsecurity.com.cn/content/details6004_228763.html",
       "https://www.cycraft.com/ja/news/nemesiis-20261214",
       "https://haveibeensquatted.com/blog/inside-the-artex-threat-actor-targeting-japan-and-chinas-public-sector",
-      "https://www.ithome.com.tw/news/181214"
+      "https://www.ithome.com.tw/news/181214",
+      "https://www.orlandohealth.com/updates",
+      "https://bi.zone/news/eksperty-raskryli-osobennosti-kiberatak-s-primeneniem-ii-na-rossiyskie-kompanii/",
+      "https://hunt.io/blog/ai-agents-targeting-aerospace-defense-suppliers",
+      "https://www.hudsonrock.com/blog/how-infostealer-credentials-fuel-artex-attacks",
+      "https://www.group-ib.com/blog/cybersuperman-ai-agent/",
+      "https://www.atos.ai/en/news-insights/blog/TRC-artex-operational-exposure-multi-target-campaign-across-latin-america",
+      "https://www.channelnewsasia.com/singapore/data-breaches-singapore-involved-ai-enabled-tools-including-aofs-spf-csa-6738081",
+      "https://www.straitstimes.com/singapore/recent-data-breaches-involved-use-of-ai-agentic-offensive-frameworks-such-as-artex-police-csa",
+      "https://www.ithome.com.tw/news/181637"
     ],
     "reviewed_at_utc": "2026-11-12T02:57:16.217248+00:00",
     "global_novelty_claimed": false,
@@ -281,7 +296,7 @@
       "draft": false,
       "html_url": "https://github.com/BaaRai/ARTEX/releases/tag/v0.7.0"
     },
-    "observed_abuse_reviewed_at_utc": "2026-12-25T20:44:39+00:00",
+    "observed_abuse_reviewed_at_utc": "2026-12-28T02:13:41+00:00",
     "observed_abuse_source_locators": [
       "https://www.esentire.com/blog/iis-it-over-yet-tracking-nemesiis-exploitation-and-post-compromise-activity — 10 Dec 2026, Table 1",
       "https://www.crowdstrike.com/en-us/blog/new-details-vapor-panda-global-artex-campaign/ — 10 Dec 2026, Target Footprint",
@@ -318,7 +333,13 @@
       "https://www.mihong.com.tw/zt/mihong/webpage/securityinfo/ — 9 Nov 2026, 事件時間軸 and 偵查結果",
       "https://www.dbappsecurity.com.cn/content/details6004_228763.html — Publication day unknown, opening and Figure 4, honeypot observation beginning 30 Nov 2026",
       "https://www.cycraft.com/ja/news/nemesiis-20261214 — 14 Dec 2026, Taiwan geography note and 21-hour summary",
-      "https://haveibeensquatted.com/blog/inside-the-artex-threat-actor-targeting-japan-and-chinas-public-sector — 2 Dec 2026, What is ARTEX? Multiple tools in the same collection"
+      "https://haveibeensquatted.com/blog/inside-the-artex-threat-actor-targeting-japan-and-chinas-public-sector — 2 Dec 2026, What is ARTEX? Multiple tools in the same collection",
+      "https://www.orlandohealth.com/updates — 24–27 Dec 2026, Cyber Event Updates and What happened?",
+      "https://bi.zone/news/eksperty-raskryli-osobennosti-kiberatak-s-primeneniem-ii-na-rossiyskie-kompanii/ — 25 Dec 2026, first two paragraphs and December SOC observations",
+      "https://hunt.io/blog/ai-agents-targeting-aerospace-defense-suppliers — 21 Dec 2026, Key Takeaways 4 and paragraph before Figure 29",
+      "https://www.hudsonrock.com/blog/how-infostealer-credentials-fuel-artex-attacks — 25 Dec 2026, Successful logins across hundreds of email domains",
+      "https://www.group-ib.com/blog/cybersuperman-ai-agent/ — 10 Dec 2026, Victimology, first paragraph, mixed framework case",
+      "https://www.atos.ai/en/news-insights/blog/TRC-artex-operational-exposure-multi-target-campaign-across-latin-america — 7 Dec 2026, opening and final attribution paragraph, previously reviewed"
     ],
     "observed_abuse_identity_scope": "Named tool or case only. Exact upstream revision and unrelated installations remain unassessed.",
     "release_review_history": [
@@ -439,7 +460,7 @@
       "https://github.com/Ella-Bakshi/ai-attacker-threat-research/blob/main/research/software-fingerprints/CyberStrikeAI.csv"
     ],
     "observed_abuse": "yes-reported-at-framework-level",
-    "observed_abuse_basis": "Microsoft links one ISP intrusion to infrastructure hosting a CyberStrikeAI console. Its 1 and 21 December reports describe one ISP investigation. Seven similar intrusions lack a confirmed framework. Okta reports framework deployment separately. GTIG describes experimentation in its November tracker. TrendAI found 44 specialist roles in one modified package and tentatively calls it NetScope. Those roles do not measure deployments or identify the version used in other cases. Modat identifies CyberStrikeAI in evidence from an operator workspace. CERT.PT corroborated specific outcomes in Portugal. Symantec ties a shared marker to two cases without identifying a shared operator. TrendAI explicitly links its December package study to October Case A. At least 19 organizations faced attempts, including at least 16 in Japan. The 44 specialist roles describe that package. The two publications cover one case. TrendAI withheld the incident indicators. The 21 December follow-up cannot establish which actions used the console or the degree of autonomy. Kaspersky’s time estimate for the education incident covers the final phase only. Microsoft separately reports 25 financial-sector hostnames targeted over five days. Delhi Police cites a CSIRT-Fin infrastructure association in its NBFC review without attributing all seven cases or individual transfers to the framework. The Traditional Chinese edition of the TrendAI investigation distinguishes organizations targeted in Case A from the smaller group where activity progressed further. Both language editions cover one investigation. Have I Been Squatted reports CyberStrikeAI use alongside other tools. The authors attribute the 30 September clinical document retrieval specifically to DesRedTeam.",
+    "observed_abuse_basis": "Microsoft links one ISP intrusion to infrastructure hosting a CyberStrikeAI console. Its 1 and 21 December reports describe one ISP investigation. Seven similar intrusions lack a confirmed framework. Okta reports framework deployment separately. GTIG describes experimentation in its November tracker. TrendAI found 44 specialist roles in one modified package and tentatively calls it NetScope. Those roles do not measure deployments or identify the version used in other cases. Modat identifies CyberStrikeAI in evidence from an operator workspace. CERT.PT corroborated specific outcomes in Portugal. Symantec ties a shared marker to two cases without identifying a shared operator. TrendAI explicitly links its December package study to October Case A. At least 19 organizations faced attempts, including at least 16 in Japan. The 44 specialist roles describe that package. The two publications cover one case. TrendAI withheld the incident indicators. The 21 December follow-up cannot establish which actions used the console or the degree of autonomy. Kaspersky’s time estimate for the education incident covers the final phase only. Microsoft separately reports 25 financial-sector hostnames targeted over five days. Delhi Police cites a CSIRT-Fin infrastructure association in its NBFC review without attributing all seven cases or individual transfers to the framework. The Traditional Chinese edition of the TrendAI investigation distinguishes organizations targeted in Case A from the smaller group where activity progressed further. Both language editions cover one investigation. Have I Been Squatted reports CyberStrikeAI use alongside other tools. The authors attribute the 30 September clinical document retrieval specifically to DesRedTeam. Renzon Cruz’s 26 and 27 December accounts describe one case. The recovered human messages cover part of 21–23 December, while summary counters reach 26 December. The incomplete copy cannot establish a count of victims.",
     "observed_abuse_primary_sources": [
       "https://securelist.com/tr/cyberstrikeai-attacks/121715/",
       "https://www.team-cymru.com/post/tracking-cyberstrikeai-usage",
@@ -457,7 +478,9 @@
       "https://www.group-ib.com/blog/cybersuperman-ai-agent/",
       "https://www.kaspersky.com/about/press-releases/kaspersky-uncovers-ai-driven-attacks-on-educational-organizations-in-latin-america-and-africa",
       "https://www.trendaisecurity.com/zh-tw/resources-insights/research/not-only-artex-the-different-levels-ai-is-used-in-attacks-targeting-japan",
-      "https://haveibeensquatted.com/blog/inside-the-artex-threat-actor-targeting-japan-and-chinas-public-sector"
+      "https://haveibeensquatted.com/blog/inside-the-artex-threat-actor-targeting-japan-and-chinas-public-sector",
+      "https://agenticir.si/100daysofaofs/day-4",
+      "https://agenticir.si/100daysofaofs/day-5"
     ],
     "ioc_status": "tool-registry-only; generic software identity is not a malicious IOC or a claim of live C2",
     "new_network_iocs": 0,
@@ -473,7 +496,11 @@
       "https://www.trendaisecurity.com/en-us/resources-insights/research/not-only-artex-the-different-levels-ai-is-used-in-attacks-targeting-japan",
       "https://www.trendaisecurity.com/en-us/resources-insights/research/inside-a-modified-cyberstrikeai-44-ai-agents-and-expanded-attack-capabilities",
       "https://www.trendaisecurity.com/zh-tw/resources-insights/research/not-only-artex-the-different-levels-ai-is-used-in-attacks-targeting-japan",
-      "https://haveibeensquatted.com/blog/inside-the-artex-threat-actor-targeting-japan-and-chinas-public-sector"
+      "https://haveibeensquatted.com/blog/inside-the-artex-threat-actor-targeting-japan-and-chinas-public-sector",
+      "https://agenticir.si/100daysofaofs/day-4",
+      "https://agenticir.si/100daysofaofs/day-5",
+      "https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/",
+      "https://www.microsoft.com/en-us/security/blog/2026/12/21/beyond-artex-what-cyberstrikeai-teaches-defenders-about-agentic-offensive-frameworks/"
     ],
     "reviewed_at_utc": "2026-11-12T02:57:16.217248+00:00",
     "global_novelty_claimed": false,
@@ -518,7 +545,7 @@
         }
       }
     ],
-    "observed_abuse_reviewed_at_utc": "2026-12-25T20:44:39+00:00",
+    "observed_abuse_reviewed_at_utc": "2026-12-28T02:13:41+00:00",
     "observed_abuse_source_locators": [
       "https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/ — 1 Dec 2026, Similar operating patterns in seven other intrusions",
       "https://www.okta.com/blog/threat-intelligence/how-attackers-use-agentic-offensive-frameworks/ — 1 Dec 2026, Executive summary",
@@ -535,7 +562,11 @@
       "https://www.group-ib.com/blog/cybersuperman-ai-agent/ — 10 Dec 2026, incident timeline",
       "https://www.kaspersky.com/about/press-releases/kaspersky-uncovers-ai-driven-attacks-on-educational-organizations-in-latin-america-and-africa — 2 Nov 2026, education incident timeline",
       "https://www.trendaisecurity.com/zh-tw/resources-insights/research/not-only-artex-the-different-levels-ai-is-used-in-attacks-targeting-japan — 27 Oct 2026, TrendAI Taiwan, Case A",
-      "https://haveibeensquatted.com/blog/inside-the-artex-threat-actor-targeting-japan-and-chinas-public-sector — 2 Dec 2026, What is ARTEX? and first paragraph of Session outcomes"
+      "https://haveibeensquatted.com/blog/inside-the-artex-threat-actor-targeting-japan-and-chinas-public-sector — 2 Dec 2026, What is ARTEX? and first paragraph of Session outcomes",
+      "https://agenticir.si/100daysofaofs/day-4 — 26 Dec 2026, What I don’t know yet",
+      "https://agenticir.si/100daysofaofs/day-5 — 27 Dec 2026, What I’m working from and Case 1",
+      "https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/ — 1 Dec 2026, ISP investigation and seven other intrusions",
+      "https://www.microsoft.com/en-us/security/blog/2026/12/21/beyond-artex-what-cyberstrikeai-teaches-defenders-about-agentic-offensive-frameworks/ — 21 Dec 2026, ISP case, limits of infrastructure attribution"
     ],
     "observed_abuse_identity_scope": "Named tool or case only. Exact upstream revision and unrelated installations remain unassessed."
   },
@@ -955,10 +986,12 @@
       "https://github.com/Ella-Bakshi/ai-attacker-threat-research/blob/main/reports/2026/2026-11-11-global-ai-tooling/our-source-fingerprints.csv"
     ],
     "observed_abuse": "yes-reported-at-framework-level",
-    "observed_abuse_basis": "GTIG reported on May 11 that a suspected PRC-nexus actor deployed Strix alongside HexStrike in activity against two East Asian organizations. The report establishes actor use at the framework level and leaves the exact deployed revision unspecified. SOCRadar found 28 Strix assessments involving 26 affiliate and payment providers between 17 and 25 November 2026. The assessment log alone cannot show which providers lost data.",
+    "observed_abuse_basis": "GTIG reported on May 11 that a suspected PRC-nexus actor deployed Strix alongside HexStrike in activity against two East Asian organizations. The report establishes actor use at the framework level and leaves the exact deployed revision unspecified. SOCRadar found 28 Strix assessments involving 26 affiliate and payment providers between 17 and 25 November 2026. The assessment log alone cannot show which providers lost data. JPCERT/CC reports Strix running on the origin server in one 10 December 2026 incident. The timeline uses file timestamps. The investigators could not establish whether each file had been used.",
     "observed_abuse_primary_sources": [
       "https://cloud.google.com/blog/topics/threat-intelligence/ai-vulnerability-exploitation-initial-access",
-      "https://socradar.io/research/ai-agents-compromised-payment-processors-737793-cards/"
+      "https://socradar.io/research/ai-agents-compromised-payment-processors-737793-cards/",
+      "https://blogs.jpcert.or.jp/ja/2026/12/ai_using_nemesiis.html",
+      "https://blogs.jpcert.or.jp/en/2026/12/ai_using_nemesiis.html"
     ],
     "ioc_status": "tool-registry-only; generic software identity is not a malicious IOC or a claim of live C2",
     "new_network_iocs": 0,
@@ -966,7 +999,9 @@
       "https://github.com/usestrix/strix/blob/01119158f8f50027591cbae73f37cf0a2fea644d/README.md",
       "https://github.com/usestrix/strix/tree/01119158f8f50027591cbae73f37cf0a2fea644d",
       "https://socradar.io/research/ai-agents-compromised-payment-processors-737793-cards/",
-      "https://www.ithome.com.tw/news/180991"
+      "https://www.ithome.com.tw/news/180991",
+      "https://blogs.jpcert.or.jp/ja/2026/12/ai_using_nemesiis.html",
+      "https://blogs.jpcert.or.jp/en/2026/12/ai_using_nemesiis.html"
     ],
     "reviewed_at_utc": "2026-11-12T02:57:16.217248+00:00",
     "global_novelty_claimed": false,
@@ -989,7 +1024,7 @@
       "draft": false,
       "html_url": "https://github.com/usestrix/strix/releases/tag/v1.7.1"
     },
-    "observed_abuse_reviewed_at_utc": "2026-12-25T18:57:26+00:00",
+    "observed_abuse_reviewed_at_utc": "2026-12-28T02:13:41+00:00",
     "observed_abuse_identity_scope": "framework-level historical observation",
     "release_review": {
       "reviewed_at_utc": "2026-12-12T19:24:11+00:00",
@@ -1007,7 +1042,9 @@
       }
     },
     "observed_abuse_source_locators": [
-      "https://socradar.io/research/ai-agents-compromised-payment-processors-737793-cards/ — 30 Nov 2026, SOCRadar, opening timeline and Strix assessment logs"
+      "https://socradar.io/research/ai-agents-compromised-payment-processors-737793-cards/ — 30 Nov 2026, SOCRadar, opening timeline and Strix assessment logs",
+      "https://blogs.jpcert.or.jp/ja/2026/12/ai_using_nemesiis.html — 14 Dec 2026, paragraph before Table 1, incident on 10 December",
+      "https://blogs.jpcert.or.jp/en/2026/12/ai_using_nemesiis.html — 22 Dec 2026, translation of the same case, paragraph before Table 1"
     ]
   },
   {

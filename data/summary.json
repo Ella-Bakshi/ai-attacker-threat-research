@@ -31,7 +31,7 @@
   "independent_public_artifact_software_fingerprints": 2,
   "independent_public_artifact_unverified_siblings": 2,
   "independent_public_artifact_shared_contexts": 6,
-  "latest_review_date": "2026-12-26",
+  "latest_review_date": "2026-12-28",
   "first_party_seed_observations": 2,
   "first_party_http_requests": 2,
   "compact_catalog_records": 22758,
@@ -3991,23 +3991,21 @@
     "scope": "QiAnXin hospital case. One direct historical callback, eight file hashes and ten contextual filenames. Registry provenance review and Chinese-language reporting."
   },
   "latest_evidence_review": {
-    "report_date": "2026-12-26",
-    "reviewed_at_utc": "2026-12-25T20:44:39+00:00",
-    "report": "tools/2026-12-26-chinese-language-followup.md",
-    "label": "Chinese-language review",
-    "scope": "Case attribution and publisher identities",
+    "report_date": "2026-12-28",
+    "reviewed_at_utc": "2026-12-28T02:13:41+00:00",
+    "report": "tools/2026-12-28-evidence-review.md",
+    "label": "Incident review",
+    "scope": "Victim disclosures, attribution and case timelines",
     "labels_reviewed": 32,
     "updated_registry_entries": [
       "ARTEX",
       "CyberStrikeAI",
-      "Strix",
-      "Cairn",
-      "Pojun",
-      "DesRedTeam"
+      "Strix"
     ],
     "new_canonical_memberships": 0,
     "new_master_values": 0,
-    "newly_selected_literal_IPs": 0
+    "newly_selected_literal_IPs": 0,
+    "existing_map_entries_annotated": 29
   },
   "incident_context": [
     {
@@ -4053,6 +4051,88 @@
         "Outcome": "Perplexity reports that its controls blocked the attempts. Its audit found no access to internal services, private customer data or platform secrets.",
         "Timeline": "Figure 1 covers 24 October to 7 November 2026 UTC. The response timeline runs through 8 November.",
         "Scope": "These dates describe the case. Individual addresses have different roles and no per-address observation window in the report."
+      }
+    },
+    {
+      "title": "Financial sector investigation",
+      "source_url": "https://www.group-ib.com/blog/cybersuperman-ai-agent/",
+      "record_ids": [
+        "DEC11-1F4E9EEBFEC2D05B",
+        "DEC11-2553F32A6EF9A3AB",
+        "DEC11-29D130EBAC6EC9EC",
+        "DEC11-492CB1213B9D998C",
+        "DEC11-4E5691CB1F5B5341",
+        "DEC11-58E7271496572A61",
+        "DEC11-5993CD5DADEE2070",
+        "DEC11-67AD0195E48BDBEC",
+        "DEC11-83B16A4A7B282E06",
+        "DEC11-890178E512B2A9EE",
+        "DEC11-9F1371A645BA6309",
+        "DEC11-A4007A4128F37E53",
+        "DEC11-ADB3DBEA9160A88A",
+        "DEC11-B6FD61FD629693A0",
+        "DEC11-BE255E63DE2CD30C",
+        "DEC11-C10B822FFC2EC8DB",
+        "DEC11-C7F2F8FB3E90048E",
+        "DEC11-CD191F6BDA50A3D2",
+        "DEC11-D08B991FA2C96714",
+        "DEC11-D5EE5D4AEA27BAD3",
+        "DEC11-DB35C05C70423705",
+        "DEC11-EEFFE9DD969F48C6",
+        "DEC11-F5DC96B82DCFC261"
+      ],
+      "reviewed_on": "2026-12-28",
+      "notes": {
+        "Scope": "Group-IB found evidence spanning six countries and confirmed compromise at one organization.",
+        "Attribution": "The investigation covered multiple frameworks. A deployment observation alone does not connect this address to the confirmed compromise.",
+        "Source": "Group-IB, 10 December 2026, Victimology."
+      }
+    },
+    {
+      "title": "Internet provider investigation",
+      "source_url": "https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/",
+      "record_ids": [
+        "DEC02-68FE44D9F19BABDB",
+        "DEC02-AAFD754ED5D0D2FB"
+      ],
+      "reviewed_on": "2026-12-28",
+      "notes": {
+        "Case": "Microsoft’s 1 and 21 December reports describe the same ISP intrusion. Microsoft linked infrastructure in this case to CyberStrikeAI.",
+        "Limit": "Microsoft could not establish which actions ran through the framework. Seven other intrusions showed similarities without a confirmed console link."
+      }
+    },
+    {
+      "title": "South Korean financial investigation",
+      "source_url": "https://www.crowdstrike.com/en-us/blog/unknown-threat-actor-uses-artex-to-target-south-korean-finance/",
+      "record_ids": [
+        "AR-0054CA262996",
+        "AR-074162D994E9",
+        "AR-2679916A7BE2",
+        "AR-4076B91D9795",
+        "AR-628467B63234",
+        "AR-6EE7DAD38477",
+        "AR-9924CF4220D7",
+        "AR-CB3187A459E4",
+        "AR-E4F4DAF18878"
+      ],
+      "reviewed_on": "2026-12-28",
+      "notes": {
+        "Reported role": "CrowdStrike identified this address as a proxy during ARTEX activity. That role alone does not establish control of an agent or continued operation.",
+        "Scope": "South Korea’s regulator reported incidents at 16 firms across the sector. The total cannot be assigned to this address or to a single operator."
+      }
+    },
+    {
+      "title": "Japan investigation scope",
+      "source_url": "https://blogs.jpcert.or.jp/ja/2026/10/web_api_attacks.html",
+      "record_ids": [
+        "DEEP15-JPCERT-5962096B6B5A",
+        "DEEP15-JPCERT-6BD76FE37F2C",
+        "DEEP15-JPCERT-BB38E40EFF79"
+      ],
+      "reviewed_on": "2026-12-28",
+      "notes": {
+        "Source": "JPCERT/CC listed this address in its October investigation. The broader advisory discussed several frameworks.",
+        "Attribution": "The published appendix does not identify a specific framework for this address. The separate December Strix case does not resolve that question."
       }
     }
   ]

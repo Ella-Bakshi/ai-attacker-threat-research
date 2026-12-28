@@ -2,6 +2,10 @@
 
 Reviewed **21 November 2026**. This directory records useful reporting, discovery collections and collection-design references from the extended hunt. It is a reading and monitoring resource, separate from the indicator catalog. A linked page can be useful without supplying an admissible IOC. Dates below are publication or update dates, not automatically attack dates. This is a finite reviewed selection, with additional source windows and unresolved candidates retained privately.
 
+## Reading incident counts · 28 December 2026
+
+The [28 December review](../tools/2026-12-28-evidence-review.md) compares three kinds of records. [Orlando Health](https://www.orlandohealth.com/updates) dates its own response actions. [Hunt.io](https://hunt.io/blog/ai-agents-targeting-aerospace-defense-suppliers) distinguishes a target list from tests and operator claims. [Hudson Rock](https://www.hudsonrock.com/blog/how-infostealer-credentials-fuel-artex-attacks) counts distinct email domains after filtering authentication records. These measurements answer different questions and cannot be added together.
+
 ## Comparing geographic coverage · 25 December 2026
 
 The [25 December inventory](https://github.com/Ella-Bakshi/ai-attacker-threat-research/blob/e69d4646626fc370e890cd9ea654d7336f114bb3/data/ip-overview.csv) contains 12,080 unique IPs across all evidence classes. [DB-IP City Lite](https://db-ip.com/db/download/ip-to-city-lite) estimates 1,851 in mainland China (15.3%) and 1,981 in Hong Kong (16.4%). The map groups these separately by `country_code`. Of the 1,851, 1,822 have only the deployment-lead category and 619 have no last-seen date. The two groups can overlap.
