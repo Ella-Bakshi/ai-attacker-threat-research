@@ -18,7 +18,7 @@ On 28 December we added **27 published file hashes** across three reviews. They 
 
 ## Tool index
 
-The [28 December incident review](tools/2026-12-28-evidence-review.md) covers Orlando Health’s disclosure, a CyberStrikeAI investigation and the limits of reporting on payment incidents in China. We added notes to **51 existing map IPs** across three reviews. The map counts each address once, even when several reports discuss it.
+The [28 December incident review](tools/2026-12-28-evidence-review.md) distinguishes a blocked payment attempt and a report of suspicious transfers in China from 360’s investigation. All 17 CyberStrikeAI hashes match the published articles. We could not independently hash the incident files. We added notes to **51 existing map IPs** across three reviews. The map counts each address once, even when several reports discuss it.
 
 The [26 December follow-up](tools/2026-12-26-chinese-language-followup.md) covers a mainland Chinese honeypot observation, Taiwanese incident reports and two distinct clinical investigations. The map adds case notes to nine existing entries across three investigations.
 

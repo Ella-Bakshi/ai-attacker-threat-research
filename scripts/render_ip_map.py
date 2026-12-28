@@ -256,7 +256,9 @@ def latest_changes(root, records):
     report_url = ('https://github.com/Ella-Bakshi/ai-attacker-threat-research/blob/main/'
                   + report.relative_to(root).as_posix()) if report.is_file() else None
     report_date = observation_date(summary.get('report_date')) or reviewed_at.astimezone(dt.timezone.utc).date().isoformat()
+    note = summary.get('map_note')
     return dict(date=report_date, report_url=report_url,
+                map_note=note.strip() if isinstance(note, str) and len(note) <= 200 else '',
                 new_evidence_records=count(summary.get('new_canonical_memberships')),
                 new_distinct_values=count(summary.get('new_master_values', summary.get('new_type_value_pairs'))),
                 new_map_ips=count(summary.get('newly_selected_literal_IPs')),

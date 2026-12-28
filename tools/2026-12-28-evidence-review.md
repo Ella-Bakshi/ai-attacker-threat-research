@@ -24,7 +24,17 @@ On 28 December, [Jiemian](https://m.jiemian.com/article/15495588.html) quoted a 
 
 [Yicai](https://www.yicai.com/news/103509435.html) attributes the description of a modified ARTEX platform to 360. The [Sina-hosted announcement](https://finance.sina.com.cn/tech/roll/2026-12-28/doc-inkfrzym5229638.shtml) carries a disclosure identifying it as corporate promotional material. Multiple copies of that account give us no independent evidence of a link between a tool and a specific payment. We verified the listing and these secondary accounts, but could not review the full original 360 report.
 
-We have no verified basis for joining the payment accounts to individual tasks or map entries. We assigned no framework, victim count or new IP to this reporting.
+### Payment attempts, transfers and attribution
+
+The [360 research index](https://ti.360.com/) lists two different publications on 27 December. Its Threat Intelligence Center covered ERP payment fraud. Its Vulnerability Research Institute issued a separate Kingdee alert. The shared date does not establish a common cause.
+
+| Source | What we could establish | What remains unknown |
+| --- | --- | --- |
+| [21st Century Business Herald, 27 December](https://m.21jingji.com/article/20261227/herald/bacd3361f0dd072e6789feb3a86f4c42.html), opening and payment provider interview | The reporters located the incidents they described on the corporate ERP and office software side of the bank connection. One provider said transaction checks stopped an attempt and denied a loss. | The account does not establish compromise of a bank’s core systems or identify the operator. |
+| [CNCERT Shandong, 27 December, republished by Security Insider](https://www.secrss.com/articles/97009), risk assessment and reference note | Exposure depends on the deployment, access controls and bank checks. The advisory limits its cited 23 December vendor notice to that vendor’s customers. | The notice cannot establish exposure for other platforms or attribute any individual transfer. |
+| [China Newsweek, 28 December, via Phoenix](https://news.ifeng.com/c/8zDlzg5hIy7), opening quotation from Ürümqi police, also [carried by Sina](https://news.sina.cn/gn/2026-12-28/detail-inkfshhf4617103.d.html?vt=4) | A company reported unusual outbound transfers between 18:00 on 22 December and 11:00 on 23 December. The police account appeared on 27 December. | The quotation gives no time zone. The period describes reported transfers. The suspected cause remains unconfirmed. Both editions reproduce one article. |
+
+These sources distinguish an attempted payment from reported transfers. No original evidence reviewed connects either account to a specific task in 360’s analysis. We assigned no framework, victim count or new map address to these reports.
 
 ## What the latest reports establish
 
@@ -37,7 +47,9 @@ We have no verified basis for joining the payment accounts to individual tasks o
 
 ### CyberStrikeAI file evidence
 
-The *IOCs* sections of [Cruz’s first article](https://www.agenticir.si/100daysofaofs/day-4) and [follow-up](https://www.agenticir.si/100daysofaofs/day-5) identify [17 files](../reports/2026/2026-12-28-cyberstrikeai/README.md). Ten describe the modified installation, five appear in the first article’s second block and two more appear in the follow-up. Cruz attributes those last seven to the agent. We verified the publisher’s filename and SHA-256 pairs. The hashes do not establish that the files ran or that money moved. We added no address from this case.
+[Cruz’s first article](https://www.agenticir.si/100daysofaofs/day-4) identifies a modified v1.7.24 installation. Its *IOCs* section and the [follow-up](https://www.agenticir.si/100daysofaofs/day-5) give [17 file hashes](../reports/2026/2026-12-28-cyberstrikeai/README.md). Ten describe installation files and seven describe files Cruz attributes to agent activity.
+
+We matched every published filename and digest. None matched the 1,314 files in our preserved upstream snapshot or the local reference executable. This comparison used a different revision. The actual case files remain unavailable for independent hashing. The records keep their original scores and publisher attribution. The file evidence does not establish a completed payment or a link to the ERP incidents above.
 
 ### Singapore
 

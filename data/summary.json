@@ -2164,7 +2164,20 @@
       "unchanged_prior_unverified": 35,
       "new_tool_identities": 0,
       "newly_selected_literal_IPs": 0,
-      "scope": "Seventeen file identities reported by Renzon Cruz. Ten describe a modified CyberStrikeAI installation and seven describe files attributed to its activity. No new addresses."
+      "scope": "Seventeen file identities reported by Renzon Cruz. Ten describe a modified CyberStrikeAI installation and seven describe files attributed to its activity. No new addresses.",
+      "map_note": "CyberStrikeAI · All 17 hashes match the published report. The incident files were unavailable for independent hashing.",
+      "artifact_review": {
+        "reviewed_at_utc": "2026-12-28T10:36:00+00:00",
+        "reported_installation": "modified v1.7.24",
+        "publisher_hashes_rechecked": 17,
+        "independently_matched_incident_files": 0,
+        "installation_files": 10,
+        "files_attributed_to_agent": 7,
+        "reference_commit": "b43bdb991c3bee4f433cd1a0a370a90c4e24241e",
+        "reference_file_count": 1314,
+        "reference_matches": 0,
+        "scope": "Comparison with a different revision and a local reference build. No change to evidence strength or source membership."
+      }
     }
   },
   "latest_resolution_review": {
@@ -4089,10 +4102,10 @@
   },
   "latest_evidence_review": {
     "report_date": "2026-12-28",
-    "reviewed_at_utc": "2026-12-28T10:13:55+00:00",
+    "reviewed_at_utc": "2026-12-28T10:36:00+00:00",
     "report": "tools/2026-12-28-evidence-review.md",
-    "label": "Incident review",
-    "scope": "Victim disclosures, campaign counts, attribution and historical source corrections",
+    "label": "China ERP and CyberStrikeAI",
+    "scope": "China payment incident sources and CyberStrikeAI file attribution, alongside earlier case reviews",
     "labels_reviewed": 32,
     "updated_registry_entries": [
       "ARTEX",
@@ -4479,6 +4492,19 @@
     "unchanged_prior_unverified": 35,
     "new_tool_identities": 0,
     "newly_selected_literal_IPs": 0,
-    "scope": "Seventeen file identities reported by Renzon Cruz. Ten describe a modified CyberStrikeAI installation and seven describe files attributed to its activity. No new addresses."
+    "scope": "Seventeen file identities reported by Renzon Cruz. Ten describe a modified CyberStrikeAI installation and seven describe files attributed to its activity. No new addresses.",
+    "map_note": "CyberStrikeAI · All 17 hashes match the published report. The incident files were unavailable for independent hashing.",
+    "artifact_review": {
+      "reviewed_at_utc": "2026-12-28T10:36:00+00:00",
+      "reported_installation": "modified v1.7.24",
+      "publisher_hashes_rechecked": 17,
+      "independently_matched_incident_files": 0,
+      "installation_files": 10,
+      "files_attributed_to_agent": 7,
+      "reference_commit": "b43bdb991c3bee4f433cd1a0a370a90c4e24241e",
+      "reference_file_count": 1314,
+      "reference_matches": 0,
+      "scope": "Comparison with a different revision and a local reference build. No change to evidence strength or source membership."
+    }
   }
 }

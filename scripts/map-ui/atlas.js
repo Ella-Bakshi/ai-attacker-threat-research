@@ -78,6 +78,9 @@ function renderResearchOverview() {
     field.append(text('dt', label), text('dd', `${signed && value > 0 ? '+' : ''}${number(value)}`));
     $('latest-counts').append(field);
   }
+  if (latest.map_note) {
+    $('latest-counts').after(text('p', latest.map_note, 'latest-note'));
+  }
   for (const observation of latest.observations) {
     if (!allByIP.has(observation.ip)) continue;
     const {ip, first_seen: first, last_seen: last} = observation;

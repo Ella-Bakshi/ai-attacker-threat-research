@@ -4,9 +4,22 @@
 
 **Reviewed 28 December 2026** · Renzon Cruz, Agentic Incident Response · [Part 1](https://www.agenticir.si/100daysofaofs/day-4) · [Part 2](https://www.agenticir.si/100daysofaofs/day-5)
 
-We verified 17 distinct SHA-256 values in the two *IOCs* sections of Cruz’s investigation. The researcher describes a partial copy of one installation. Ten files describe that installation and seven are attributed to the agent’s work. These values were absent from the catalog and master list.
+**All 17 filenames and SHA-256 values match the two original articles. We could not independently verify the bytes of any incident file.** Cruz identifies a modified v1.7.24 installation in [Part 1, *This isn’t the normal version*](https://www.agenticir.si/100daysofaofs/day-4). The author does not identify who modified it. The exact build remains unknown.
 
-**Confidence is high for the published filename and digest pairs.** We classified them as external report artifacts with a score of 55 for campaign context. We did not independently obtain or hash the files. Neither article gives first or last observation times for each file. The dates below are publication dates.
+Ten files belong to the reported installation. Cruz attributes the other seven to the agent’s activity. The version describes the installation only. Neither publication supplies individual first or last observation times for these hashes.
+
+## What we could verify
+
+| Comparison on 28 December 2026 | Result | Limit |
+| --- | --- | --- |
+| Original *IOCs* sections of [Part 1](https://www.agenticir.si/100daysofaofs/day-4) and [Part 2](https://www.agenticir.si/100daysofaofs/day-5) | 15 filename and digest pairs in Part 1 and two in Part 2 | Two articles about one investigation |
+| Locally preserved upstream source at revision `b43bdb991c3bee4f433cd1a0a370a90c4e24241e` | No SHA-256 match across 1,314 files. We used the original Git file bytes and also checked the exported copies. | The preserved revision differs from the reported installation. A mismatch cannot disprove Cruz’s findings. |
+| Local reference executable built from that revision | No match to the reported executable | Build settings and source differences can change a digest. |
+| [CIRCL hashlookup](https://www.circl.lu/services/hashlookup/) | No records for the 17 published digests at review time | Absence from a known-file collection says nothing about maliciousness. |
+
+The [release listing](https://newreleases.io/project/github/AIPentest/CyberStrikeAI/release/v1.7.24) confirms the version existed. Our archived release metadata lists no attached assets for that tag. The publisher’s [public evidence dataset](https://www.agenticir.si/artifacts/air-ds-2026-001) covers the ARTEX Mizan Chain simulation, a separate exercise.
+
+Confidence is high for the transcribed filenames and digests. All 17 remain external report artifacts at score 55 for campaign context. We retained the original publication dates and left observation dates blank.
 
 ## Modified installation
 
@@ -44,4 +57,4 @@ We verified 17 distinct SHA-256 values in the two *IOCs* sections of Cruz’s in
 | `siphon.py` | `931c2f3f1db481682332d545f5b68750ff40e7e7a20108635a98197eacbb0e33` |
 | `rc_500k.py` | `eadf4d171aaf2999526775c99c99ad965ae2f6c1be8ac08aafee4ec04962c371` |
 
-We did not add a network address or assign this case to a mapped host. Use these hashes to review local file matches alongside logs and case evidence.
+We assigned no address to this case. The reported end of directory sharing does not establish that the host went offline or acted as a command-and-control server. Use these hashes to review local file matches alongside logs and case evidence.
