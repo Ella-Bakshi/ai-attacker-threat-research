@@ -1,9 +1,9 @@
 {
   "schema_version": "1.0",
   "renderer": "scripts/render_ip_map.py",
-  "rendered_at_utc": "2026-12-28T10:17:22.767908+00:00",
+  "rendered_at_utc": "2026-12-28T10:39:06.699163+00:00",
   "input": "data/ip-overview.json",
-  "input_sha256": "8ccece7a2ec0f0456bab74afc22bc9a4b8ff287d42038e782001d68c3b490fdd",
+  "input_sha256": "3d88bb117e61156aba7a773c1d9aaba2ece05517ae3d27d70b80c67dcccac4d4",
   "geometry_source": "Natural Earth public-domain data via AshKyd/geojson-regions India POV; see maps/assets geometry provenance",
   "geometry_asset": "maps/assets/world-india-view.geojson",
   "geometry_sha256": "f16fb034333f7c07f0821cc63eeb7dd3f0818f656f0ba31ed0adcfae2c6240c8",
@@ -31,6 +31,7 @@
   "latest_changes": {
     "date": "2026-12-28",
     "report_url": "https://github.com/Ella-Bakshi/ai-attacker-threat-research/blob/main/reports/2026/2026-12-28-cyberstrikeai/README.md",
+    "map_note": "CyberStrikeAI · All 17 hashes match the published report. The incident files were unavailable for independent hashing.",
     "new_evidence_records": 17,
     "new_distinct_values": 17,
     "new_map_ips": 0,
@@ -318,7 +319,7 @@
   ],
   "evidence_review": {
     "date": "2026-12-28",
-    "label": "Incident review",
+    "label": "China ERP and CyberStrikeAI",
     "annotated_ips": 51,
     "new_map_ips": 0,
     "url": "https://github.com/Ella-Bakshi/ai-attacker-threat-research/blob/main/tools/2026-12-28-evidence-review.md"
