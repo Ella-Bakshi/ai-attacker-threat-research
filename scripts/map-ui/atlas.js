@@ -240,7 +240,15 @@ function renderRecord(row){const body=$('detail-body');body.replaceChildren();if
   for (const context of META.incident_context || []) {
     if (arr(row, 'source_urls').includes(context.source_url)
         && context.record_ids.some(id => arr(row, 'record_ids').includes(id))) {
-      body.append(detailSection(context.title, [...Object.entries(context.notes), ['Reviewed', context.reviewed_on]]));
+      const section = detailSection(context.title, [...Object.entries(context.notes), ['Reviewed', context.reviewed_on]]);
+      if (/^https:\/\/(?:[a-z0-9-]+\.)+[a-z]{2,}\/[a-z0-9/-]+$/i.test(context.publisher_url || '')) {
+        const link = text('a', 'Current publisher edition ↗', 'text-link');
+        link.href = context.publisher_url;
+        link.target = '_blank';
+        link.rel = 'noopener noreferrer';
+        section.append(link);
+      }
+      body.append(section);
     }
   }
   body.append(text('div','Source references','section-label'));const list=text('ol','','source-list');let count=0;

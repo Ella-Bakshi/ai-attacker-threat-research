@@ -2,7 +2,7 @@
 
 [Tool registry](tool-registry.json) · [Map](https://ella-bakshi.github.io/ai-attacker-threat-research/) · [Previous review](2026-12-26-chinese-language-followup.md)
 
-**The map still contains 12,081 unique IPs.** On 28 December we added notes to 29 existing addresses, then to another 17 in a follow-up. The last catalog addition on 25 December introduced 19 distinct values, including one new map IP. This review adds no new indicators and changes no scores.
+**The map still contains 12,081 unique IPs.** On 28 December we added notes to 29 existing addresses, then to another 17 in a follow-up. Our archive review added [six ESET file hashes](../reports/2026/2026-12-28-eset-ngate/README.md) to the catalog. The most recent new map IP came from the 25 December hospital investigation. All evidence scores remain unchanged.
 
 ## China’s ERP and payment incidents
 
@@ -13,6 +13,8 @@ Three different measurements appear in the reporting. They cannot be added toget
 | [360 Threat Intelligence Center, research index](https://ti.360.com/), 27 December | The index lists the ERP payment-fraud investigation *ERP“打金”攻击全链路起底，360如何以AI对抗AI* under 360威胁情报中心. | We verified the publication listing only. The full original article was unavailable for review. |
 | [Chinese financial coverage of 360’s findings](https://m.10jqka.com.cn/20261228/c683316830.shtml), 28 December, and [the Traditional Chinese account](https://tw.tradingview.com/news/gelonghui%3A95ac02972acdf%3A0/), paragraph on the task list | The accounts describe more than 100 tasks covering more than 700 corporate domains. | Both describe the same analysis. A task can cover several domains, and an organization can own many domains. Neither number measures successful intrusions. |
 | [Caixin, 26 December](https://finance.caixin.com/2026-12-26/102519369.html), public opening, and [National Business Daily, 27 December](https://www.nbd.com.cn/articles/2026-12-27/4688388.html), provider interviews | Caixin’s industry sources described settlement accounts connected to more than 50 payment providers. Several providers separately confirmed attacks to National Business Daily. One said its safeguards protected funds and information. | The interviews confirm attacks without independently validating the total. The available evidence does not establish which tool caused particular losses. |
+
+[Yicai, 28 December](https://www.yicai.com/news/103509435.html) and its [syndicated edition](https://finance.eastmoney.com/a/202612283965512731.html) report that about 67% of the tasks had a cash-out objective. That percentage describes intent. It cannot tell us how many transfers succeeded. We count the two editions once.
 
 We have no verified basis for joining the payment accounts to individual tasks or map entries. We assigned no framework, victim count or new IP to this reporting.
 
@@ -83,6 +85,15 @@ The table has 18 address mentions across nine sources. One shared web-hosting ad
 | 1 | [Spectrum, 18 November](https://www.spectrum.security/blog/offensive-ai-tools-in-the-wild), census and caveats | The survey counted 2,335 services across 2,022 addresses. Legitimate installations and decoys can appear in those totals. |
 | 2 | [ESET, 21 April](https://www.welivesecurity.com/en/eset-research/new-ngate-variant-hides-in-a-trojanized-nfc-payment-app/), distribution and analysis | The altered app circulated outside Google Play. ESET inferred possible AI coding assistance. The delivery site and control server have distinct roles. |
 | 3 | [ESET, 19 February](https://www.welivesecurity.com/en/eset-research/promptspy-ushers-in-era-android-threats-using-genai/), key points and sample history | ESET had samples and possible distribution evidence. It had yet to see the dropper or payload in its own telemetry at publication. |
+
+## Reviewing the two replacement archives
+
+We checked the available publisher indexes from **9 through 28 December**, including the first earlier entries at the boundary. We could account for the publications visible in this window. We cannot establish that either replacement reproduces every older item.
+
+* **Swiss NCSC.** The [20 August migration notice](https://www.bacs.admin.ch/en/neue-website-en) explains the changed addresses and temporary redirects. [Hot topics](https://www.bacs.admin.ch/en/hot-topics) lists seven items in the window. We compared them with the [press archive](https://www.bacs.admin.ch/en/press-releases), [weekly reviews](https://www.bacs.admin.ch/en/the-weeks-in-review) and [incident notices](https://www.bacs.admin.ch/en/current-incidents). The [16 December update](https://www.bacs.admin.ch/en/26-ki-agenten-2-en) counts 101 mandatory reports in the first two weeks. The [24 December bulletin](https://www.bacs.admin.ch/en/26-bedrohung-festtage-en) counts 149 for December to date. These totals overlap and cover all reportable activity. The [technical report, page 3](https://www.bacs.admin.ch/dam/en/sd-web/ZISQRQyrpXjS/20261216_Bericht_Cyberbedrohung-KI-EN.pdf#page=3) names several tools as examples without identifying them for each Swiss incident.
+* **ESET.** All four articles in the [research archive](https://www.eset.com/blog/en/research/) for this period matched the [research feed](https://www.eset.com/blog/en/research/rss/feed/) by URL and date. The [main blog](https://www.eset.com/blog/en/) and [second page](https://www.eset.com/blog/en/?page=2) showed 15 distinct posts, including those four. The [10 December forecast](https://www.eset.com/blog/en/research/predictions-2027/) cites earlier reporting about ARTEX. We counted no new incident from the forecast.
+
+The feed also contained the earlier [PromptLock](https://www.eset.com/blog/en/research/first-known-ai-powered-ransomware-uncovered-eset-research/), [PromptSpy](https://www.eset.com/blog/en/research/promptspy-ushers-in-era-android-threats-using-genai/) and [NGate](https://www.eset.com/blog/en/research/new-ngate-variant-hides-in-a-trojanized-nfc-payment-app/) reports. We checked their 19 SHA-1 values against the catalog. The NGate article links to the repository where we found the six additional digests. The original WeLiveSecurity citations remain in the historical records.
 
 ## Coverage
 

@@ -9,7 +9,7 @@ The map interface adapts the user-requested Ella-Bakshi/cctv-scanner-result layo
 
 The 13 November supplement attributes Arctic Wolf Labs / Copyright 2026 Arctic Wolf Networks, Inc. The cited [Pack Alert license](https://github.com/rtkwlf/wolf-tools/blob/c18da9b1ad3186f9255c45e6c0b3560e897ac1df/pack_alerts/202611-antifox-alibaba-hosted-platforms-facilitate-web-cloud-intrusions/LICENSE.txt) specifies Apache License 2.0. Publisher facts, exact observables and concise original summaries are provided with attribution; full alerts/articles and commercial exports are not redistributed.
 
-The expanded 13 November hash references attribute [ESET malware-ioc](https://github.com/eset/malware-ioc/tree/707f5b6899baf4e4911454e655a6428d9d3eeaa4/promptspy). Its [pinned notice](https://github.com/eset/malware-ioc/blob/707f5b6899baf4e4911454e655a6428d9d3eeaa4/README.adoc) states Copyright (C) ESET 2014-2020 and BSD two-clause licensing. These terms apply to that reused material:
+ESET Research published the [PromptSpy hash references](https://github.com/eset/malware-ioc/tree/707f5b6899baf4e4911454e655a6428d9d3eeaa4/promptspy) reviewed on 13 November and the [NGate hashes](https://github.com/eset/malware-ioc/tree/d31a59a6e82fa4ad0c5a0611b76297a93ccffb27/ngate) added on 28 December. The [PromptSpy revision](https://github.com/eset/malware-ioc/blob/707f5b6899baf4e4911454e655a6428d9d3eeaa4/README.adoc) and [NGate revision](https://github.com/eset/malware-ioc/blob/d31a59a6e82fa4ad0c5a0611b76297a93ccffb27/README.adoc) specify the BSD two-clause terms below.
 
 Copyright (C) ESET 2014-2020
 

@@ -4,6 +4,10 @@ Reviewed **21 November 2026**. This directory records useful reporting, discover
 
 ## Reading incident counts · 28 December 2026
 
+For Swiss NCSC coverage, start with [Hot topics](https://www.bacs.admin.ch/en/hot-topics). The [site migration notice](https://www.bacs.admin.ch/en/neue-website-en) explains why older links may fail. Press releases alone omit incident bulletins and weekly summaries.
+
+For ESET, compare the [research archive](https://www.eset.com/blog/en/research/) and [RSS feed](https://www.eset.com/blog/en/research/rss/feed/) with the [full blog](https://www.eset.com/blog/en/). The [NGate report](../reports/2026/2026-12-28-eset-ngate/README.md) documents how to check a case against the publisher’s versioned hash lists.
+
 The [28 December review](../tools/2026-12-28-evidence-review.md) compares three kinds of records. [Orlando Health](https://www.orlandohealth.com/updates) dates its own response actions. [Hunt.io](https://hunt.io/blog/ai-agents-targeting-aerospace-defense-suppliers) distinguishes a target list from tests and operator claims. [Hudson Rock](https://www.hudsonrock.com/blog/how-infostealer-credentials-fuel-artex-attacks) counts distinct email domains after filtering authentication records. These measurements answer different questions and cannot be added together.
 
 ## Comparing geographic coverage · 25 December 2026
