@@ -3992,20 +3992,21 @@
   },
   "latest_evidence_review": {
     "report_date": "2026-12-28",
-    "reviewed_at_utc": "2026-12-28T02:13:41+00:00",
+    "reviewed_at_utc": "2026-12-28T03:48:34+00:00",
     "report": "tools/2026-12-28-evidence-review.md",
     "label": "Incident review",
-    "scope": "Victim disclosures, attribution and case timelines",
+    "scope": "Victim disclosures, campaign counts, attribution and historical source corrections",
     "labels_reviewed": 32,
     "updated_registry_entries": [
       "ARTEX",
       "CyberStrikeAI",
-      "Strix"
+      "Strix",
+      "Hermes Agent"
     ],
     "new_canonical_memberships": 0,
     "new_master_values": 0,
     "newly_selected_literal_IPs": 0,
-    "existing_map_entries_annotated": 29
+    "existing_map_entries_annotated": 46
   },
   "incident_context": [
     {
@@ -4133,6 +4134,124 @@
       "notes": {
         "Source": "JPCERT/CC listed this address in its October investigation. The broader advisory discussed several frameworks.",
         "Attribution": "The published appendix does not identify a specific framework for this address. The separate December Strix case does not resolve that question."
+      }
+    },
+    {
+      "title": "Blackpoint’s NemesIIS investigation",
+      "source_url": "https://blackpointcyber.com/blog/nemesiis-exploitation-attempts-and-asp-net-machine-key-target/",
+      "record_ids": [
+        "DEC11-E23D749D107B7D47"
+      ],
+      "reviewed_on": "2026-12-28",
+      "notes": {
+        "Evidence": "Blackpoint observed a deployment script and described the ARTEX connection as preliminary.",
+        "Scope": "The score applies to the historical network role. It does not measure confidence in ARTEX attribution."
+      }
+    },
+    {
+      "title": "Silent Lynx investigation",
+      "source_url": "https://www.cloudsek.com/blog/off-the-rails-inside-an-exposed-silent-lynx-server",
+      "record_ids": [
+        "HUNT24-3287A05C721F01AD"
+      ],
+      "reviewed_on": "2026-12-28",
+      "notes": {
+        "Identity": "CloudSEK identified Hermes Agent. The operator called that installation “Strix”. The name alone cannot link it to the separate Strix project.",
+        "Confidence": "CloudSEK rated the tooling match high and the link to the intrusion set medium-high. It gave the geographic assessment lower confidence."
+      }
+    },
+    {
+      "title": "Rhysida affiliate investigation",
+      "source_url": "https://www.cloudsek.com/blog/rhysida-ransomware-ai-assisted-cyberattacks",
+      "record_ids": [
+        "DEC08-04178FDD0A2BB227",
+        "DEC08-353495D753717DB8",
+        "DEC08-7165D0642AB57DB4",
+        "DEC08-B5383869D3B26E10",
+        "DEC08-FF4116F062D542ED"
+      ],
+      "reviewed_on": "2026-12-28",
+      "notes": {
+        "AI use": "CloudSEK found strong evidence that one affiliate used OpenCode for part of its work.",
+        "Scope": "The records describe several network roles. The agent’s presence does not establish who operated each address or whether the agent used it."
+      }
+    },
+    {
+      "title": "N-able customer telemetry",
+      "source_url": "https://www.n-able.com/es/blog/nemesiis-what-were-seeing-in-the-wild-what-we-did-and-are-doing-about-it",
+      "record_ids": [
+        "DEC11-2E420322FCBA7392",
+        "DEC11-621F5A1BC618AA93",
+        "DEC11-9DD52702646D5339"
+      ],
+      "reviewed_on": "2026-12-28",
+      "notes": {
+        "Timeline": "N-able began observing NemesIIS activity in customer environments on 9 December 2026. This dates the start of its investigation window.",
+        "Attribution": "The update describes several kinds of follow-up activity. A separate investigation published on 17 December cannot establish which tool used this address."
+      }
+    },
+    {
+      "title": "NHN Cloud customer notice",
+      "source_url": "https://www.nhncloud.com/kr/support/notice/10363",
+      "record_ids": [
+        "DEC08DEEP-207DDD7EAD08A49F",
+        "DEC08DEEP-6C0957DF2805EAB2"
+      ],
+      "reviewed_on": "2026-12-28",
+      "notes": {
+        "Correction": "NHN Cloud revised its 6 December notice after some customers confirmed personal data exposure in their own investigations.",
+        "Scope": "Section 4 asks customers to check communication history. The notice does not name an AI framework or assign a specific action to either address."
+      }
+    },
+    {
+      "title": "LAMEHUG sample analysis",
+      "source_url": "https://www.sentinelone.com/labs/prompts-as-code-embedded-keys-the-hunt-for-llm-enabled-malware/",
+      "record_ids": [
+        "GLOBAL-1927CD9ADEBF"
+      ],
+      "reviewed_on": "2026-12-28",
+      "notes": {
+        "Evidence": "SentinelLABS describes a fixed destination in the samples it analyzed. The embedded prompts served a different function.",
+        "Scope": "The configuration alone cannot confirm a successful transfer or show when the address was active."
+      }
+    },
+    {
+      "title": "Spectrum’s console survey",
+      "source_url": "https://www.spectrum.security/blog/offensive-ai-tools-in-the-wild",
+      "record_ids": [
+        "CROSS19-0F03002D644BBF51"
+      ],
+      "reviewed_on": "2026-12-28",
+      "notes": {
+        "What was counted": "Spectrum counted 2,335 services across 2,022 addresses in its November survey. Several services can share an address.",
+        "Scope": "The authors flag legitimate testers, research and possible decoys. This observation supports a software match only."
+      }
+    },
+    {
+      "title": "NGate distribution and control",
+      "source_url": "https://www.welivesecurity.com/en/eset-research/new-ngate-variant-hides-in-a-trojanized-nfc-payment-app/",
+      "record_ids": [
+        "EXACT-AGG-0F3ABBCB1D2636F8",
+        "EXACT-AGG-BD314A093DEBF70E"
+      ],
+      "reviewed_on": "2026-12-28",
+      "notes": {
+        "Distribution": "ESET investigated altered HandyPay copies distributed outside Google Play. Its assessment of AI help with coding was inferential.",
+        "Scope": "The report distinguishes website hosting from command and control. Shared hosting alone cannot identify an operator."
+      }
+    },
+    {
+      "title": "PromptSpy sample evidence",
+      "source_url": "https://www.welivesecurity.com/en/eset-research/promptspy-ushers-in-era-android-threats-using-genai/",
+      "record_ids": [
+        "GLOBAL-04127E971DFA",
+        "GLOBAL-1C26685E46F4",
+        "GLOBAL-4FDECEF48F4D"
+      ],
+      "reviewed_on": "2026-12-28",
+      "notes": {
+        "Evidence": "ESET analyzed samples and possible distribution infrastructure. At publication, its telemetry had recorded neither the dropper nor its payload.",
+        "Scope": "A configured destination and a site host have different roles. A shared hosting address cannot establish a connection to another campaign."
       }
     }
   ]

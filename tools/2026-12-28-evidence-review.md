@@ -2,7 +2,19 @@
 
 [Tool registry](tool-registry.json) · [Map](https://ella-bakshi.github.io/ai-attacker-threat-research/) · [Previous review](2026-12-26-chinese-language-followup.md)
 
-Orlando Health named ARTEX in its own incident updates. A separate researcher published two accounts of the same CyberStrikeAI case. We also traced a December Strix finding to the Japanese original. **No new IPs or indicators were added.** The map now explains the limits of four earlier investigations on 29 existing entries.
+**The map still contains 12,081 unique IPs.** On 28 December we added notes to 29 existing addresses, then to another 17 in a follow-up. The last catalog addition on 25 December introduced 19 distinct values, including one new map IP. This review adds no new indicators and changes no scores.
+
+## China’s ERP and payment incidents
+
+Three different measurements appear in the reporting. They cannot be added together.
+
+| Source | What it establishes | Limit |
+| --- | --- | --- |
+| [360 Threat Intelligence Center, research index](https://ti.360.com/), 27 December | The index lists the ERP payment-fraud investigation *ERP“打金”攻击全链路起底，360如何以AI对抗AI* under 360威胁情报中心. | We verified the publication listing only. The full original article was unavailable for review. |
+| [Chinese financial coverage of 360’s findings](https://m.10jqka.com.cn/20261228/c683316830.shtml), 28 December, and [the Traditional Chinese account](https://tw.tradingview.com/news/gelonghui%3A95ac02972acdf%3A0/), paragraph on the task list | The accounts describe more than 100 tasks covering more than 700 corporate domains. | Both describe the same analysis. A task can cover several domains, and an organization can own many domains. Neither number measures successful intrusions. |
+| [Caixin, 26 December](https://finance.caixin.com/2026-12-26/102519369.html), public opening, and [National Business Daily, 27 December](https://www.nbd.com.cn/articles/2026-12-27/4688388.html), provider interviews | Caixin’s industry sources described settlement accounts connected to more than 50 payment providers. Several providers separately confirmed attacks to National Business Daily. One said its safeguards protected funds and information. | The interviews confirm attacks without independently validating the total. The available evidence does not establish which tool caused particular losses. |
+
+We have no verified basis for joining the payment accounts to individual tasks or map entries. We assigned no framework, victim count or new IP to this reporting.
 
 ## What the latest reports establish
 
@@ -39,6 +51,12 @@ Hunt.io’s fourth key takeaway questions the supporting evidence for two of the
 
 [OpenAI’s 21 December letter, page 3](https://cdn.openai.com/pdf/364a0908-ffef-4282-8d0e-c5cc2d499fe9/20261221-letter-re-artex.pdf#page=3), under *U.S.-targeted attacks* and *Investigative visibility*, describes what its investigators could establish for the U.S. incidents they reviewed. They found no evidence linking OpenAI models to those cases. That finding is limited to the reviewed cases and the provider's visibility. It does not resolve model attribution in other incidents.
 
+## What the original sources add
+
+* **ARTEX attribution varies by investigation.** [PLANET IC](https://www.planet-ic.de/status/angriff2026/) identified ARTEX in its 10 December forensic update about the 21 November incident. At that point it had no concrete evidence of personal data leaving its systems. [Huntress](https://www.huntress.com/blog/detecting-artex-intrusions) assessed likely links in at least four incidents since 15 November. [Taiwan’s Administration for Cyber Security](https://moda.gov.tw/ACS/press/news/press/21422) included ARTEX examples in a preliminary assessment on 11 November. Its sector totals cover a broader set of incidents.
+* **Cross-sector reporting has limits.** [CERT-In’s 20 November advisory](https://www.cert-in.org.in/s2cMainServlet?VLCODE=CIAD-2026-0062&pageid=PUBVLNOTES02) explicitly separates its AI investigations from the payment incidents it discusses. [Haryana’s circular, Annex A](https://csharyana.gov.in/wp-content/uploads/2026/12/cyber41226.pdf#page=7) reproduces that advisory. [Switzerland’s NCSC](https://www.bacs.admin.ch/en/26-ki-agenten-1-en) confirmed AI-assisted incidents on 24 November. Its separate figures on publicly accessible tools cannot identify the tool used in a particular case.
+* **Similar subjects can describe different cases.** Global Intelligence Laboratory’s 15 November notices cover [ERP](https://gil.consulting/intel/reports/ai-agent-erp-active-directory-intrusion), [database](https://gil.consulting/intel/reports/ai-agent-sql-server-intrusion), [tracking application](https://gil.consulting/intel/reports/ai-agent-iis-web-shell-intrusion) and [fleet network](https://gil.consulting/intel/reports/ai-agent-socks-tunnel-fleet-tracking) investigations. The publisher describes operator-side evidence in sections 1–2. These notices cannot establish a connection to the December payment incidents. Its [16 November gateway report](https://gil.consulting/intel/reports/metapi-llm-gateway-backdoor) rates evidence of operator AI assistance at medium confidence.
+
 ## How this changes the map
 
 The new case notes attach only where an existing record ID and its original source URL both match. They add no connections between addresses. All dates, roles and evidence scores remain unchanged.
@@ -50,8 +68,26 @@ The new case notes attach only where an existing record ID and its original sour
 | 9 | [CrowdStrike, 7 October](https://www.crowdstrike.com/en-us/blog/unknown-threat-actor-uses-artex-to-target-south-korean-finance/) and [South Korean regulator, 14 October](https://www.fsc.go.kr/no010101/87927) | These records have a proxy role in the financial investigation. The sector-wide total of 16 firms cannot be assigned to those proxies or to a single operator. |
 | 3 | [JPCERT/CC, 15 October](https://blogs.jpcert.or.jp/ja/2026/10/web_api_attacks.html), [English Appendix B](https://blogs.jpcert.or.jp/en/2026/10/web_api_attacks.html) and the [23 October advisory update](https://www.jpcert.or.jp/at/2026/at260030.html) | The broader advisory names multiple frameworks. Appendix B does not establish a particular framework for each address. |
 
+### Follow-up on 17 more existing addresses
+
+The table has 18 address mentions across nine sources. One shared web-hosting address occurs in both ESET reports. Its map entry shows both notes, with no inference that the campaigns had the same operator.
+
+| Addresses | Source and locator | Interpretation |
+| ---: | --- | --- |
+| 1 | [Blackpoint, 9 December](https://blackpointcyber.com/blog/nemesiis-exploitation-attempts-and-asp-net-machine-key-target/), suspected ARTEX activity, indexed publisher text | The authors call the connection preliminary. The network role has a separate confidence assessment. |
+| 1 | [CloudSEK, 11 November](https://www.cloudsek.com/jp/blog/off-the-rails-inside-an-exposed-silent-lynx-server), agent configuration table and attribution | “Strix” was a local name for Hermes Agent. The tooling match has higher confidence than the geographic assessment. |
+| 5 | [CloudSEK, 29 November](https://www.cloudsek.com/blog/rhysida-ransomware-ai-assisted-cyberattacks), OpenCode section and assessment | High confidence that one affiliate used the coding agent for parts of its work. The report assigns several different roles to the addresses. |
+| 2 | [N-able, 9 December](https://www.n-able.com/es/blog/nemesiis-what-were-seeing-in-the-wild-what-we-did-and-are-doing-about-it), customer observations and updates | The investigation window began on 9 December. We kept the [17 December case](https://www.n-able.com/blog/a-nemesiis-attack-chain-that-removes-security-tools) separate. |
+| 2 | [NHN Cloud, 6 December](https://www.nhncloud.com/kr/support/notice/10363), revised sections 2 and 4 | Some customers later confirmed personal data exposure. NHN asks customers to review communication history. The notice does not identify a framework or link either address to a specific loss. |
+| 1 | [SentinelLABS, updated 6 March](https://www.sentinelone.com/labs/prompts-as-code-embedded-keys-the-hunt-for-llm-enabled-malware/), LAMEHUG section | The sample contains a fixed destination. Its configuration alone cannot establish a successful transfer. |
+| 1 | [Spectrum, 18 November](https://www.spectrum.security/blog/offensive-ai-tools-in-the-wild), census and caveats | The survey counted 2,335 services across 2,022 addresses. Legitimate installations and decoys can appear in those totals. |
+| 2 | [ESET, 21 April](https://www.welivesecurity.com/en/eset-research/new-ngate-variant-hides-in-a-trojanized-nfc-payment-app/), distribution and analysis | The altered app circulated outside Google Play. ESET inferred possible AI coding assistance. The delivery site and control server have distinct roles. |
+| 3 | [ESET, 19 February](https://www.welivesecurity.com/en/eset-research/promptspy-ushers-in-era-android-threats-using-genai/), key points and sample history | ESET had samples and possible distribution evidence. It had yet to see the dropper or payload in its own telemetry at publication. |
+
 ## Coverage
 
 We revisited public sources from 9 to 28 December, with earlier cases checked for attribution and dates. The automated pass considered 328 public article and index URLs across 131 hostnames. It obtained page metadata or feed entries for 263 URLs. The rest included redirects, access restrictions, timeouts and pages with too little readable text. These are retrieval counts. The case summaries above rely on the cited text.
 
-Public search results, translations and article indexes helped locate originals. We counted a publication and its translation once. We excluded private exports, uncertain framework assignments and unsupported service-status claims. This is a bounded review of publicly available reporting.
+The first follow-up recovered 24 of the 65 gaps. Of the remaining 41, we read 35 at the original or canonical publisher location. Two were available as indexed publisher text and two through an official PDF or another publisher locale. For the last two we used the current [Swiss press archive](https://www.bacs.admin.ch/en/press-releases) and [ESET research feed](https://www.eset.com/blog/en/research/rss/feed/). Their historical coverage may differ. The 360 article was a separate inquiry.
+
+We counted a publication and its translation once. Reading an index does not imply reviewing every linked article. We excluded private exports, uncertain framework assignments and unsupported service-status claims.

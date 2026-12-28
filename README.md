@@ -16,7 +16,7 @@ The inventory total counts unique IP addresses across evidence classes. It does 
 
 ## Tool index
 
-The [28 December incident review](tools/2026-12-28-evidence-review.md) covers Orlando Health’s disclosure, a CyberStrikeAI investigation and JPCERT/CC’s Strix case. It adds case notes to 29 existing map entries. The indicator totals are unchanged.
+The [28 December incident review](tools/2026-12-28-evidence-review.md) covers Orlando Health’s disclosure, a CyberStrikeAI investigation and the limits of reporting on payment incidents in China. We added notes to **46 existing map IPs** across two reviews. The map counts each address once, even when several reports discuss it.
 
 The [26 December follow-up](tools/2026-12-26-chinese-language-followup.md) covers a mainland Chinese honeypot observation, Taiwanese incident reports and two distinct clinical investigations. The map adds case notes to nine existing entries across three investigations.
 
@@ -140,7 +140,7 @@ The [catalog](data/catalog.csv) links each record to its evidence source. Accoun
 ## Browse dated reports
 
 ### 2026-12-28
-- [Victim updates, campaign counts and attribution limits](tools/2026-12-28-evidence-review.md) updates three registry entries and explains four earlier investigations on the map.
+- [Victim updates, campaign counts and attribution limits](tools/2026-12-28-evidence-review.md) updates four tool entries and explains 13 investigations and surveys on the map.
 
 ### 2026-12-26
 - [Chinese-language incident follow-up and publisher attribution](tools/2026-12-26-chinese-language-followup.md) updates six registry entries. No new indicators were admitted.

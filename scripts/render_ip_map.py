@@ -361,6 +361,8 @@ def main():
             and (root / report).is_file()):
         metadata['evidence_review'] = dict(
             date=review_day, label=review['label'],
+            annotated_ips=count(review.get('existing_map_entries_annotated')),
+            new_map_ips=count(review.get('newly_selected_literal_IPs')),
             url='https://github.com/Ella-Bakshi/ai-attacker-threat-research/blob/main/' + report)
     metadata['observation_age'] = observation_age(records, parsed_at.astimezone(dt.timezone.utc).date())
     substitutions = dict(STYLE=STYLE.replace('__FONT_DATA__',font_data), WORLD=world, SCRIPT=SCRIPT, DATA=safe_json(records), META=safe_json(metadata))

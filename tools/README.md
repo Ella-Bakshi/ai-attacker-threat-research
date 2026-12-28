@@ -8,7 +8,7 @@ Each entry records its owner, aliases, pinned revision, documentation/resources,
 
 ## Reviewed on 28 December 2026
 
-The [incident review](2026-12-28-evidence-review.md) adds sources for ARTEX, CyberStrikeAI and Strix. It distinguishes targets, recorded attempts and confirmed consequences across the publications.
+The [incident review](2026-12-28-evidence-review.md) updates the entries for ARTEX, CyberStrikeAI, Strix and Hermes Agent. CloudSEK found a Hermes installation nicknamed “Strix”. We kept that evidence separate from JPCERT/CC’s Strix case.
 
 ## Reviewed on 26 December 2026
 

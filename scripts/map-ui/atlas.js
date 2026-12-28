@@ -106,13 +106,20 @@ function renderResearchOverview() {
   report.hidden = !latest.report_url;
   if (latest.report_url) report.href = latest.report_url;
   const followup = META.evidence_review;
-  if (followup && followup.date > latest.date) {
-    const line = text('div', '');
+  if (followup && followup.date >= latest.date) {
+    const line = text('div', '', 'latest-review');
     const link = text('a', `${dateLabel(followup.date)} · ${followup.label} ↗`, 'text-link');
     link.href = followup.url;
     link.target = '_blank';
     link.rel = 'noopener noreferrer';
     line.append(link);
+    const {annotated_ips: annotated, new_map_ips: added} = followup;
+    if (Number.isInteger(annotated) && Number.isInteger(added)) {
+      const notes = `${number(annotated)} existing ${annotated === 1 ? 'IP' : 'IPs'} annotated`;
+      const additions = `${number(added)} new ${added === 1 ? 'IP' : 'IPs'}`;
+      line.append(text('p', `${notes} · ${additions}`));
+    }
+    report.textContent = 'Read the catalog update ↗';
     $('latest-changes').append(line);
   }
   $('latest-changes').hidden = false;
