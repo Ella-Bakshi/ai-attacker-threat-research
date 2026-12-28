@@ -1,9 +1,9 @@
 {
   "schema_version": "1.0",
   "renderer": "scripts/render_ip_map.py",
-  "rendered_at_utc": "2026-12-28T03:51:42.653449+00:00",
+  "rendered_at_utc": "2026-12-28T09:13:49.664649+00:00",
   "input": "data/ip-overview.json",
-  "input_sha256": "e21ecf4ba9084d1e1fc8ad6393ac3dbe448c2969b275bcfeccd3ec5cc754bdf3",
+  "input_sha256": "a38fd0be9211ada87fe6c94c7db3801f8ab00254de26e5e5acf6892beeb3b43a",
   "geometry_source": "Natural Earth public-domain data via AshKyd/geojson-regions India POV; see maps/assets geometry provenance",
   "geometry_asset": "maps/assets/world-india-view.geojson",
   "geometry_sha256": "f16fb034333f7c07f0821cc63eeb7dd3f0818f656f0ba31ed0adcfae2c6240c8",
@@ -25,15 +25,15 @@
   "ui_reference": "https://github.com/Ella-Bakshi/cctv-scanner-result/tree/b234b7533d7d10933c43727e4f858500c88d587b",
   "embedded_font_sha256": "3100e775e8616cd2611beecfa23a4263d7037586789b43f035236a2e6fbd4c62",
   "overview": {
-    "evidence_records": 22988,
-    "distinct_master_values": 24229
+    "evidence_records": 22994,
+    "distinct_master_values": 24235
   },
   "latest_changes": {
-    "date": "2026-12-25",
-    "report_url": "https://github.com/Ella-Bakshi/ai-attacker-threat-research/blob/main/reports/2026/2026-12-25-chinese-language-review/README.md",
-    "new_evidence_records": 19,
-    "new_distinct_values": 19,
-    "new_map_ips": 1,
+    "date": "2026-12-28",
+    "report_url": "https://github.com/Ella-Bakshi/ai-attacker-threat-research/blob/main/reports/2026/2026-12-28-eset-ngate/README.md",
+    "new_evidence_records": 6,
+    "new_distinct_values": 6,
+    "new_map_ips": 0,
     "dated_ips": 0,
     "observations": []
   },
@@ -267,7 +267,8 @@
       "notes": {
         "Distribution": "ESET investigated altered HandyPay copies distributed outside Google Play. Its assessment of AI help with coding was inferential.",
         "Scope": "The report distinguishes website hosting from command and control. Shared hosting alone cannot identify an operator."
-      }
+      },
+      "publisher_url": "https://www.eset.com/blog/en/research/new-ngate-variant-hides-in-a-trojanized-nfc-payment-app/"
     },
     {
       "title": "PromptSpy sample evidence",
@@ -281,7 +282,8 @@
       "notes": {
         "Evidence": "ESET analyzed samples and possible distribution infrastructure. At publication, its telemetry had recorded neither the dropper nor its payload.",
         "Scope": "A configured destination and a site host have different roles. A shared hosting address cannot establish a connection to another campaign."
-      }
+      },
+      "publisher_url": "https://www.eset.com/blog/en/research/promptspy-ushers-in-era-android-threats-using-genai/"
     }
   ],
   "evidence_review": {
