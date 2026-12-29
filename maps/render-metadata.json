@@ -1,9 +1,9 @@
 {
   "schema_version": "1.0",
   "renderer": "scripts/render_ip_map.py",
-  "rendered_at_utc": "2026-12-28T10:39:06.699163+00:00",
+  "rendered_at_utc": "2026-12-29T09:31:54.865259+00:00",
   "input": "data/ip-overview.json",
-  "input_sha256": "3d88bb117e61156aba7a773c1d9aaba2ece05517ae3d27d70b80c67dcccac4d4",
+  "input_sha256": "90935368a615bb14d796e2d1eb73d8d34156a1bda96acbed336fda5b0c36dcac",
   "geometry_source": "Natural Earth public-domain data via AshKyd/geojson-regions India POV; see maps/assets geometry provenance",
   "geometry_asset": "maps/assets/world-india-view.geojson",
   "geometry_sha256": "f16fb034333f7c07f0821cc63eeb7dd3f0818f656f0ba31ed0adcfae2c6240c8",
@@ -25,15 +25,15 @@
   "ui_reference": "https://github.com/Ella-Bakshi/cctv-scanner-result/tree/b234b7533d7d10933c43727e4f858500c88d587b",
   "embedded_font_sha256": "3100e775e8616cd2611beecfa23a4263d7037586789b43f035236a2e6fbd4c62",
   "overview": {
-    "evidence_records": 23015,
-    "distinct_master_values": 24256
+    "evidence_records": 23026,
+    "distinct_master_values": 24267
   },
   "latest_changes": {
-    "date": "2026-12-28",
-    "report_url": "https://github.com/Ella-Bakshi/ai-attacker-threat-research/blob/main/reports/2026/2026-12-28-cyberstrikeai/README.md",
-    "map_note": "CyberStrikeAI · All 17 hashes match the published report. The incident files were unavailable for independent hashing.",
-    "new_evidence_records": 17,
-    "new_distinct_values": 17,
+    "date": "2026-12-29",
+    "report_url": "https://github.com/Ella-Bakshi/ai-attacker-threat-research/blob/main/reports/2026/2026-12-29-daily-hunt/README.md",
+    "map_note": "Published hashes cover four CyberStrikeAI case files, four ToShell files and three Numa manuals. We verified the reports. The original files were unavailable for hashing.",
+    "new_evidence_records": 11,
+    "new_distinct_values": 11,
     "new_map_ips": 0,
     "dated_ips": 0,
     "observations": []
@@ -147,10 +147,11 @@
         "AR-CB3187A459E4",
         "AR-E4F4DAF18878"
       ],
-      "reviewed_on": "2026-12-28",
+      "reviewed_on": "2026-12-29",
       "notes": {
         "Reported role": "CrowdStrike identified this address as a proxy during ARTEX activity. That role alone does not establish control of an agent or continued operation.",
-        "Scope": "South Korea’s regulator reported incidents at 16 firms across the sector. The total cannot be assigned to this address or to a single operator."
+        "Scope": "The South Korean regulator counted 16 firms in October. Its later update counted 40 reports from 37 firms through 3 November. The figures overlap and cannot be assigned to one proxy, framework or operator.",
+        "Source": "Financial Services Commission, 14 October and 6 November 2026. The map preserves the original proxy role."
       }
     },
     {
@@ -315,21 +316,48 @@
         "Limit": "A build date cannot establish how long a victim was affected. The regional description applies to the campaign as a whole.",
         "Source": "Kaspersky, 2 November 2026, campaign overview and indicators of compromise."
       }
+    },
+    {
+      "title": "Elastic AWS investigation",
+      "source_url": "https://www.elastic.co/security-labs/threat-command/cyberstrikeai-aws-cloudtrail-intrusion",
+      "record_ids": [
+        "DAILY15-E8A6842D2EC6"
+      ],
+      "reviewed_on": "2026-12-29",
+      "notes": {
+        "Evidence": "Elastic saw activity from this address in its AWS records. It was the only one of three related systems present in those records.",
+        "Scope": "The follow-up describes the same case. It does not establish three intrusions, use of every observed framework or current activity.",
+        "Source": "Elastic Threat Command, 13 November and 28 December 2026."
+      }
+    },
+    {
+      "title": "Elastic historical association",
+      "source_url": "https://www.elastic.co/security-labs/threat-command/cyberstrikeai-aws-cloudtrail-intrusion",
+      "record_ids": [
+        "DAILY15-08F92F8F878C",
+        "DAILY15-1CF3EA68921F"
+      ],
+      "reviewed_on": "2026-12-29",
+      "notes": {
+        "Evidence": "Elastic associated this system with its investigation but did not see this address in the AWS activity. Its historical role remains a deployment lead.",
+        "Scope": "The follow-up describes the same case. It does not establish three intrusions, use of every observed framework or current activity.",
+        "Source": "Elastic Threat Command, 13 November and 28 December 2026."
+      }
     }
   ],
   "evidence_review": {
-    "date": "2026-12-28",
-    "label": "China ERP and CyberStrikeAI",
-    "annotated_ips": 51,
+    "date": "2026-12-29",
+    "label": "Payments and incident evidence",
+    "annotated_ips": 12,
     "new_map_ips": 0,
-    "url": "https://github.com/Ella-Bakshi/ai-attacker-threat-research/blob/main/tools/2026-12-28-evidence-review.md"
+    "url": "https://github.com/Ella-Bakshi/ai-attacker-threat-research/blob/main/tools/2026-12-29-evidence-review.md"
   },
   "observation_age": {
-    "as_of": "2026-12-28",
-    "start": "2026-11-29",
+    "as_of": "2026-12-29",
+    "start": "2026-11-30",
     "latest": "2026-12-14",
-    "recent": 1327,
-    "earlier": 5628,
+    "recent": 1309,
+    "earlier": 5646,
     "undated": 5126
   }
 }
