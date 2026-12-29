@@ -2,6 +2,10 @@
 
 Reviewed **21 November 2026**. This directory records useful reporting, discovery collections and collection-design references from the extended hunt. It is a reading and monitoring resource, separate from the indicator catalog. A linked page can be useful without supplying an admissible IOC. Dates below are publication or update dates, not automatically attack dates. This is a finite reviewed selection, with additional source windows and unresolved candidates retained privately.
 
+## Case evidence · 29 December 2026
+
+[Agentic Incident Response](https://www.agenticir.si/100daysofaofs/day-6), [Etugen](https://etugen.io/blog/toshell-ai-c2-operation/) and [Andrea Palmieri](https://andpalmier.com/posts/numa-manual-behind-iocs/) supplied the file identities in the [dated report](../reports/2026/2026-12-29-daily-hunt/README.md). [Elastic](https://www.elastic.co/security-labs/threat-command/cyberstrikeai-aws-intrusion-infrastructure) and the [Korean Financial Services Commission](https://www.fsc.go.kr/no040101/?cnId=3530) informed the [map annotations and payment review](../tools/2026-12-29-evidence-review.md).
+
 ## Reading incident counts · 28 December 2026
 
 For Swiss NCSC coverage, start with [Hot topics](https://www.bacs.admin.ch/en/hot-topics). The [site migration notice](https://www.bacs.admin.ch/en/neue-website-en) explains why older links may fail. Press releases alone omit incident bulletins and weekly summaries.

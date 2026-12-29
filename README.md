@@ -1,6 +1,6 @@
 # AI Attacker Threat Research
 
-Research into the abuse of AI offensive frameworks and AI-assisted malware development, with sources, dates, scoped confidence and reproducible static evidence. Evidence reviewed **28 December 2026**.
+Research into the abuse of AI offensive frameworks and AI-assisted malware development, with sources, dates, scoped confidence and reproducible static evidence. Evidence reviewed **29 December 2026**.
 
 ## IP overview and map
 
@@ -12,11 +12,15 @@ The main CSV contains IP, source-observation timestamp, ASN, hosting/network org
 
 **This is a research inventory, not an automatic block list.** Review the [evidence classes and reliability limits](docs/indicator-reliability.md) before enforcement.
 
-The map counts unique IP addresses across evidence classes. The current catalog has **23,015 canonical source records**. The master has **24,256 distinct type/value pairs**, including **3,728 master-only historical values**. These counts include hashes, domains, paths, patterns and multiple source memberships for one IP. They cannot establish how many agents are active or how many attacks succeeded.
+The map counts unique IP addresses across evidence classes. The current catalog has **23,026 canonical source records**. The master has **24,267 distinct type/value pairs**, including **3,728 master-only historical values**. These counts include hashes, domains, paths, patterns and multiple source memberships for one IP. They cannot establish how many agents are active or how many attacks succeeded.
 
-On 28 December we added **27 published file hashes** across three reviews. They cover [17 files in a CyberStrikeAI investigation](reports/2026/2026-12-28-cyberstrikeai/README.md), [four archives in Group-IB’s investigation](reports/2026/2026-12-28-group-ib/README.md) and [six NGate hashes from ESET](reports/2026/2026-12-28-eset-ngate/README.md). The map still contains **12,081 unique IPs**.
+The [29 December file review](reports/2026/2026-12-29-daily-hunt/README.md) adds **11 published SHA-256 values** across a separate CyberStrikeAI investigation, a ToShell case and three Numa manuals. We checked the publisher tables. The original files were unavailable for independent hashing.
+
+The [incident review](tools/2026-12-29-evidence-review.md) explains 360’s latest briefing on payment fraud in China and updates 12 existing map entries. The map still covers **12,081 unique IPs**.
 
 ## Tool index
+
+We added ToShell to the registry after matching the project identity credited in Etugen’s investigation. The [29 December review](tools/2026-12-29-evidence-review.md) also covers ARTEX, CyberStrikeAI, PentAGI and PentestCode. The three Numa manuals remain document evidence without an assigned upstream project.
 
 The [28 December incident review](tools/2026-12-28-evidence-review.md) distinguishes a blocked payment attempt and a report of suspicious transfers in China from 360’s investigation. All 17 CyberStrikeAI hashes match the published articles. We could not independently hash the incident files. We added notes to **51 existing map IPs** across three reviews. The map counts each address once, even when several reports discuss it.
 
@@ -24,7 +28,7 @@ The [26 December follow-up](tools/2026-12-26-chinese-language-followup.md) cover
 
 [Chinese-language review](tools/2026-12-25-chinese-language-review.md) covers 32 public labels. Ten project identities were added. The [hospital case](reports/2026/2026-12-25-chinese-language-review/README.md) contributes one historical IP, eight file digests and ten contextual filenames. The map now covers **12,081 unique IPs**.
 
-[**80 project identities and resources**](tools/README.md) · [25 December framework review](tools/2026-12-25-evidence-review.md). The registry separates release history, observed use and unresolved attribution. [Source identification hypotheses](tools/source-identification-hypotheses.json) remain separate from the incident catalog.
+[**81 project identities and resources**](tools/README.md) · [29 December incident review](tools/2026-12-29-evidence-review.md). The registry separates release history, observed use and unresolved attribution. [Source identification hypotheses](tools/source-identification-hypotheses.json) remain separate from the incident catalog.
 
 ## Our findings
 
@@ -109,7 +113,7 @@ The original main-record cohorts contain **18 ARTEX-associated** and **9 CyberSt
 - [ARTEX incident indicators](frameworks/ARTEX/README.md)
 - [CyberStrikeAI incident indicators](frameworks/CyberStrikeAI/README.md)
 - [Research appendices](research/README.md)
-- The [compact research catalog](data/catalog.csv) tracks source records. The [master union](data/ALL-FOUND-master.csv) contains 24,256 distinct type/value pairs across evidence classes.
+- The [compact research catalog](data/catalog.csv) tracks source records. The [master union](data/ALL-FOUND-master.csv) contains 24,267 distinct type/value pairs across evidence classes.
 
 ## India-related evidence
 
@@ -140,6 +144,11 @@ The separate [India AI campaign supplement](india/additional-ai-campaigns/README
 The [catalog](data/catalog.csv) links each record to its evidence source. Account-only exports and review notes stay private. [Attribution and reuse notice](NOTICE.md)
 
 ## Browse dated reports
+
+### 2026-12-29
+
+- [Eleven file hashes](reports/2026/2026-12-29-daily-hunt/README.md) from CyberStrikeAI, ToShell and Numa reporting.
+- [China payment reports, Elastic, Korea and other case updates](tools/2026-12-29-evidence-review.md) with source and attribution limits.
 
 ### 2026-12-28
 
