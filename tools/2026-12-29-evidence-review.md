@@ -1,5 +1,7 @@
 # Incident review · 29 December 2026
 
+> **30 December update.** [360’s full article](https://www.360.cn/n/13066.html) describes the 67% figure as the share of tasks with a cash-out name. [Read the correction and the payment association’s clarification](2026-12-30-evidence-review.md).
+
 [File evidence](../reports/2026/2026-12-29-daily-hunt/README.md) · [Previous review](2026-12-28-evidence-review.md) · [Map](https://ella-bakshi.github.io/ai-attacker-threat-research/)
 
 The [map](https://ella-bakshi.github.io/ai-attacker-threat-research/) still covers **12,081 unique addresses**. Today’s eleven new values are file hashes. We added case notes to three existing entries and updated nine more. The underlying roles, observation dates and scores are unchanged.
@@ -10,15 +12,15 @@ The [map](https://ella-bakshi.github.io/ai-attacker-threat-research/) still cove
 
 | Report | Measurement | Interpretation |
 | --- | --- | --- |
-| [Yicai, 28 December](https://www.yicai.com/news/103509435.html), discussion of 360’s analysis | About 67% of tasks reportedly had a cash-out objective. | Task purpose |
+| [Yicai, 28 December](https://www.yicai.com/news/103509435.html), discussion of 360’s analysis | Yicai described a cash-out objective for about 67% of tasks. The original report measures names. | Task name |
 | [Cailian Press, carried by The Paper, 29 December](https://www.thepaper.cn/newsDetail_forward_34808952), opening account of 360’s media briefing | Chair Zhou Hongyi said 60% of tasks carried a cash-out label. | Task name |
 
-The sources do not show that they used the same task population or classification method. Neither percentage measures successful payments. We found the [27 December research listing](https://ti.360.com/) and the subsequent briefing. We could not review the full original 360 article, so we kept its reported ARTEX association separate from individual transactions.
+The sources do not show that they used the same task population or classification method. Neither percentage measures successful payments. We found the [27 December research listing](https://ti.360.com/) and the subsequent briefing. We located the full corporate article on 30 December. Its modified ARTEX platform remains separate from individual police complaints.
 
 ### What changed since the last review
 
 * [21st Century Business Herald, 29 December](https://m.21jingji.com/article/20261229/herald/4591725091d5e805078bc8e21aba9ae1.html), opening interview and section on manual review, reports that police opened an investigation into the previously disclosed Ürümqi transfers of 22–23 December. The article also describes bank checks on transactions. We counted this as follow-up reporting on the same complaint.
-* [Jiemian](https://www.jiemian.com/article/15500942.html) and [Beijing News](https://www.bjnews.com.cn/detail/1798530458129643.html) carried the same national police warning on 29 December. It describes losses of corporate funds and affected payment providers without assigning a framework to individual transactions. We treated the two articles as one warning.
+* [Jiemian](https://www.jiemian.com/article/15500942.html) and [Beijing News](https://www.bjnews.com.cn/detail/1798530458129643.html) carried the same national police warning on 29 December. It describes losses of corporate funds. The payment association later clarified that the reports do not establish a payment provider breach. We treated the two articles as one warning.
 * [The Paper, 28 December](https://m.thepaper.cn/newsDetail_forward_34803029), opening account of a Shanghai police warning, reports more than 400 transfers and more than CNY 18 million in losses at one company. It provides no basis for adding that amount to other estimates or identifying the company’s location from the issuing authority.
 * [Cailian Press, 28 December](https://www.cls.cn/detail/2574861), bank interviews, says the interviewees had heard of no similar incident after 24 December. This limits what they could confirm. It does not date the end of the campaign.
 

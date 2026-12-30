@@ -1,5 +1,7 @@
 # Incident review for 28 December 2026
 
+> **30 December update.** [360’s full article](https://www.360.cn/n/13066.html) describes the 67% figure as the share of tasks with a cash-out name. [Read the correction and the payment association’s clarification](2026-12-30-evidence-review.md).
+
 [Tool registry](tool-registry.json) · [Map](https://ella-bakshi.github.io/ai-attacker-threat-research/) · [Previous review](2026-12-26-chinese-language-followup.md)
 
 **The map still contains 12,081 unique IPs.** On 28 December we annotated **51 existing addresses** in three reviews covering 29, 17 and five addresses. We also added [17 CyberStrikeAI file hashes](../reports/2026/2026-12-28-cyberstrikeai/README.md), [six ESET file hashes](../reports/2026/2026-12-28-eset-ngate/README.md) and [four Group-IB archive hashes](../reports/2026/2026-12-28-group-ib/README.md) to the catalog. The most recent new map IP came from the 25 December hospital investigation. All evidence scores remain unchanged.

@@ -1,0 +1,35 @@
+{
+  "report_date": "2026-12-30",
+  "reviewed_at_utc": "2026-12-30T18:26:40+00:00",
+  "new_canonical_memberships": 5,
+  "new_master_values": 5,
+  "additional_memberships": 0,
+  "classes": {
+    "report-artifact-observables": 5
+  },
+  "indicator_types": {
+    "sha256": 3,
+    "file_path": 1,
+    "mutex": 1
+  },
+  "canonical_records": 23031,
+  "compact_records": 22801,
+  "master_values": 24272,
+  "master_only_values": 3728,
+  "review_states": {
+    "source_supported": 6201,
+    "historical_provider": 16218,
+    "artifact_supported": 577,
+    "unverified": 35
+  },
+  "remaining_unverified": 35,
+  "new_independently_verified_malicious_C2_IPs": 0,
+  "new_primary_source_historical_C2_memberships": 0,
+  "own_memberships": 0,
+  "external_memberships": 5,
+  "unchanged_prior_unverified": 35,
+  "new_tool_identities": 0,
+  "newly_selected_literal_IPs": 0,
+  "scope": "Three Windows hashes, one file path and one mutex in Censys reporting.",
+  "map_note": "Censys reported three Windows files, a path and a mutex in a campaign involving PentestCode. These identify campaign artifacts. No IPs were added."
+}

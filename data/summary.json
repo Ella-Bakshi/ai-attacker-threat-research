@@ -1,8 +1,8 @@
 {
   "prepared_at_utc": "2026-11-10T16:41:21.558809+00:00",
-  "date_user_timezone": "2026-12-29 Asia/Kolkata",
+  "date_user_timezone": "2026-12-30 Asia/Kolkata",
   "categorized_records": 9053,
-  "master_distinct_type_value": 24267,
+  "master_distinct_type_value": 24272,
   "new_native_patterns": 10,
   "analyst_derived_records": 342,
   "main_artex_records": 18,
@@ -21,21 +21,21 @@
   "supplementary_india_analyst_derived_records": 5,
   "supplementary_india_report_artifact_records": 32,
   "supplementary_india_context_records": 6,
-  "all_categorized_records_including_supplement": 23026,
+  "all_categorized_records_including_supplement": 23031,
   "framework_report_folders": 20,
-  "supplementary_report_folders": 78,
-  "report_folders_total": 98,
+  "supplementary_report_folders": 79,
+  "report_folders_total": 99,
   "india_exact_public_IOCs_scope": "Original ARTEX/CyberStrikeAI framework-linked collection; additional India AI campaigns have campaign-scope associations in a separate supplement.",
   "independent_public_artifact_records": 16,
   "independent_public_artifact_derived_facts": 6,
   "independent_public_artifact_software_fingerprints": 2,
   "independent_public_artifact_unverified_siblings": 2,
   "independent_public_artifact_shared_contexts": 6,
-  "latest_review_date": "2026-12-29",
+  "latest_review_date": "2026-12-30",
   "first_party_seed_observations": 2,
   "first_party_http_requests": 2,
-  "compact_catalog_records": 22796,
-  "daily_global_records": 13743,
+  "compact_catalog_records": 22801,
+  "daily_global_records": 13748,
   "daily_global_own_source_fingerprints": 9,
   "daily_global_source_campaign_observables": 259,
   "daily_global_record_classes": {
@@ -46,7 +46,7 @@
     "report-host-network-artifacts": 180,
     "shared-services-and-generic-markers": 97,
     "supporting-tools": 34,
-    "report-artifact-observables": 426,
+    "report-artifact-observables": 431,
     "artifact-derived-observables": 15,
     "sample-derived-observables": 128,
     "unverified-findings": 1,
@@ -114,12 +114,12 @@
     }
   },
   "source_review": {
-    "canonical_records": 23026,
-    "master_values": 24267,
+    "canonical_records": 23031,
+    "master_values": 24272,
     "new_values": 0,
     "new_ips": 0,
     "review_states": {
-      "source_supported": 6196,
+      "source_supported": 6201,
       "historical_provider": 16218,
       "artifact_supported": 577,
       "unverified": 35
@@ -133,7 +133,7 @@
       "supporting-tools": 95,
       "supporting-context": 58,
       "unverified-findings": 35,
-      "report-artifact-observables": 428,
+      "report-artifact-observables": 433,
       "sample-derived-observables": 140,
       "sourced-iocs": 991,
       "analyst-derived": 15,
@@ -2212,6 +2212,41 @@
       "newly_selected_literal_IPs": 0,
       "scope": "Four Linux file hashes from a separate CyberStrikeAI installation, four ToShell case file hashes and three Numa manual hashes.",
       "map_note": "Published hashes cover four CyberStrikeAI case files, four ToShell files and three Numa manuals. We verified the reports. The original files were unavailable for hashing."
+    },
+    "latest_dec30_daily_hunt": {
+      "report_date": "2026-12-30",
+      "reviewed_at_utc": "2026-12-30T18:26:40+00:00",
+      "new_canonical_memberships": 5,
+      "new_master_values": 5,
+      "additional_memberships": 0,
+      "classes": {
+        "report-artifact-observables": 5
+      },
+      "indicator_types": {
+        "sha256": 3,
+        "file_path": 1,
+        "mutex": 1
+      },
+      "canonical_records": 23031,
+      "compact_records": 22801,
+      "master_values": 24272,
+      "master_only_values": 3728,
+      "review_states": {
+        "source_supported": 6201,
+        "historical_provider": 16218,
+        "artifact_supported": 577,
+        "unverified": 35
+      },
+      "remaining_unverified": 35,
+      "new_independently_verified_malicious_C2_IPs": 0,
+      "new_primary_source_historical_C2_memberships": 0,
+      "own_memberships": 0,
+      "external_memberships": 5,
+      "unchanged_prior_unverified": 35,
+      "new_tool_identities": 0,
+      "newly_selected_literal_IPs": 0,
+      "scope": "Three Windows hashes, one file path and one mutex in Censys reporting.",
+      "map_note": "Censys reported three Windows files, a path and a mutex in a campaign involving PentestCode. These identify campaign artifacts. No IPs were added."
     }
   },
   "latest_resolution_review": {
@@ -2324,7 +2359,7 @@
     "new_independently_derived_malicious_iocs": 0,
     "scope": "Append-only source/software/artifact evidence; no current-operation or blanket maliciousness claim."
   },
-  "indexed_supplementary_report_folders": 77,
+  "indexed_supplementary_report_folders": 78,
   "report_folder_count_scope": "Physical dated report directories, including review snapshots; 20 original framework report folders remain a separate historical cohort.",
   "latest_deeper_additions": 19,
   "latest_deeper_new_master_values": 12,
@@ -4135,22 +4170,22 @@
     "scope": "QiAnXin hospital case. One direct historical callback, eight file hashes and ten contextual filenames. Registry provenance review and Chinese-language reporting."
   },
   "latest_evidence_review": {
-    "report_date": "2026-12-29",
-    "reviewed_at_utc": "2026-12-29T09:26:22+00:00",
-    "report": "tools/2026-12-29-evidence-review.md",
-    "label": "Payments and incident evidence",
-    "scope": "China ERP reports, CyberStrikeAI, ToShell, PentestCode, AWS and South Korean incident counts",
+    "report_date": "2026-12-30",
+    "reviewed_at_utc": "2026-12-30T18:27:11+00:00",
+    "report": "tools/2026-12-30-evidence-review.md",
+    "label": "ERP and campaign evidence",
+    "scope": "360 task counts, financial incidents, file identity and attribution limits",
     "updated_registry_entries": [
       "ARTEX",
       "CyberStrikeAI",
       "PentAGI",
       "PentestCode",
-      "ToShell"
+      "Hermes Agent"
     ],
     "new_canonical_memberships": 0,
     "new_master_values": 0,
     "newly_selected_literal_IPs": 0,
-    "existing_map_entries_annotated": 12
+    "existing_map_entries_annotated": 11
   },
   "incident_context": [
     {
@@ -4261,11 +4296,11 @@
         "AR-CB3187A459E4",
         "AR-E4F4DAF18878"
       ],
-      "reviewed_on": "2026-12-29",
+      "reviewed_on": "2026-12-30",
       "notes": {
         "Reported role": "CrowdStrike identified this address as a proxy during ARTEX activity. That role alone does not establish control of an agent or continued operation.",
         "Scope": "The South Korean regulator counted 16 firms in October. Its later update counted 40 reports from 37 firms through 3 November. The figures overlap and cannot be assigned to one proxy, framework or operator.",
-        "Source": "Financial Services Commission, 14 October and 6 November 2026. The map preserves the original proxy role."
+        "Source": "Financial Services Commission, 14 October and 6 November. Separately, the Financial Security Institute’s 16 December support program covers 380 firms. That figure measures eligibility, not incidents."
       }
     },
     {
@@ -4424,11 +4459,12 @@
         "CS-146AE3B1C475",
         "CS-699FD1D77E87"
       ],
-      "reviewed_on": "2026-12-28",
+      "reviewed_on": "2026-12-30",
       "notes": {
         "Scope": "Kaspersky confirmed cases at educational institutions in Africa and Latin America and described one incident in detail.",
         "Limit": "A build date cannot establish how long a victim was affected. The regional description applies to the campaign as a whole.",
-        "Source": "Kaspersky, 2 November 2026, campaign overview and indicators of compromise."
+        "Source": "Kaspersky, 2 November 2026, campaign overview and indicators of compromise.",
+        "File identity": "Three published hashes match one MalwareBazaar entry for a Linux file. That file comparison adds no observation of this address and cannot date a victim event."
       }
     },
     {
@@ -4602,5 +4638,40 @@
     "newly_selected_literal_IPs": 0,
     "scope": "Four Linux file hashes from a separate CyberStrikeAI installation, four ToShell case file hashes and three Numa manual hashes.",
     "map_note": "Published hashes cover four CyberStrikeAI case files, four ToShell files and three Numa manuals. We verified the reports. The original files were unavailable for hashing."
+  },
+  "latest_dec30_daily_hunt": {
+    "report_date": "2026-12-30",
+    "reviewed_at_utc": "2026-12-30T18:26:40+00:00",
+    "new_canonical_memberships": 5,
+    "new_master_values": 5,
+    "additional_memberships": 0,
+    "classes": {
+      "report-artifact-observables": 5
+    },
+    "indicator_types": {
+      "sha256": 3,
+      "file_path": 1,
+      "mutex": 1
+    },
+    "canonical_records": 23031,
+    "compact_records": 22801,
+    "master_values": 24272,
+    "master_only_values": 3728,
+    "review_states": {
+      "source_supported": 6201,
+      "historical_provider": 16218,
+      "artifact_supported": 577,
+      "unverified": 35
+    },
+    "remaining_unverified": 35,
+    "new_independently_verified_malicious_C2_IPs": 0,
+    "new_primary_source_historical_C2_memberships": 0,
+    "own_memberships": 0,
+    "external_memberships": 5,
+    "unchanged_prior_unverified": 35,
+    "new_tool_identities": 0,
+    "newly_selected_literal_IPs": 0,
+    "scope": "Three Windows hashes, one file path and one mutex in Censys reporting.",
+    "map_note": "Censys reported three Windows files, a path and a mutex in a campaign involving PentestCode. These identify campaign artifacts. No IPs were added."
   }
 }

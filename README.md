@@ -1,6 +1,6 @@
 # AI Attacker Threat Research
 
-Research into the abuse of AI offensive frameworks and AI-assisted malware development, with sources, dates, scoped confidence and reproducible static evidence. Evidence reviewed **29 December 2026**.
+Research into the abuse of AI offensive frameworks and AI-assisted malware development, with sources, dates, scoped confidence and reproducible static evidence. Evidence reviewed **30 December 2026**.
 
 ## IP overview and map
 
@@ -12,11 +12,11 @@ The main CSV contains IP, source-observation timestamp, ASN, hosting/network org
 
 **This is a research inventory, not an automatic block list.** Review the [evidence classes and reliability limits](docs/indicator-reliability.md) before enforcement.
 
-The map counts unique IP addresses across evidence classes. The current catalog has **23,026 canonical source records**. The master has **24,267 distinct type/value pairs**, including **3,728 master-only historical values**. These counts include hashes, domains, paths, patterns and multiple source memberships for one IP. They cannot establish how many agents are active or how many attacks succeeded.
+The map counts unique IP addresses across evidence classes. The current catalog has **23,031 canonical source records**. The master has **24,272 distinct type/value pairs**, including **3,728 master-only historical values**. These counts include hashes, domains, paths, patterns and multiple source memberships for one IP. They cannot establish how many agents are active or how many attacks succeeded.
 
-The [29 December file review](reports/2026/2026-12-29-daily-hunt/README.md) adds **11 published SHA-256 values** across a separate CyberStrikeAI investigation, a ToShell case and three Numa manuals. We checked the publisher tables. The original files were unavailable for independent hashing.
+The [30 December file review](reports/2026/2026-12-30-daily-hunt/README.md) adds **three file hashes, one Windows path and one mutex** from a campaign involving PentestCode. Two different files shared an installer name.
 
-The [incident review](tools/2026-12-29-evidence-review.md) explains 360’s latest briefing on payment fraud in China and updates 12 existing map entries. The map still covers **12,081 unique IPs**.
+The [incident review](tools/2026-12-30-evidence-review.md) corrects our reading of 360’s China payment figures. The percentages describe task names. They do not measure successful transfers. We also updated 11 case notes on the map, which still covers **12,081 unique IPs**.
 
 ## Tool index
 
@@ -28,7 +28,7 @@ The [26 December follow-up](tools/2026-12-26-chinese-language-followup.md) cover
 
 [Chinese-language review](tools/2026-12-25-chinese-language-review.md) covers 32 public labels. Ten project identities were added. The [hospital case](reports/2026/2026-12-25-chinese-language-review/README.md) contributes one historical IP, eight file digests and ten contextual filenames. The map now covers **12,081 unique IPs**.
 
-[**81 project identities and resources**](tools/README.md) · [29 December incident review](tools/2026-12-29-evidence-review.md). The registry separates release history, observed use and unresolved attribution. [Source identification hypotheses](tools/source-identification-hypotheses.json) remain separate from the incident catalog.
+[**81 project identities and resources**](tools/README.md) · [30 December incident review](tools/2026-12-30-evidence-review.md). The registry separates release history, observed use and unresolved attribution. [Source identification hypotheses](tools/source-identification-hypotheses.json) remain separate from the incident catalog.
 
 ## Our findings
 
@@ -113,7 +113,7 @@ The original main-record cohorts contain **18 ARTEX-associated** and **9 CyberSt
 - [ARTEX incident indicators](frameworks/ARTEX/README.md)
 - [CyberStrikeAI incident indicators](frameworks/CyberStrikeAI/README.md)
 - [Research appendices](research/README.md)
-- The [compact research catalog](data/catalog.csv) tracks source records. The [master union](data/ALL-FOUND-master.csv) contains 24,267 distinct type/value pairs across evidence classes.
+- The [compact research catalog](data/catalog.csv) tracks source records. The [master union](data/ALL-FOUND-master.csv) contains 24,272 distinct type/value pairs across evidence classes.
 
 ## India-related evidence
 
@@ -144,6 +144,11 @@ The separate [India AI campaign supplement](india/additional-ai-campaigns/README
 The [catalog](data/catalog.csv) links each record to its evidence source. Account-only exports and review notes stay private. [Attribution and reuse notice](NOTICE.md)
 
 ## Browse dated reports
+
+### 2026-12-30
+
+- [PentestCode campaign file and host evidence](reports/2026/2026-12-30-daily-hunt/README.md)
+- [360 original report, CyberStrikeAI file comparison and international incident updates](tools/2026-12-30-evidence-review.md)
 
 ### 2026-12-29
 
