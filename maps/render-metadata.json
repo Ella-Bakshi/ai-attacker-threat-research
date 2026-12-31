@@ -1,9 +1,9 @@
 {
   "schema_version": "1.0",
   "renderer": "scripts/render_ip_map.py",
-  "rendered_at_utc": "2026-12-30T23:16:31.822350+00:00",
+  "rendered_at_utc": "2026-12-31T10:33:26.174557+00:00",
   "input": "data/ip-overview.json",
-  "input_sha256": "86329da8b23ec8ca56d8b9b6f36a2faa6fa2548901c9da18a7316375cba9a35c",
+  "input_sha256": "d8dcdf76b3380ac24bc14d3a26881cb8dda0d002b7b3c103e3aed2a26cb3350e",
   "geometry_source": "Natural Earth public-domain data via AshKyd/geojson-regions India POV; see maps/assets geometry provenance",
   "geometry_asset": "maps/assets/world-india-view.geojson",
   "geometry_sha256": "f16fb034333f7c07f0821cc63eeb7dd3f0818f656f0ba31ed0adcfae2c6240c8",
@@ -25,15 +25,15 @@
   "ui_reference": "https://github.com/Ella-Bakshi/cctv-scanner-result/tree/b234b7533d7d10933c43727e4f858500c88d587b",
   "embedded_font_sha256": "3100e775e8616cd2611beecfa23a4263d7037586789b43f035236a2e6fbd4c62",
   "overview": {
-    "evidence_records": 23031,
-    "distinct_master_values": 24272
+    "evidence_records": 23160,
+    "distinct_master_values": 24400
   },
   "latest_changes": {
-    "date": "2026-12-30",
-    "report_url": "https://github.com/Ella-Bakshi/ai-attacker-threat-research/blob/main/reports/2026/2026-12-30-daily-hunt/README.md",
-    "map_note": "Censys reported three Windows files, a path and a mutex in a campaign involving PentestCode. These identify campaign artifacts. No IPs were added.",
-    "new_evidence_records": 5,
-    "new_distinct_values": 5,
+    "date": "2026-12-31",
+    "report_url": "https://github.com/Ella-Bakshi/ai-attacker-threat-research/blob/main/reports/2026/2026-12-31-daily-hunt/README.md",
+    "map_note": "128 new values across CyberSuperMan, OMPLocker and Oktos. One previously listed hash gained a new source. No new IPs.",
+    "new_evidence_records": 129,
+    "new_distinct_values": 128,
     "new_map_ips": 0,
     "dated_ips": 0,
     "observations": []
@@ -112,12 +112,13 @@
         "DEC11-EEFFE9DD969F48C6",
         "DEC11-F5DC96B82DCFC261"
       ],
-      "reviewed_on": "2026-12-28",
+      "reviewed_on": "2026-12-31",
       "notes": {
         "Scope": "Group-IB found evidence spanning six countries and confirmed compromise at one organization.",
         "Attribution": "The investigation covered multiple frameworks. A deployment observation alone does not connect this address to the confirmed compromise.",
         "Source": "Group-IB, 10 December 2026, Victimology.",
-        "Archives": "Group-IB described six archived files prepared for a Central Asian lender. The report does not connect this address to delivery or execution of those files."
+        "Archives": "Group-IB described six archived files prepared for a Central Asian lender. The report does not connect this address to delivery or execution of those files.",
+        "File review": "All 113 published SHA-256 values now have a Group-IB reference. The table does not establish which files were present at this address."
       }
     },
     {
@@ -162,10 +163,11 @@
         "DEEP15-JPCERT-6BD76FE37F2C",
         "DEEP15-JPCERT-BB38E40EFF79"
       ],
-      "reviewed_on": "2026-12-28",
+      "reviewed_on": "2026-12-31",
       "notes": {
         "Source": "JPCERT/CC listed this address in its October investigation. The broader advisory discussed several frameworks.",
-        "Attribution": "The published appendix does not identify a specific framework for this address. The separate December Strix case does not resolve that question."
+        "Attribution": "The published appendix does not identify a specific framework for this address. The separate December Strix case does not resolve that question.",
+        "Timing": "A separate December JPCERT/CC review illustrates a delay between suspected activity and the first indexed record. It supplies no new date or tool identification for this address."
       }
     },
     {
@@ -347,18 +349,18 @@
     }
   ],
   "evidence_review": {
-    "date": "2026-12-30",
-    "label": "ERP and campaign evidence",
-    "annotated_ips": 11,
+    "date": "2026-12-31",
+    "label": "Singapore and payment cases",
+    "annotated_ips": 18,
     "new_map_ips": 0,
-    "url": "https://github.com/Ella-Bakshi/ai-attacker-threat-research/blob/main/tools/2026-12-30-evidence-review.md"
+    "url": "https://github.com/Ella-Bakshi/ai-attacker-threat-research/blob/main/tools/2026-12-31-evidence-review.md"
   },
   "observation_age": {
-    "as_of": "2026-12-30",
-    "start": "2026-12-01",
+    "as_of": "2026-12-31",
+    "start": "2026-12-02",
     "latest": "2026-12-14",
-    "recent": 1247,
-    "earlier": 5708,
+    "recent": 1151,
+    "earlier": 5804,
     "undated": 5126
   }
 }
