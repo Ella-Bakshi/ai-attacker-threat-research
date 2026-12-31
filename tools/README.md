@@ -1,10 +1,14 @@
 # AI security tooling index
 
-Incident evidence updated **30 December 2026**. Release listings last reviewed on 21 December. This registry covers **81 project identities**, including fourteen added on 21 November, one on 16 November, nine on 15 November and ten on 13 November. Earlier pinned source revisions remain historical inspected references. It includes dedicated security agents, AI-assisted auditing, conventional reconnaissance and adjacent general agents. A project's presence here does not establish maliciousness or a hostile deployment. Capabilities are upstream descriptions, not executed or independently benchmarked results.
+Incident evidence updated **31 December 2026**. Release listings last reviewed on 21 December. This registry covers **81 project identities**, including fourteen added on 21 November, one on 16 November, nine on 15 November and ten on 13 November. Earlier pinned source revisions remain historical inspected references. It includes dedicated security agents, AI-assisted auditing, conventional reconnaissance and adjacent general agents. A project's presence here does not establish maliciousness or a hostile deployment. Capabilities are upstream descriptions, not executed or independently benchmarked results.
 
 [Full JSON](tool-registry.json) · [Importable CSV](tool-registry.csv) · [Our source identification hypotheses](source-identification-hypotheses.json)
 
 Entries distinguish project identity, release history, reported capabilities and evidence of abuse. We include an inspected revision where available. Documentation byte hashes identify the inspected source; they are not malware hashes or runtime deployment detectors. This registry is separate from IOC totals and does not add map locations.
+
+## Reviewed on 31 December 2026
+
+The [incident review](2026-12-31-evidence-review.md) covers Singapore’s attribution of the Parking.sg incident to ARTEX, payment reporting and the limits of several framework sightings. The [file review](../reports/2026/2026-12-31-daily-hunt/README.md) reconciles the Group-IB appendix and SOCRadar’s Oktos and OMPLocker lists. Six project entries gained context. The project count remains 81.
 
 ## Reviewed on 30 December 2026
 

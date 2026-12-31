@@ -1,0 +1,39 @@
+{
+  "report_date": "2026-12-31",
+  "reviewed_at_utc": "2026-12-31T10:25:30+00:00",
+  "new_canonical_memberships": 129,
+  "new_master_values": 128,
+  "additional_memberships": 1,
+  "classes": {
+    "supporting-tools": 8,
+    "report-artifact-observables": 121
+  },
+  "indicator_types": {
+    "sha256": 118,
+    "md5": 1,
+    "filename": 3,
+    "user_agent": 2,
+    "identity_provider_object": 2,
+    "container_name": 3
+  },
+  "canonical_records": 23160,
+  "compact_records": 22930,
+  "master_values": 24400,
+  "master_only_values": 3728,
+  "review_states": {
+    "source_supported": 6330,
+    "historical_provider": 16218,
+    "artifact_supported": 577,
+    "unverified": 35
+  },
+  "remaining_unverified": 35,
+  "new_independently_verified_malicious_C2_IPs": 0,
+  "new_primary_source_historical_C2_memberships": 0,
+  "own_memberships": 0,
+  "external_memberships": 129,
+  "unchanged_prior_unverified": 35,
+  "new_tool_identities": 0,
+  "newly_selected_literal_IPs": 0,
+  "scope": "CyberSuperMan, OMPLocker and Oktos publisher evidence. One prior file identity gained an additional source.",
+  "map_note": "128 new values across CyberSuperMan, OMPLocker and Oktos. One previously listed hash gained a new source. No new IPs."
+}

@@ -2,6 +2,12 @@
 
 Reviewed **21 November 2026**. This directory records useful reporting, discovery collections and collection-design references from the extended hunt. It is a reading and monitoring resource, separate from the indicator catalog. A linked page can be useful without supplying an admissible IOC. Dates below are publication or update dates, not automatically attack dates. This is a finite reviewed selection, with additional source windows and unresolved candidates retained privately.
 
+## Case evidence · 31 December 2026
+
+[Group-IB](https://www.group-ib.com/blog/cybersuperman-ai-agent/) supplied the CyberSuperMan file table. SOCRadar supplied the [Oktos](https://socradar.io/research/oktos-agentic-c2-framework/) and [OMPLocker](https://socradar.io/research/omplocker-ai-agents-ransomware-indian-govtech-supplier/) reports and their [versioned lists](../reports/2026/2026-12-31-daily-hunt/README.md). We counted a publisher’s table, its repository and its sample submissions as one source of attribution.
+
+[Singapore’s Open Government Products](https://opengovsg.substack.com/p/parkingsg-security-incident-how-did), [Cailian Press](https://www.cls.cn/detail/2578283), [DARKNAVY](https://www.darknavy.org/blog/ai_counter_strike/), [Cruz](https://www.agenticir.si/100daysofaofs/day-8), [CloudSEK](https://www.cloudsek.com/blog/ai-assisted-hospitality-cyberattack-hotel-booking-payment-card-data) and [JPCERT/CC](https://blogs.jpcert.or.jp/ja/2026/12/midterm_report_aof_attacks.html) informed the [incident review](../tools/2026-12-31-evidence-review.md). It distinguishes named frameworks from unattributed incidents.
+
 ## Case evidence · 30 December 2026
 
 [Censys](https://censys.com/blog/agentic-offensive-framework-rom-game-mod-malware/) provided the campaign table. [MalwareBazaar](https://bazaar.abuse.ch/), [MalwareTips](https://tools.malwaretips.com/file-scan/00a2f269ee554abe0a844dbae383d1280242723b3a250c8f9c65e849c15cf3ed) and [AIR Research Lab](https://www.air.security/blog-posts/skillroulette) supplied comparisons for the [five new values](../reports/2026/2026-12-30-daily-hunt/README.md). The [incident review](../tools/2026-12-30-evidence-review.md) includes [360’s original report](https://www.360.cn/n/13066.html), [ExtraHop’s analysis of Hunt.io observations](https://www.extrahop.com/blog/new-frameworks-familiar-tools-examining-agentic-offensive-framework-infrastructure) and primary statements from affected organizations.
