@@ -1,9 +1,9 @@
 {
   "schema_version": "1.0",
   "renderer": "scripts/render_ip_map.py",
-  "rendered_at_utc": "2026-12-31T10:33:26.174557+00:00",
+  "rendered_at_utc": "2027-01-01T04:28:52.087184+00:00",
   "input": "data/ip-overview.json",
-  "input_sha256": "d8dcdf76b3380ac24bc14d3a26881cb8dda0d002b7b3c103e3aed2a26cb3350e",
+  "input_sha256": "31aaa437e820f4571c203ed34965caaeba879f5b4067af9188b10d28b231de0a",
   "geometry_source": "Natural Earth public-domain data via AshKyd/geojson-regions India POV; see maps/assets geometry provenance",
   "geometry_asset": "maps/assets/world-india-view.geojson",
   "geometry_sha256": "f16fb034333f7c07f0821cc63eeb7dd3f0818f656f0ba31ed0adcfae2c6240c8",
@@ -25,15 +25,15 @@
   "ui_reference": "https://github.com/Ella-Bakshi/cctv-scanner-result/tree/b234b7533d7d10933c43727e4f858500c88d587b",
   "embedded_font_sha256": "3100e775e8616cd2611beecfa23a4263d7037586789b43f035236a2e6fbd4c62",
   "overview": {
-    "evidence_records": 23160,
-    "distinct_master_values": 24400
+    "evidence_records": 23210,
+    "distinct_master_values": 24448
   },
   "latest_changes": {
-    "date": "2026-12-31",
-    "report_url": "https://github.com/Ella-Bakshi/ai-attacker-threat-research/blob/main/reports/2026/2026-12-31-daily-hunt/README.md",
-    "map_note": "128 new values across CyberSuperMan, OMPLocker and Oktos. One previously listed hash gained a new source. No new IPs.",
-    "new_evidence_records": 129,
-    "new_distinct_values": 128,
+    "date": "2027-01-01",
+    "report_url": "https://github.com/Ella-Bakshi/ai-attacker-threat-research/blob/main/reports/2027/2027-01-01-daily-hunt/README.md",
+    "map_note": "48 new values from ARTEX and Hyflock reporting. One filename and one file hash gained a source. No new IPs.",
+    "new_evidence_records": 50,
+    "new_distinct_values": 48,
     "new_map_ips": 0,
     "dated_ips": 0,
     "observations": []
@@ -112,13 +112,14 @@
         "DEC11-EEFFE9DD969F48C6",
         "DEC11-F5DC96B82DCFC261"
       ],
-      "reviewed_on": "2026-12-31",
+      "reviewed_on": "2027-01-01",
       "notes": {
         "Scope": "Group-IB found evidence spanning six countries and confirmed compromise at one organization.",
         "Attribution": "The investigation covered multiple frameworks. A deployment observation alone does not connect this address to the confirmed compromise.",
         "Source": "Group-IB, 10 December 2026, Victimology.",
         "Archives": "Group-IB described six archived files prepared for a Central Asian lender. The report does not connect this address to delivery or execution of those files.",
-        "File review": "All 113 published SHA-256 values now have a Group-IB reference. The table does not establish which files were present at this address."
+        "File review": "All 113 published SHA-256 values now have a Group-IB reference. The table does not establish which files were present at this address.",
+        "File overlap": "One supporting file in the Group-IB table also appears under other names in Ransom-ISAC’s Hyflock report. The shared file does not link this address to Hyflock."
       }
     },
     {
@@ -349,18 +350,18 @@
     }
   ],
   "evidence_review": {
-    "date": "2026-12-31",
-    "label": "Singapore and payment cases",
-    "annotated_ips": 18,
+    "date": "2027-01-01",
+    "label": "Banking and attribution",
+    "annotated_ips": 15,
     "new_map_ips": 0,
-    "url": "https://github.com/Ella-Bakshi/ai-attacker-threat-research/blob/main/tools/2026-12-31-evidence-review.md"
+    "url": "https://github.com/Ella-Bakshi/ai-attacker-threat-research/blob/main/tools/2027-01-01-evidence-review.md"
   },
   "observation_age": {
-    "as_of": "2026-12-31",
-    "start": "2026-12-02",
+    "as_of": "2027-01-01",
+    "start": "2026-12-03",
     "latest": "2026-12-14",
-    "recent": 1151,
-    "earlier": 5804,
+    "recent": 1042,
+    "earlier": 5913,
     "undated": 5126
   }
 }
