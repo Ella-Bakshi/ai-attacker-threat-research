@@ -1,10 +1,14 @@
 # AI security tooling index
 
-Incident evidence updated **31 December 2026**. Release listings last reviewed on 21 December. This registry covers **81 project identities**, including fourteen added on 21 November, one on 16 November, nine on 15 November and ten on 13 November. Earlier pinned source revisions remain historical inspected references. It includes dedicated security agents, AI-assisted auditing, conventional reconnaissance and adjacent general agents. A project's presence here does not establish maliciousness or a hostile deployment. Capabilities are upstream descriptions, not executed or independently benchmarked results.
+Incident evidence updated **1 January 2027**. Release listings last reviewed on 21 December. This registry covers **81 project identities**, including fourteen added on 21 November, one on 16 November, nine on 15 November and ten on 13 November. Earlier pinned source revisions remain historical inspected references. It includes dedicated security agents, AI-assisted auditing, conventional reconnaissance and adjacent general agents. A project's presence here does not establish maliciousness or a hostile deployment. Capabilities are upstream descriptions, not executed or independently benchmarked results.
 
 [Full JSON](tool-registry.json) · [Importable CSV](tool-registry.csv) · [Our source identification hypotheses](source-identification-hypotheses.json)
 
 Entries distinguish project identity, release history, reported capabilities and evidence of abuse. We include an inspected revision where available. Documentation byte hashes identify the inspected source; they are not malware hashes or runtime deployment detectors. This registry is separate from IOC totals and does not add map locations.
+
+## Reviewed on 1 January 2027
+
+The [file comparison](../reports/2027/2027-01-01-daily-hunt/README.md) identifies a modified ARTEX server and distinguishes artifacts from a Hyflock operator’s CyberStrikeAI project. The [incident review](2027-01-01-evidence-review.md) separates case-level evidence from mentions of ARTEX, CyberStrikeAI and Cairn in a joint advisory.
 
 ## Reviewed on 31 December 2026
 

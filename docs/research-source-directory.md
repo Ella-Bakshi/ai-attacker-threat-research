@@ -2,6 +2,10 @@
 
 Reviewed **21 November 2026**. This directory records useful reporting, discovery collections and collection-design references from the extended hunt. It is a reading and monitoring resource, separate from the indicator catalog. A linked page can be useful without supplying an admissible IOC. Dates below are publication or update dates, not automatically attack dates. This is a finite reviewed selection, with additional source windows and unresolved candidates retained privately.
 
+## Case evidence · 1 January 2027
+
+[SOCRadar Threat Research Unit](https://socradar.io/research/artex-agents-us-government-networks/) supplied the [ARTEX appendix](https://socradar.io/wp-content/uploads/2026/12/artex-agents-us-government-networks.pdf#page=28) and its [versioned text list](https://github.com/SOCRadarSTRU/STRU-threat-intel/blob/e9a9f537803b59a26dce809362ee5e1295004de9/2026-12-23-IOCs-ARTEX-Agents-Against-U.S.-Government-Networks.txt). [Ransom-ISAC](https://ransom-isac.org/blog/hyflock-behind-the-mask/) supplied the Hyflock tables in sections 6.1 and 9.3. The [daily review](../reports/2027/2027-01-01-daily-hunt/README.md) explains the shared file comparison and the [incident review](../tools/2027-01-01-evidence-review.md) links the original government disclosures, banking authorities and Microsoft research.
+
 ## Case evidence · 31 December 2026
 
 [Group-IB](https://www.group-ib.com/blog/cybersuperman-ai-agent/) supplied the CyberSuperMan file table. SOCRadar supplied the [Oktos](https://socradar.io/research/oktos-agentic-c2-framework/) and [OMPLocker](https://socradar.io/research/omplocker-ai-agents-ransomware-indian-govtech-supplier/) reports and their [versioned lists](../reports/2026/2026-12-31-daily-hunt/README.md). We counted a publisher’s table, its repository and its sample submissions as one source of attribution.

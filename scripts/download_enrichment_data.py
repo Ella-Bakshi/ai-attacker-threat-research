@@ -1,5 +1,6 @@
 """Download the documented open bulk datasets; never contact indicator IPs."""
-import argparse,datetime as dt,gzip,hashlib,json,pathlib,re,shutil,urllib.request
+import argparse,datetime as dt,gzip,hashlib,json,pathlib,re,urllib.request
+from urllib.error import HTTPError
 from urllib.parse import urlsplit
 
 def allowed_download(url):
@@ -12,18 +13,44 @@ class DatasetRedirectHandler(urllib.request.HTTPRedirectHandler):
         if not allowed_download(newurl):raise ValueError('Dataset redirect outside approved HTTPS providers')
         return super().redirect_request(req,fp,code,msg,headers,newurl)
 
+def city_source(month):
+    name='dbip-city-lite-'+month+'.mmdb.gz'
+    return name,'https://download.db-ip.com/free/'+name
+
+def open_dataset(opener,name,url,default_day):
+    def fetch(address):
+        req=urllib.request.Request(address,headers={'User-Agent':'AI-Attacker-Threat-Research-enrichment/1.0'})
+        return opener.open(req,timeout=120)
+    try:
+        return name,url,fetch(url)
+    except HTTPError as exc:
+        # Only an unpublished automatic City Lite release can use the previous month.
+        if (exc.code!=404 or default_day is None
+                or (name,url)!=city_source(default_day.strftime('%Y-%m'))):
+            raise
+        exc.close()
+    previous=default_day.replace(day=1)-dt.timedelta(days=1)
+    prior,source=city_source(previous.strftime('%Y-%m'))
+    print(f'{name} returned 404. Using {prior}.',flush=True)
+    return prior,source,fetch(source)
+
 def main():
-    p=argparse.ArgumentParser();p.add_argument('--db-dir',type=pathlib.Path,default=pathlib.Path('work/enrichment-data'));p.add_argument('--month',default=dt.datetime.now(dt.timezone.utc).strftime('%Y-%m'));p.add_argument('--reuse',action='store_true');a=p.parse_args()
+    p=argparse.ArgumentParser();p.add_argument('--db-dir',type=pathlib.Path,default=pathlib.Path('work/enrichment-data'));p.add_argument('--month',help='Require a specific DB-IP month (YYYY-MM), with no fallback');p.add_argument('--reuse',action='store_true');a=p.parse_args()
+    default_day=dt.datetime.now(dt.timezone.utc).date() if a.month is None else None
+    if default_day is not None:a.month=default_day.strftime('%Y-%m')
     if not re.fullmatch(r'20\d{2}-(?:0[1-9]|1[0-2])',a.month):raise ValueError('month must be YYYY-MM')
     out=a.db_dir.resolve();out.mkdir(parents=True,exist_ok=True);metadata=out/'snapshots.json'
     prior={r['file']:r for r in json.loads(metadata.read_text(encoding='utf-8'))} if metadata.exists() else {}
-    sources=[('ip2asn-v4-u32.tsv.gz','https://iptoasn.com/data/ip2asn-v4-u32.tsv.gz'),('ip2asn-v6.tsv.gz','https://iptoasn.com/data/ip2asn-v6.tsv.gz'),('dbip-city-lite-'+a.month+'.mmdb.gz','https://download.db-ip.com/free/dbip-city-lite-'+a.month+'.mmdb.gz')];result=[]
+    sources=[('ip2asn-v4-u32.tsv.gz','https://iptoasn.com/data/ip2asn-v4-u32.tsv.gz'),('ip2asn-v6.tsv.gz','https://iptoasn.com/data/ip2asn-v6.tsv.gz'),city_source(a.month)];result=[]
     for name,url in sources:
         target=out/name;old=prior.get(name)
         if a.reuse and old and target.exists() and hashlib.file_digest(target.open('rb'),'sha256').hexdigest()==old['sha256'] and (not name.endswith('.mmdb.gz') or (out/old['uncompressed_file']).exists()):result.append(old);continue
-        print('Downloading '+name,flush=True);temp=target.with_suffix(target.suffix+'.partial');digest=hashlib.sha256();n=0
+        print('Downloading '+name,flush=True);digest=hashlib.sha256();n=0
         opener=urllib.request.build_opener(DatasetRedirectHandler())
-        with opener.open(urllib.request.Request(url,headers={'User-Agent':'AI-Attacker-Threat-Research-enrichment/1.0'}),timeout=120) as response,temp.open('wb') as stream:
+        name,url,response=open_dataset(opener,name,url,default_day)
+        target=out/name
+        temp=target.with_suffix(target.suffix+'.partial')
+        with response,temp.open('wb') as stream:
             if not allowed_download(response.geturl()):raise ValueError('Unexpected download redirect')
             status=response.status
             if status!=200:raise ValueError('Expected a complete dataset response')

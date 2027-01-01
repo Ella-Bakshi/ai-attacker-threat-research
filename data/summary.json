@@ -1,8 +1,8 @@
 {
   "prepared_at_utc": "2026-11-10T16:41:21.558809+00:00",
-  "date_user_timezone": "2026-12-31 Asia/Kolkata",
+  "date_user_timezone": "2027-01-01 Asia/Kolkata",
   "categorized_records": 9053,
-  "master_distinct_type_value": 24400,
+  "master_distinct_type_value": 24448,
   "new_native_patterns": 10,
   "analyst_derived_records": 342,
   "main_artex_records": 18,
@@ -21,21 +21,21 @@
   "supplementary_india_analyst_derived_records": 5,
   "supplementary_india_report_artifact_records": 32,
   "supplementary_india_context_records": 6,
-  "all_categorized_records_including_supplement": 23160,
+  "all_categorized_records_including_supplement": 23210,
   "framework_report_folders": 20,
-  "supplementary_report_folders": 80,
-  "report_folders_total": 100,
+  "supplementary_report_folders": 81,
+  "report_folders_total": 101,
   "india_exact_public_IOCs_scope": "Original ARTEX/CyberStrikeAI framework-linked collection; additional India AI campaigns have campaign-scope associations in a separate supplement.",
   "independent_public_artifact_records": 16,
   "independent_public_artifact_derived_facts": 6,
   "independent_public_artifact_software_fingerprints": 2,
   "independent_public_artifact_unverified_siblings": 2,
   "independent_public_artifact_shared_contexts": 6,
-  "latest_review_date": "2026-12-31",
+  "latest_review_date": "2027-01-01",
   "first_party_seed_observations": 2,
   "first_party_http_requests": 2,
-  "compact_catalog_records": 22930,
-  "daily_global_records": 13877,
+  "compact_catalog_records": 22980,
+  "daily_global_records": 13927,
   "daily_global_own_source_fingerprints": 9,
   "daily_global_source_campaign_observables": 259,
   "daily_global_record_classes": {
@@ -45,8 +45,8 @@
     "supporting-context": 45,
     "report-host-network-artifacts": 180,
     "shared-services-and-generic-markers": 97,
-    "supporting-tools": 42,
-    "report-artifact-observables": 552,
+    "supporting-tools": 48,
+    "report-artifact-observables": 596,
     "artifact-derived-observables": 15,
     "sample-derived-observables": 128,
     "unverified-findings": 1,
@@ -114,12 +114,12 @@
     }
   },
   "source_review": {
-    "canonical_records": 23160,
-    "master_values": 24400,
+    "canonical_records": 23210,
+    "master_values": 24448,
     "new_values": 0,
     "new_ips": 0,
     "review_states": {
-      "source_supported": 6330,
+      "source_supported": 6380,
       "historical_provider": 16218,
       "artifact_supported": 577,
       "unverified": 35
@@ -130,10 +130,10 @@
       "main-iocs": 27,
       "shared-services-and-generic-markers": 151,
       "software-fingerprints": 811,
-      "supporting-tools": 103,
+      "supporting-tools": 109,
       "supporting-context": 58,
       "unverified-findings": 35,
-      "report-artifact-observables": 554,
+      "report-artifact-observables": 598,
       "sample-derived-observables": 140,
       "sourced-iocs": 991,
       "analyst-derived": 15,
@@ -2286,6 +2286,45 @@
       "newly_selected_literal_IPs": 0,
       "scope": "CyberSuperMan, OMPLocker and Oktos publisher evidence. One prior file identity gained an additional source.",
       "map_note": "128 new values across CyberSuperMan, OMPLocker and Oktos. One previously listed hash gained a new source. No new IPs."
+    },
+    "latest_jan01_2027_daily_hunt": {
+      "report_date": "2027-01-01",
+      "reviewed_at_utc": "2027-01-01T04:23:04+00:00",
+      "new_canonical_memberships": 50,
+      "new_master_values": 48,
+      "additional_memberships": 2,
+      "classes": {
+        "report-artifact-observables": 44,
+        "supporting-tools": 6
+      },
+      "indicator_types": {
+        "sha256": 38,
+        "user_agent": 1,
+        "user_agent_substring": 1,
+        "filename": 5,
+        "filename_pattern": 2,
+        "string_marker": 3
+      },
+      "canonical_records": 23210,
+      "compact_records": 22980,
+      "master_values": 24448,
+      "master_only_values": 3728,
+      "review_states": {
+        "source_supported": 6380,
+        "historical_provider": 16218,
+        "artifact_supported": 577,
+        "unverified": 35
+      },
+      "remaining_unverified": 35,
+      "new_independently_verified_malicious_C2_IPs": 0,
+      "new_primary_source_historical_C2_memberships": 0,
+      "own_memberships": 0,
+      "external_memberships": 50,
+      "unchanged_prior_unverified": 35,
+      "new_tool_identities": 0,
+      "newly_selected_literal_IPs": 0,
+      "scope": "SOCRadar ARTEX report and Ransom-ISAC Hyflock investigation. Additional evidence for one filename and one SHA-256.",
+      "map_note": "48 new values from ARTEX and Hyflock reporting. One filename and one file hash gained a source. No new IPs."
     }
   },
   "latest_resolution_review": {
@@ -2398,7 +2437,7 @@
     "new_independently_derived_malicious_iocs": 0,
     "scope": "Append-only source/software/artifact evidence; no current-operation or blanket maliciousness claim."
   },
-  "indexed_supplementary_report_folders": 79,
+  "indexed_supplementary_report_folders": 80,
   "report_folder_count_scope": "Physical dated report directories, including review snapshots; 20 original framework report folders remain a separate historical cohort.",
   "latest_deeper_additions": 19,
   "latest_deeper_new_master_values": 12,
@@ -4209,23 +4248,20 @@
     "scope": "QiAnXin hospital case. One direct historical callback, eight file hashes and ten contextual filenames. Registry provenance review and Chinese-language reporting."
   },
   "latest_evidence_review": {
-    "report_date": "2026-12-31",
-    "reviewed_at_utc": "2026-12-31T10:26:36+00:00",
-    "report": "tools/2026-12-31-evidence-review.md",
-    "label": "Singapore and payment cases",
-    "scope": "Parking.sg, China and India payments, JPCERT/CC visibility and framework attribution",
+    "report_date": "2027-01-01",
+    "reviewed_at_utc": "2027-01-01T04:23:58+00:00",
+    "report": "tools/2027-01-01-evidence-review.md",
+    "label": "Banking and attribution",
+    "scope": "Financial sector reports, shared file evidence, CyberStrikeAI, ARTEX and Cairn attribution",
     "updated_registry_entries": [
       "ARTEX",
       "CyberStrikeAI",
-      "Oktos (XRED.TEAM)",
-      "PentAGI",
-      "Hermes Agent",
-      "Strix"
+      "Cairn"
     ],
     "new_canonical_memberships": 0,
     "new_master_values": 0,
     "newly_selected_literal_IPs": 0,
-    "existing_map_entries_annotated": 18
+    "existing_map_entries_annotated": 15
   },
   "incident_context": [
     {
@@ -4301,13 +4337,14 @@
         "DEC11-EEFFE9DD969F48C6",
         "DEC11-F5DC96B82DCFC261"
       ],
-      "reviewed_on": "2026-12-31",
+      "reviewed_on": "2027-01-01",
       "notes": {
         "Scope": "Group-IB found evidence spanning six countries and confirmed compromise at one organization.",
         "Attribution": "The investigation covered multiple frameworks. A deployment observation alone does not connect this address to the confirmed compromise.",
         "Source": "Group-IB, 10 December 2026, Victimology.",
         "Archives": "Group-IB described six archived files prepared for a Central Asian lender. The report does not connect this address to delivery or execution of those files.",
-        "File review": "All 113 published SHA-256 values now have a Group-IB reference. The table does not establish which files were present at this address."
+        "File review": "All 113 published SHA-256 values now have a Group-IB reference. The table does not establish which files were present at this address.",
+        "File overlap": "One supporting file in the Group-IB table also appears under other names in Ransom-ISAC’s Hyflock report. The shared file does not link this address to Hyflock."
       }
     },
     {
@@ -4754,5 +4791,44 @@
     "newly_selected_literal_IPs": 0,
     "scope": "CyberSuperMan, OMPLocker and Oktos publisher evidence. One prior file identity gained an additional source.",
     "map_note": "128 new values across CyberSuperMan, OMPLocker and Oktos. One previously listed hash gained a new source. No new IPs."
+  },
+  "latest_jan01_2027_daily_hunt": {
+    "report_date": "2027-01-01",
+    "reviewed_at_utc": "2027-01-01T04:23:04+00:00",
+    "new_canonical_memberships": 50,
+    "new_master_values": 48,
+    "additional_memberships": 2,
+    "classes": {
+      "report-artifact-observables": 44,
+      "supporting-tools": 6
+    },
+    "indicator_types": {
+      "sha256": 38,
+      "user_agent": 1,
+      "user_agent_substring": 1,
+      "filename": 5,
+      "filename_pattern": 2,
+      "string_marker": 3
+    },
+    "canonical_records": 23210,
+    "compact_records": 22980,
+    "master_values": 24448,
+    "master_only_values": 3728,
+    "review_states": {
+      "source_supported": 6380,
+      "historical_provider": 16218,
+      "artifact_supported": 577,
+      "unverified": 35
+    },
+    "remaining_unverified": 35,
+    "new_independently_verified_malicious_C2_IPs": 0,
+    "new_primary_source_historical_C2_memberships": 0,
+    "own_memberships": 0,
+    "external_memberships": 50,
+    "unchanged_prior_unverified": 35,
+    "new_tool_identities": 0,
+    "newly_selected_literal_IPs": 0,
+    "scope": "SOCRadar ARTEX report and Ransom-ISAC Hyflock investigation. Additional evidence for one filename and one SHA-256.",
+    "map_note": "48 new values from ARTEX and Hyflock reporting. One filename and one file hash gained a source. No new IPs."
   }
 }

@@ -67,6 +67,8 @@ For a first catalog-derived inventory, add `--seed-from-catalog` to the refresh 
 
 The maps need no runtime API calls. Open `maps/index.html` directly, or serve the folder with `python -m http.server 8000 --directory maps`. The CSV and geometry are embedded in the generated page. The SVG preview is static; filtering is available on the HTML map.
 
+At the start of a month, the automatic download first requests the current UTC month's DB-IP City Lite file. If that file returns HTTP 404, it tries the preceding month once. The source URL, file name and snapshot describe the edition actually used. Use `--month YYYY-MM` to require an exact edition. Errors on explicit downloads and other HTTP failures stop the refresh.
+
 ## What the fields mean
 
 | Field | Meaning |
