@@ -2,6 +2,10 @@
 
 Reviewed **21 November 2026**. This directory records useful reporting, discovery collections and collection-design references from the extended hunt. It is a reading and monitoring resource, separate from the indicator catalog. A linked page can be useful without supplying an admissible IOC. Dates below are publication or update dates, not automatically attack dates. This is a finite reviewed selection, with additional source windows and unresolved candidates retained privately.
 
+## Case evidence · 2 January 2027
+
+The [file review](../reports/2027/2027-01-02-daily-hunt/README.md) covers [Odin by Brandefense](https://brandefense.io/odin-research/reports/stolen-cloud-keys-backdoored-wordpress/), [SOCRadar](https://socradar.io/blog/babidighost-metabase-takeovers/), [ThreatFabric](https://www.threatfabric.com/blogs/bazuka-the-fraud-framework-that-can-do-it-all), [SafeDep](https://safedep.io/blog/fake-mit-ai-api-coding-agents-stealc), [Unit 42](https://unit42.paloaltonetworks.com/ai-enabled-malware-analysis/) and [Symantec and Carbon Black](https://www.security.com/threat-intelligence/ai-assisted-attacks-machine-speed). The [incident review](../tools/2027-01-02-evidence-review.md) links original-language sources, regulator context and bank notices.
+
 ## Case evidence · 1 January 2027
 
 [SOCRadar Threat Research Unit](https://socradar.io/research/artex-agents-us-government-networks/) supplied the [ARTEX appendix](https://socradar.io/wp-content/uploads/2026/12/artex-agents-us-government-networks.pdf#page=28) and its [versioned text list](https://github.com/SOCRadarSTRU/STRU-threat-intel/blob/e9a9f537803b59a26dce809362ee5e1295004de9/2026-12-23-IOCs-ARTEX-Agents-Against-U.S.-Government-Networks.txt). [Ransom-ISAC](https://ransom-isac.org/blog/hyflock-behind-the-mask/) supplied the Hyflock tables in sections 6.1 and 9.3. The [daily review](../reports/2027/2027-01-01-daily-hunt/README.md) explains the shared file comparison and the [incident review](../tools/2027-01-01-evidence-review.md) links the original government disclosures, banking authorities and Microsoft research.

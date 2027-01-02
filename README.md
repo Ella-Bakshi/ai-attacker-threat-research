@@ -1,6 +1,6 @@
 # AI Attacker Threat Research
 
-Research into the abuse of AI offensive frameworks and AI-assisted malware development, with sources, dates, scoped confidence and reproducible static evidence. Evidence reviewed **1 January 2027**.
+Research into the abuse of AI offensive frameworks and AI-assisted malware development, with sources, dates, scoped confidence and reproducible static evidence. Evidence reviewed **2 January 2027**.
 
 ## IP overview and map
 
@@ -12,11 +12,11 @@ The main CSV contains IP, source-observation timestamp, ASN, hosting/network org
 
 **This is a research inventory, not an automatic block list.** Review the [evidence classes and reliability limits](docs/indicator-reliability.md) before enforcement.
 
-The map counts unique IP addresses across evidence classes. The current catalog has **23,210 canonical source records**. The master has **24,448 distinct type/value pairs**, including **3,728 master-only historical values**. These counts include hashes, domains, paths, patterns and multiple source memberships for one IP. They cannot establish how many agents are active or how many attacks succeeded.
+The map counts unique IP addresses across evidence classes. The current catalog has **23,296 canonical source records**. The master has **24,524 distinct type/value pairs**, including **3,728 master-only historical values**. These counts include hashes, domains, paths, patterns and multiple source memberships for one IP. They cannot establish how many agents are active or how many attacks succeeded.
 
-The [1 January file review](reports/2027/2027-01-01-daily-hunt/README.md) adds **37 distinct SHA-256 digests and 11 text indicators** from SOCRadar’s ARTEX investigation and Ransom-ISAC’s analysis of CyberStrikeAI use in the Hyflock case. One filename and one file hash gained an additional source.
+The [2 January file review](reports/2027/2027-01-02-daily-hunt/README.md) adds **76 distinct SHA-256 hashes** and new sources for ten existing hashes. Its 86 records include 29 supporting files. The two PHP files in an ARTEX archive and an administrative script in a CyberStrikeAI backup do not identify framework binaries.
 
-The [incident review](tools/2027-01-01-evidence-review.md) explains what the latest banking and government reports establish. The map still contains **12,081 unique IPs**. We clarified why a shared tool does not link 15 existing entries to Hyflock.
+The [incident review](tools/2027-01-02-evidence-review.md) explains why two South Korean case counts must stay separate. The map still contains **12,081 unique IPs**, with clarified notes on nine existing entries.
 
 ## Tool index
 
@@ -28,7 +28,7 @@ The [26 December follow-up](tools/2026-12-26-chinese-language-followup.md) cover
 
 [Chinese-language review](tools/2026-12-25-chinese-language-review.md) covers 32 public labels. Ten project identities were added. The [hospital case](reports/2026/2026-12-25-chinese-language-review/README.md) contributes one historical IP, eight file digests and ten contextual filenames. The map now covers **12,081 unique IPs**.
 
-[**81 project identities and resources**](tools/README.md) · [1 January incident review](tools/2027-01-01-evidence-review.md). The registry separates release history, observed use and unresolved attribution. [Source identification hypotheses](tools/source-identification-hypotheses.json) remain separate from the incident catalog.
+[**81 project identities and resources**](tools/README.md) · [2 January incident review](tools/2027-01-02-evidence-review.md). The registry separates release history, observed use and unresolved attribution. [Source identification hypotheses](tools/source-identification-hypotheses.json) remain separate from the incident catalog.
 
 ## Our findings
 
@@ -113,7 +113,7 @@ The original main-record cohorts contain **18 ARTEX-associated** and **9 CyberSt
 - [ARTEX incident indicators](frameworks/ARTEX/README.md)
 - [CyberStrikeAI incident indicators](frameworks/CyberStrikeAI/README.md)
 - [Research appendices](research/README.md)
-- The [compact research catalog](data/catalog.csv) tracks source records. The [master union](data/ALL-FOUND-master.csv) contains 24,448 distinct type/value pairs across evidence classes.
+- The [compact research catalog](data/catalog.csv) tracks source records. The [master union](data/ALL-FOUND-master.csv) contains 24,524 distinct type/value pairs across evidence classes.
 
 ## India-related evidence
 
@@ -146,6 +146,11 @@ The separate [India AI campaign supplement](india/additional-ai-campaigns/README
 The [catalog](data/catalog.csv) links each record to its evidence source. Account-only exports and review notes stay private. [Attribution and reuse notice](NOTICE.md)
 
 ## Browse dated reports
+
+### 2027-01-02
+
+- [File evidence from six publishers](reports/2027/2027-01-02-daily-hunt/README.md) covering 57 case files and 29 supporting files.
+- [Incident counts and attribution](tools/2027-01-02-evidence-review.md) in Asia and Europe.
 
 ### 2027-01-01
 

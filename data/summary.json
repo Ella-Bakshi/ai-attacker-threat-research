@@ -1,8 +1,8 @@
 {
   "prepared_at_utc": "2026-11-10T16:41:21.558809+00:00",
-  "date_user_timezone": "2027-01-01 Asia/Kolkata",
+  "date_user_timezone": "2027-01-02 Asia/Kolkata",
   "categorized_records": 9053,
-  "master_distinct_type_value": 24448,
+  "master_distinct_type_value": 24524,
   "new_native_patterns": 10,
   "analyst_derived_records": 342,
   "main_artex_records": 18,
@@ -21,21 +21,21 @@
   "supplementary_india_analyst_derived_records": 5,
   "supplementary_india_report_artifact_records": 32,
   "supplementary_india_context_records": 6,
-  "all_categorized_records_including_supplement": 23210,
+  "all_categorized_records_including_supplement": 23296,
   "framework_report_folders": 20,
-  "supplementary_report_folders": 81,
-  "report_folders_total": 101,
+  "supplementary_report_folders": 82,
+  "report_folders_total": 102,
   "india_exact_public_IOCs_scope": "Original ARTEX/CyberStrikeAI framework-linked collection; additional India AI campaigns have campaign-scope associations in a separate supplement.",
   "independent_public_artifact_records": 16,
   "independent_public_artifact_derived_facts": 6,
   "independent_public_artifact_software_fingerprints": 2,
   "independent_public_artifact_unverified_siblings": 2,
   "independent_public_artifact_shared_contexts": 6,
-  "latest_review_date": "2027-01-01",
+  "latest_review_date": "2027-01-02",
   "first_party_seed_observations": 2,
   "first_party_http_requests": 2,
-  "compact_catalog_records": 22980,
-  "daily_global_records": 13927,
+  "compact_catalog_records": 23066,
+  "daily_global_records": 14013,
   "daily_global_own_source_fingerprints": 9,
   "daily_global_source_campaign_observables": 259,
   "daily_global_record_classes": {
@@ -45,8 +45,8 @@
     "supporting-context": 45,
     "report-host-network-artifacts": 180,
     "shared-services-and-generic-markers": 97,
-    "supporting-tools": 48,
-    "report-artifact-observables": 596,
+    "supporting-tools": 77,
+    "report-artifact-observables": 653,
     "artifact-derived-observables": 15,
     "sample-derived-observables": 128,
     "unverified-findings": 1,
@@ -114,12 +114,12 @@
     }
   },
   "source_review": {
-    "canonical_records": 23210,
-    "master_values": 24448,
+    "canonical_records": 23296,
+    "master_values": 24524,
     "new_values": 0,
     "new_ips": 0,
     "review_states": {
-      "source_supported": 6380,
+      "source_supported": 6466,
       "historical_provider": 16218,
       "artifact_supported": 577,
       "unverified": 35
@@ -130,10 +130,10 @@
       "main-iocs": 27,
       "shared-services-and-generic-markers": 151,
       "software-fingerprints": 811,
-      "supporting-tools": 109,
+      "supporting-tools": 138,
       "supporting-context": 58,
       "unverified-findings": 35,
-      "report-artifact-observables": 598,
+      "report-artifact-observables": 655,
       "sample-derived-observables": 140,
       "sourced-iocs": 991,
       "analyst-derived": 15,
@@ -2325,6 +2325,40 @@
       "newly_selected_literal_IPs": 0,
       "scope": "SOCRadar ARTEX report and Ransom-ISAC Hyflock investigation. Additional evidence for one filename and one SHA-256.",
       "map_note": "48 new values from ARTEX and Hyflock reporting. One filename and one file hash gained a source. No new IPs."
+    },
+    "latest_jan02_2027_daily_hunt": {
+      "report_date": "2027-01-02",
+      "reviewed_at_utc": "2027-01-02T06:36:23+00:00",
+      "new_canonical_memberships": 86,
+      "new_master_values": 76,
+      "additional_memberships": 10,
+      "classes": {
+        "report-artifact-observables": 57,
+        "supporting-tools": 29
+      },
+      "indicator_types": {
+        "sha256": 86
+      },
+      "canonical_records": 23296,
+      "compact_records": 23066,
+      "master_values": 24524,
+      "master_only_values": 3728,
+      "review_states": {
+        "source_supported": 6466,
+        "historical_provider": 16218,
+        "artifact_supported": 577,
+        "unverified": 35
+      },
+      "remaining_unverified": 35,
+      "new_independently_verified_malicious_C2_IPs": 0,
+      "new_primary_source_historical_C2_memberships": 0,
+      "own_memberships": 0,
+      "external_memberships": 86,
+      "unchanged_prior_unverified": 35,
+      "new_tool_identities": 0,
+      "newly_selected_literal_IPs": 0,
+      "scope": "File evidence from six publishers, including ARTEX, CyberStrikeAI and Bazuka reporting.",
+      "map_note": "76 new file hashes and 10 additional source records. The selected IP count is unchanged."
     }
   },
   "latest_resolution_review": {
@@ -2437,7 +2471,7 @@
     "new_independently_derived_malicious_iocs": 0,
     "scope": "Append-only source/software/artifact evidence; no current-operation or blanket maliciousness claim."
   },
-  "indexed_supplementary_report_folders": 80,
+  "indexed_supplementary_report_folders": 81,
   "report_folder_count_scope": "Physical dated report directories, including review snapshots; 20 original framework report folders remain a separate historical cohort.",
   "latest_deeper_additions": 19,
   "latest_deeper_new_master_values": 12,
@@ -4248,20 +4282,20 @@
     "scope": "QiAnXin hospital case. One direct historical callback, eight file hashes and ten contextual filenames. Registry provenance review and Chinese-language reporting."
   },
   "latest_evidence_review": {
-    "report_date": "2027-01-01",
-    "reviewed_at_utc": "2027-01-01T04:23:58+00:00",
-    "report": "tools/2027-01-01-evidence-review.md",
-    "label": "Banking and attribution",
-    "scope": "Financial sector reports, shared file evidence, CyberStrikeAI, ARTEX and Cairn attribution",
+    "report_date": "2027-01-02",
+    "reviewed_at_utc": "2027-01-02T06:37:02+00:00",
+    "report": "tools/2027-01-02-evidence-review.md",
+    "label": "Incident counts and attribution",
+    "scope": "Korean incident counts, Asian and European reporting, ARTEX, CyberStrikeAI and Hermes Agent file evidence",
     "updated_registry_entries": [
       "ARTEX",
       "CyberStrikeAI",
-      "Cairn"
+      "Hermes Agent"
     ],
     "new_canonical_memberships": 0,
     "new_master_values": 0,
     "newly_selected_literal_IPs": 0,
-    "existing_map_entries_annotated": 15
+    "existing_map_entries_annotated": 9
   },
   "incident_context": [
     {
@@ -4374,11 +4408,12 @@
         "AR-CB3187A459E4",
         "AR-E4F4DAF18878"
       ],
-      "reviewed_on": "2026-12-30",
+      "reviewed_on": "2027-01-02",
       "notes": {
         "Reported role": "CrowdStrike identified this address as a proxy during ARTEX activity. That role alone does not establish control of an agent or continued operation.",
         "Scope": "The South Korean regulator counted 16 firms in October. Its later update counted 40 reports from 37 firms through 3 November. The figures overlap and cannot be assigned to one proxy, framework or operator.",
-        "Source": "Financial Services Commission, 14 October and 6 November. Separately, the Financial Security Institute’s 16 December support program covers 380 firms. That figure measures eligibility, not incidents."
+        "Source": "Financial Services Commission, 14 October and 6 November. Separately, the Financial Security Institute’s 16 December support program covers 380 firms. That figure measures eligibility, not incidents.",
+        "Separate police case": "Newsis on 2 January revisited an October police case involving about 60 companies in 44 days. That total cannot be added to the regulator’s figures or assigned to this proxy."
       }
     },
     {
@@ -4830,5 +4865,39 @@
     "newly_selected_literal_IPs": 0,
     "scope": "SOCRadar ARTEX report and Ransom-ISAC Hyflock investigation. Additional evidence for one filename and one SHA-256.",
     "map_note": "48 new values from ARTEX and Hyflock reporting. One filename and one file hash gained a source. No new IPs."
+  },
+  "latest_jan02_2027_daily_hunt": {
+    "report_date": "2027-01-02",
+    "reviewed_at_utc": "2027-01-02T06:36:23+00:00",
+    "new_canonical_memberships": 86,
+    "new_master_values": 76,
+    "additional_memberships": 10,
+    "classes": {
+      "report-artifact-observables": 57,
+      "supporting-tools": 29
+    },
+    "indicator_types": {
+      "sha256": 86
+    },
+    "canonical_records": 23296,
+    "compact_records": 23066,
+    "master_values": 24524,
+    "master_only_values": 3728,
+    "review_states": {
+      "source_supported": 6466,
+      "historical_provider": 16218,
+      "artifact_supported": 577,
+      "unverified": 35
+    },
+    "remaining_unverified": 35,
+    "new_independently_verified_malicious_C2_IPs": 0,
+    "new_primary_source_historical_C2_memberships": 0,
+    "own_memberships": 0,
+    "external_memberships": 86,
+    "unchanged_prior_unverified": 35,
+    "new_tool_identities": 0,
+    "newly_selected_literal_IPs": 0,
+    "scope": "File evidence from six publishers, including ARTEX, CyberStrikeAI and Bazuka reporting.",
+    "map_note": "76 new file hashes and 10 additional source records. The selected IP count is unchanged."
   }
 }
