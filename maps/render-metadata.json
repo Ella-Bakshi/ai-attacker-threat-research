@@ -1,9 +1,9 @@
 {
   "schema_version": "1.0",
   "renderer": "scripts/render_ip_map.py",
-  "rendered_at_utc": "2027-01-01T04:28:52.087184+00:00",
+  "rendered_at_utc": "2027-01-02T06:40:24.627082+00:00",
   "input": "data/ip-overview.json",
-  "input_sha256": "31aaa437e820f4571c203ed34965caaeba879f5b4067af9188b10d28b231de0a",
+  "input_sha256": "071a2f04ef1b67e1003d3303f4de5d6d21670fc7440b80598bec5d86383ed49e",
   "geometry_source": "Natural Earth public-domain data via AshKyd/geojson-regions India POV; see maps/assets geometry provenance",
   "geometry_asset": "maps/assets/world-india-view.geojson",
   "geometry_sha256": "f16fb034333f7c07f0821cc63eeb7dd3f0818f656f0ba31ed0adcfae2c6240c8",
@@ -25,15 +25,15 @@
   "ui_reference": "https://github.com/Ella-Bakshi/cctv-scanner-result/tree/b234b7533d7d10933c43727e4f858500c88d587b",
   "embedded_font_sha256": "3100e775e8616cd2611beecfa23a4263d7037586789b43f035236a2e6fbd4c62",
   "overview": {
-    "evidence_records": 23210,
-    "distinct_master_values": 24448
+    "evidence_records": 23296,
+    "distinct_master_values": 24524
   },
   "latest_changes": {
-    "date": "2027-01-01",
-    "report_url": "https://github.com/Ella-Bakshi/ai-attacker-threat-research/blob/main/reports/2027/2027-01-01-daily-hunt/README.md",
-    "map_note": "48 new values from ARTEX and Hyflock reporting. One filename and one file hash gained a source. No new IPs.",
-    "new_evidence_records": 50,
-    "new_distinct_values": 48,
+    "date": "2027-01-02",
+    "report_url": "https://github.com/Ella-Bakshi/ai-attacker-threat-research/blob/main/reports/2027/2027-01-02-daily-hunt/README.md",
+    "map_note": "76 new file hashes and 10 additional source records. The selected IP count is unchanged.",
+    "new_evidence_records": 86,
+    "new_distinct_values": 76,
     "new_map_ips": 0,
     "dated_ips": 0,
     "observations": []
@@ -149,11 +149,12 @@
         "AR-CB3187A459E4",
         "AR-E4F4DAF18878"
       ],
-      "reviewed_on": "2026-12-30",
+      "reviewed_on": "2027-01-02",
       "notes": {
         "Reported role": "CrowdStrike identified this address as a proxy during ARTEX activity. That role alone does not establish control of an agent or continued operation.",
         "Scope": "The South Korean regulator counted 16 firms in October. Its later update counted 40 reports from 37 firms through 3 November. The figures overlap and cannot be assigned to one proxy, framework or operator.",
-        "Source": "Financial Services Commission, 14 October and 6 November. Separately, the Financial Security Institute’s 16 December support program covers 380 firms. That figure measures eligibility, not incidents."
+        "Source": "Financial Services Commission, 14 October and 6 November. Separately, the Financial Security Institute’s 16 December support program covers 380 firms. That figure measures eligibility, not incidents.",
+        "Separate police case": "Newsis on 2 January revisited an October police case involving about 60 companies in 44 days. That total cannot be added to the regulator’s figures or assigned to this proxy."
       }
     },
     {
@@ -350,18 +351,18 @@
     }
   ],
   "evidence_review": {
-    "date": "2027-01-01",
-    "label": "Banking and attribution",
-    "annotated_ips": 15,
+    "date": "2027-01-02",
+    "label": "Incident counts and attribution",
+    "annotated_ips": 9,
     "new_map_ips": 0,
-    "url": "https://github.com/Ella-Bakshi/ai-attacker-threat-research/blob/main/tools/2027-01-01-evidence-review.md"
+    "url": "https://github.com/Ella-Bakshi/ai-attacker-threat-research/blob/main/tools/2027-01-02-evidence-review.md"
   },
   "observation_age": {
-    "as_of": "2027-01-01",
-    "start": "2026-12-03",
+    "as_of": "2027-01-02",
+    "start": "2026-12-04",
     "latest": "2026-12-14",
-    "recent": 1042,
-    "earlier": 5913,
+    "recent": 913,
+    "earlier": 6042,
     "undated": 5126
   }
 }
